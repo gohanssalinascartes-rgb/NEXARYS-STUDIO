@@ -40,7 +40,7 @@ window.nexarysRemote=async req=>{
  state.textContent='Conectando y comprobando GPU…';
  const c=await connect();
  state.textContent='Solicitud enviada; esperando procesamiento real…';
- const result=await c.predict('/web_generate',[JSON.stringify(req)]);
+ const timer=setInterval(async()=>{try{const s=await c.predict('/gpu_status',[]);state.textContent=s.data[0].stage||'Procesando…';}catch(e){}},5000);let result;try{result=await c.predict('/web_generate',[JSON.stringify(req)]);}finally{clearInterval(timer);}
  const f=result.data[0];
  if(!f||!f.url)throw Error('Servidor no devolvió archivo');
  const url=new URL(f.url,document.getElementById('runtimeUrl').value);
