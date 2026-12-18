@@ -32,7 +32,22 @@ def render(d,status):
  if _pipe is None:
   status['stage']='Cargando AnimateLCM y SD 1.5 (FP16)'
   adapter=MotionAdapter.from_pretrained('wangfuyun/AnimateLCM',torch_dtype=torch.float16)
-  p=AnimateDiffPipeline.from_pretrained('stable-diffusion-v1-5/stable-diffusion-v1-5',motion_adapter=adapter,torch_dtype=torch.float16)
+  from diffusers import AutoencoderKL
+  from huggingface_hub import hf_hub_download
+  from safetensors import safe_open
+  model='stable-diffusion-v1-5/stable-diffusion-v1-5'
+  # Keep repair isolated from Drive's existing model cache.
+  cache='/content/nexarys-repair-cache' if pathlib.Path('/content').is_dir() else str(ROOT/'repair-cache')
+  try:
+   vae=AutoencoderKL.from_pretrained(model,subfolder='vae',torch_dtype=torch.float16)
+  except (OSError,ValueError,RuntimeError) as exc:
+   if 'out of memory' in str(exc).lower(): raise
+   status['stage']='Reparando VAE: descarga limpia en disco local'
+   path=hf_hub_download(model,'vae/diffusion_pytorch_model.safetensors',cache_dir=cache,force_download=True)
+   with safe_open(path,framework='pt',device='cpu') as weights:
+    if not list(weights.keys()): raise RuntimeError('VAE vacío')
+   vae=AutoencoderKL.from_pretrained(model,subfolder='vae',cache_dir=cache,torch_dtype=torch.float16)
+  p=AnimateDiffPipeline.from_pretrained(model,vae=vae,motion_adapter=adapter,torch_dtype=torch.float16)
   p.scheduler=LCMScheduler.from_config(p.scheduler.config,beta_schedule='linear')
   p.load_lora_weights('wangfuyun/AnimateLCM',weight_name='AnimateLCM_sd15_t2v_lora.safetensors',adapter_name='lcm')
   p.set_adapters(['lcm'],[0.8])

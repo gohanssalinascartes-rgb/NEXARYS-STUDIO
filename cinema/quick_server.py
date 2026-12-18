@@ -2,7 +2,7 @@ import os,sys,pathlib,subprocess,threading,json,secrets
 import gradio as gr
 import torch
 ROOT=pathlib.Path(__file__).resolve().parent
-status={'stage':'Servidor listo','version':'18','preview_engine':'AnimateLCM'}
+status={'stage':'Servidor listo','version':'18','preview_engine':'AnimateLCM','revision':'18.1-vae-repair'}
 lock=threading.Lock()
 def hardware():
  return {'gpu_available':torch.cuda.is_available(),'gpu':torch.cuda.get_device_name(0) if torch.cuda.is_available() else None,**status}
