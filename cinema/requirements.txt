@@ -1,0 +1,9 @@
+gradio>=5,<7
+qwen-tts
+torch
+torchaudio
+soundfile
+diffusers>=0.35.2
+transformers
+accelerate
+imageio[ffmpeg]
