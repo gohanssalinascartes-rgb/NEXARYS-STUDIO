@@ -1,0 +1,2 @@
+# Estado real 11–19
+Backend experimental: cola SQLite, recuperación, pausa/cancelación entre planos, reintento, exportación FFmpeg, validación de contenedor, perfiles JSON, limpieza y Qwen VoiceDesign junto a Base. Requiere FFmpeg/ffprobe, GPU y dependencias existentes. No probado en GPU. Pendientes: planificación automática desde prompt único, perfiles visuales condicionantes, asociación automática de voces, comparación XTTS/OpenVoice/F5/Qwen, editor multipista, lip sync, calidad semántica, perfiles rendimiento y despliegue. No almacenar referencias privadas en GitHub.

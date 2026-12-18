@@ -32,8 +32,23 @@ def anime(prompt,seed):
             del pipe,vae; gc.collect(); torch.cuda.empty_cache()
 def direction(command):
     return '\n'.join(f'{i+1}. {s}' for i,s in enumerate(plan(command)))
-with gr.Blocks(title='ARES MAXIMUM CINEMA') as app:
-    gr.Markdown('# ARES MAXIMUM CINEMA — NEXARYS\nAutor: jj.ohan1. Inferencia experimental, requiere GPU. No hay garantía de cuota gratuita.')
+def design(text,instruction):
+    if not text.strip() or not instruction.strip(): raise gr.Error('Texto y diseño requeridos')
+    import torch, soundfile as sf
+    from qwen_tts import Qwen3TTSModel
+    if not torch.cuda.is_available(): raise gr.Error('GPU no disponible')
+    with lock:
+        model=Qwen3TTSModel.from_pretrained('Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign',device_map='cuda:0',dtype=torch.bfloat16,attn_implementation='sdpa')
+        try:
+            wavs,sr=model.generate_voice_design(text=text,language='Spanish',instruct=instruction)
+            with tempfile.NamedTemporaryFile(suffix='.wav',delete=False) as file: path=file.name
+            sf.write(path,wavs[0],sr)
+            return path
+        finally:
+            del model; gc.collect(); torch.cuda.empty_cache()
+import production as prod
+with gr.Blocks(title='NEXARYS STUDIO') as app:
+    gr.Markdown('# NEXARYS STUDIO\nAutor: jj.ohan1. Inferencia experimental, requiere GPU. No hay garantía de cuota gratuita.')
     with gr.Tab('ARES / NOVA'):
         command=gr.Textbox(label='Instrucciones')
         gr.Button('Dividir tareas').click(direction,command,gr.Textbox(label='Plan'))
@@ -47,4 +62,27 @@ with gr.Blocks(title='ARES MAXIMUM CINEMA') as app:
         prompt=gr.Textbox(label='Escena y referencias descriptivas')
         seed=gr.Number(value=42,precision=0,label='Semilla')
         gr.Button('Generar clip de 5 segundos').click(anime,[prompt,seed],gr.Video())
+    with gr.Tab('Voz sintética original'):
+        txt=gr.Textbox(label='Diálogo')
+        ins=gr.Textbox(label='Diseño vocal y emoción')
+        gr.Button('Generar voz original').click(design,[txt,ins],gr.Audio())
+    with gr.Tab('Limpieza de referencia'):
+        raw=gr.Audio(type='filepath')
+        gr.Button('Limpiar audio').click(prod.clean,raw,gr.Audio())
+    with gr.Tab('Personajes'):
+        profile=gr.Textbox(label='Perfil JSON: id, name, portrait, references, wardrobe, personality, history, relationships, voice_id',lines=8)
+        gr.Button('Guardar perfil').click(prod.profile,profile,gr.JSON())
+    with gr.Tab('Producción segmentada'):
+        title=gr.Textbox(label='Episodio')
+        shots=gr.Textbox(label='Planos aprobados, uno por línea',lines=10)
+        j=gr.Textbox(label='ID de trabajo persistente')
+        report=gr.JSON()
+        gr.Button('Crear trabajo').click(prod.create,[title,shots],j)
+        gr.Button('Iniciar o reanudar').click(lambda x:prod.run(x,anime),j,report)
+        gr.Button('Pausar').click(lambda x:prod.control(x,'paused'),j,report,queue=False)
+        gr.Button('Cancelar').click(lambda x:prod.control(x,'cancelled'),j,report,queue=False)
+        gr.Button('Consultar estado').click(prod.status,j,report,queue=False)
+        n=gr.Number(label='Índice de plano a reintentar (desde 0)',precision=0)
+        gr.Button('Reintentar plano').click(prod.retry,[j,n],report)
+        gr.Button('Exportar video').click(prod.export,j,gr.Video())
 if __name__=='__main__': app.queue(default_concurrency_limit=1).launch()
