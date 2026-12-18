@@ -31,25 +31,17 @@ def render(d,status):
  from diffusers.utils import export_to_video
  if _pipe is None:
   status['stage']='Cargando AnimateLCM y SD 1.5 (FP16)'
-  adapter=MotionAdapter.from_pretrained('wangfuyun/AnimateLCM',torch_dtype=torch.float16)
+  cache='/content/nexarys-model-cache' if pathlib.Path('/content').is_dir() else str(ROOT/'local-model-cache')
+  adapter=MotionAdapter.from_pretrained('wangfuyun/AnimateLCM',torch_dtype=torch.float16,cache_dir=cache)
   from diffusers import AutoencoderKL
   from huggingface_hub import hf_hub_download
   from safetensors import safe_open
   model='stable-diffusion-v1-5/stable-diffusion-v1-5'
-  # Keep repair isolated from Drive's existing model cache.
-  cache='/content/nexarys-repair-cache' if pathlib.Path('/content').is_dir() else str(ROOT/'repair-cache')
-  try:
-   vae=AutoencoderKL.from_pretrained(model,subfolder='vae',torch_dtype=torch.float16)
-  except (OSError,ValueError,RuntimeError) as exc:
-   if 'out of memory' in str(exc).lower(): raise
-   status['stage']='Reparando VAE: descarga limpia en disco local'
-   path=hf_hub_download(model,'vae/diffusion_pytorch_model.safetensors',cache_dir=cache,force_download=True)
-   with safe_open(path,framework='pt',device='cpu') as weights:
-    if not list(weights.keys()): raise RuntimeError('VAE vacío')
-   vae=AutoencoderKL.from_pretrained(model,subfolder='vae',cache_dir=cache,torch_dtype=torch.float16)
-  p=AnimateDiffPipeline.from_pretrained(model,vae=vae,motion_adapter=adapter,torch_dtype=torch.float16)
+  status['stage']='Cargando SD 1.5 desde caché local limpia'
+  vae=AutoencoderKL.from_pretrained(model,subfolder='vae',cache_dir=cache,torch_dtype=torch.float16)
+  p=AnimateDiffPipeline.from_pretrained(model,vae=vae,motion_adapter=adapter,torch_dtype=torch.float16,cache_dir=cache)
   p.scheduler=LCMScheduler.from_config(p.scheduler.config,beta_schedule='linear')
-  p.load_lora_weights('wangfuyun/AnimateLCM',weight_name='AnimateLCM_sd15_t2v_lora.safetensors',adapter_name='lcm')
+  p.load_lora_weights('wangfuyun/AnimateLCM',weight_name='AnimateLCM_sd15_t2v_lora.safetensors',adapter_name='lcm',cache_dir=cache)
   p.set_adapters(['lcm'],[0.8])
   p.enable_model_cpu_offload()
   p.enable_vae_slicing()
