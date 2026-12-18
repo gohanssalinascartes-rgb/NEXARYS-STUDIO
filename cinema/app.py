@@ -15,6 +15,9 @@ def clone(audio,transcript,text,consent):
         finally:
             del model; gc.collect(); torch.cuda.empty_cache()
 def anime(prompt,seed,profile='Alto'):
+    import external_engines as ext
+    return ext.render(prompt,seed,profile,anime_native)
+def anime_native(prompt,seed,profile='Alto'):
     if not prompt.strip(): raise gr.Error('Escribe una escena.')
     import torch
     from diffusers import WanPipeline, AutoencoderKLWan
@@ -201,6 +204,13 @@ with gr.Blocks(title='NEXARYS STUDIO') as app:
         gr.Button('Cargar solicitud web').click(audio_request,ar,[ae,ap,ase,asp,at])
         gr.Button('GENERAR AUDIO',variant='primary').click(lambda p,s,e:ao.full(p,s,e,clone,design),[ap,ase,ae],outaudio)
         gr.Button('GENERAR AUDIO DE PRUEBA').click(lambda s,t:ao.test(s,t,clone,design),[asp,at],outaudio)
+    with gr.Tab('Motores externos'):
+        import external_engines as ext
+        gr.Markdown('WanGP integrado mediante CLI; otros motores: fuentes disponibles para instalación independiente. No implica ejecución validada.')
+        ei=gr.JSON(label='Inventario real')
+        en=gr.Dropdown(list(ext.REPOS),label='Motor')
+        gr.Button('Consultar estado').click(ext.inventory,[],ei)
+        gr.Button('Obtener código fuente').click(ext.fetch,en,ei)
 if __name__=='__main__':
     user=os.environ.get('NEXARYS_USER')
     password=os.environ.get('NEXARYS_PASSWORD')

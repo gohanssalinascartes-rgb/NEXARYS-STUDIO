@@ -1,0 +1,11 @@
+{
+  "wangp": "https://github.com/deepbeepmeep/WanGP.git",
+  "comfyui": "https://github.com/Comfy-Org/ComfyUI.git",
+  "infinitetalk": "https://github.com/MeiGen-AI/InfiniteTalk.git",
+  "musetalk": "https://github.com/TMElyralab/MuseTalk.git",
+  "mmaudio": "https://github.com/hkchengrex/MMAudio.git",
+  "acestep": "https://github.com/audiohacking/acestep.cpp.git",
+  "qwen": "https://github.com/QwenLM/Qwen3-TTS.git",
+  "vikado": "https://github.com/koneb71/vikado.git",
+  "opencut": "https://github.com/OpenCut-app/OpenCut.git"
+}
