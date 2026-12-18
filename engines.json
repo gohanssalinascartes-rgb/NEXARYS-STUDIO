@@ -1,0 +1,17 @@
+[
+  {
+    "name": "kupkaprod",
+    "url": "https://github.com/Matticusnicholas/KupkaProd-Cinema-Pipeline.git",
+    "commit": "7d226ddc58ea2be120aba15fa4ba1f208f583ed1"
+  },
+  {
+    "name": "castcut",
+    "url": "https://github.com/doodersrage/castcut.git",
+    "commit": "e0486f264e7b627b55262bab5c9456f719a0c093"
+  },
+  {
+    "name": "movie-agent",
+    "url": "https://github.com/yinzilao/movie-Agent.git",
+    "commit": "d84041bed8bc8be460664528d9e9924cdde384ba"
+  }
+]
