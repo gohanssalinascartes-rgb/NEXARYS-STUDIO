@@ -6,12 +6,13 @@
       "name": "Rhaiven",
       "status": "Nombre propuesto para pareja de Kaeryn; VOC-002 autorizado",
       "age": 20,
-      "look": "Cabello castaño oscuro, ojos ámbar, chaqueta de viaje verde grisácea; diseño provisional",
-      "power": "Barreras de resonancia y desvío de impactos; fatiga de brazos",
+      "look": "20 años, atractivo, rostro delicado expresivo, orejas puntiagudas, cabello castaño oscuro, ojos ámbar, cuerpo delgado atlético semimusculoso, cintura definida, glúteos redondeados, chaqueta verde grisácea",
+      "power": "Espada ligera, agilidad, barreras de resonancia y desvío de impactos",
       "goal": "Proteger a desplazados y encontrar un hogar",
       "flaw": "Sobreprotector, oculta sus temores",
       "entry": 2,
-      "arc": "Desconfianza, amistad, pelea con Kaeryn tras muerte de Maeryn, reconciliación gradual, romance mutuo episodio 11"
+      "arc": "Kaeryn lo encuentra durante su viaje en episodio 2; primer compañero; enamoramiento mutuo episodio 10; envenenamiento episodio 12 propuesto desencadena primer uso consciente de Kaeryn; confesión temporada 2",
+      "race": "Elfo adulto"
     },
     {
       "id": "ALLY-02",
