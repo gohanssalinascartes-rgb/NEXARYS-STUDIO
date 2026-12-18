@@ -211,6 +211,29 @@ with gr.Blocks(title='NEXARYS STUDIO') as app:
         en=gr.Dropdown(list(ext.REPOS),label='Motor')
         gr.Button('Consultar estado').click(ext.inventory,[],ei)
         gr.Button('Obtener código fuente').click(ext.fetch,en,ei)
+    with gr.Tab('Conexión web'):
+        import audio_only as ao
+        def web_generate(raw):
+            import json
+            d=json.loads(raw)
+            ao.require_gpu()
+            mode=d.get('mode')
+            if mode=='audio_test':
+                return ao.test(d['speaker'],d['text'],clone,design)
+            seconds=int(d['seconds']); episode=int(d['episode'])
+            if not 0<=episode<=15 or not 5<=seconds<=(180 if episode==0 else 2700):
+                raise gr.Error('Duración o episodio inválido')
+            if mode=='audio':
+                return ao.full(d['prompt'],seconds,episode,clone,design)
+            if mode!='video': raise gr.Error('Modo inválido')
+            job=auto.create(d['prompt'],seconds,episode,d['profile'])
+            state,video=auto.render(job,pipe.planner,anime,clone,design)
+            if not video: raise gr.Error('Producción incompleta: '+str(state))
+            return video
+        web_req=gr.Textbox(label='Solicitud')
+        web_out=gr.File(label='Resultado')
+        gr.Button('Procesar solicitud').click(web_generate,web_req,web_out,api_name='web_generate')
+        gr.Button('Estado GPU').click(ao.hardware,[],gr.JSON(),api_name='gpu_status',queue=False)
 if __name__=='__main__':
     user=os.environ.get('NEXARYS_USER')
     password=os.environ.get('NEXARYS_PASSWORD')
