@@ -1,0 +1,83 @@
+{
+  "status": "Diseños y nombres propuestos; no aprobados definitivamente",
+  "characters": [
+    {
+      "id": "ALLY-01",
+      "name": "Rhaiven",
+      "status": "Nombre propuesto para pareja de Kaeryn; VOC-002 autorizado",
+      "age": 20,
+      "look": "Cabello castaño oscuro, ojos ámbar, chaqueta de viaje verde grisácea; diseño provisional",
+      "power": "Barreras de resonancia y desvío de impactos; fatiga de brazos",
+      "goal": "Proteger a desplazados y encontrar un hogar",
+      "flaw": "Sobreprotector, oculta sus temores",
+      "entry": 2,
+      "arc": "Desconfianza, amistad, pelea con Kaeryn tras muerte de Maeryn, reconciliación gradual, romance mutuo episodio 11"
+    },
+    {
+      "id": "ALLY-02",
+      "name": "Syrel Voss",
+      "age": 21,
+      "look": "Cabello cobrizo corto, ojos verdes, abrigo de exploradora",
+      "power": "Hilos de viento, movilidad; pierde precisión al agotarse",
+      "goal": "Encontrar a su hermano desaparecido",
+      "flaw": "Desconfía de autoridades y de Kaeryn",
+      "entry": 4,
+      "arc": "Rival por provisiones, duelo no letal, alianza por necesidad, amistad difícil"
+    },
+    {
+      "id": "ALLY-03",
+      "name": "Draeven Korr",
+      "age": 23,
+      "look": "Cabello negro rapado a los lados, ojos marrones, armadura gastada",
+      "power": "Resonancia mineral, escudos; movilidad reducida",
+      "goal": "Redimirse por obedecer órdenes injustas",
+      "flaw": "Rigidez y culpa",
+      "entry": 5,
+      "arc": "Soldado disidente, pelea con Kaeryn por su pasado, demuestra lealtad en rescate"
+    },
+    {
+      "id": "ALLY-04",
+      "name": "Lysara Nym",
+      "age": 19,
+      "look": "Cabello azul oscuro trenzado, ojos grises, capa ocre",
+      "power": "Percibe ecos de memoria; migraña y desorientación",
+      "goal": "Recuperar archivos de su pueblo",
+      "flaw": "Oculta información por miedo",
+      "entry": 7,
+      "arc": "Guía de facción, rompe confianza, confiesa motivos y repara daño"
+    },
+    {
+      "id": "ENEMY-01",
+      "name": "Vaelrik Thorne",
+      "age": 34,
+      "look": "Cabello ceniza, ojos oscuros, armadura negra con insignia del reino invasor pendiente",
+      "power": "Resonancia térmica, calor y fatiga propios",
+      "goal": "Cumplir campaña militar y controlar anomalías",
+      "flaw": "Subestima a civiles",
+      "entry": 3,
+      "arc": "Responsable directo propuesto de muerte de Maeryn; escapa; Kaeryn elige salvar civiles antes que vengarse en episodio 14"
+    },
+    {
+      "id": "ENEMY-02",
+      "name": "Serath Veyl",
+      "age": 29,
+      "look": "Cabello blanco corto, ojos violetas, capa azul noche",
+      "power": "Distorsión sensorial limitada; pierde concentración ante interrupciones",
+      "goal": "Controlar acceso al umbral",
+      "flaw": "Considera a otros instrumentos",
+      "entry": 7,
+      "arc": "Rival de facción, manipula información; antagonista recurrente"
+    },
+    {
+      "id": "ENEMY-03",
+      "name": "Mordren",
+      "age": null,
+      "look": "Entidad de sombra fracturada, silueta cambiante no humana",
+      "power": "Ecos ilusorios y alteraciones locales de percepción",
+      "goal": "Expandir ruptura",
+      "flaw": "Depende de proximidad al umbral",
+      "entry": 8,
+      "arc": "Amenaza dimensional; imita recuerdos sin resucitar a Maeryn; confrontación final parcial"
+    }
+  ]
+}
