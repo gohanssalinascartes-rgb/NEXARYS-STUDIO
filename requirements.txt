@@ -1,0 +1,11 @@
+torch
+torchvision
+diffusers>=0.35.1
+transformers
+accelerate
+sentencepiece
+ftfy
+gradio>=5,<6
+imageio-ffmpeg
+numpy
+Pillow
