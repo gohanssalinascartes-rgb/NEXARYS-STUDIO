@@ -147,6 +147,27 @@ with gr.Blocks(title='NEXARYS STUDIO') as app:
         st=gr.Textbox(label='Texto de referencia original')
         si=gr.Textbox(label='Diseño vocal')
         gr.Button('Crear identidad sintética persistente').click(lambda n,t,i:pipe.register_synthetic(n,t,i,design),[sn,st,si],gr.Textbox())
+    with gr.Tab('Editor multipista visual'):
+        import json
+        from soundscape import generate
+        ev=gr.Video(label='Video original')
+        ea=gr.Audio(type='filepath',label='Pista de audio')
+        kind=gr.Dropdown(['Voz','Narración','Música','Ambiente','Efectos'],value='Voz')
+        start=gr.Slider(0,2700,value=0,step=.1,label='Posición segundos')
+        offset=gr.Number(value=0,label='Recorte inicial')
+        dur=gr.Number(value=5,label='Duración')
+        gain=gr.Slider(0,2,value=1,step=.05,label='Volumen')
+        mute=gr.Checkbox(label='Silenciar')
+        table=gr.Dataframe(headers=['Tipo','Archivo','Inicio','Recorte','Duración','Volumen','Silencio'],datatype=['str','str','number','number','number','number','bool'],value=[],type='array',interactive=True)
+        def add_track(rows,audio,k,s,o,d,g,m):
+            return list(rows)+[[k,pipe.import_track(audio),s,o,d,g,m]]
+        gr.Button('Añadir pista').click(add_track,[table,ea,kind,start,offset,dur,gain,mute],table)
+        def mix_table(v,rows):
+            return pipe.mix(v,[dict(kind=k,path=p,start=s,offset=o,duration=d,gain=g,muted=m) for k,p,s,o,d,g,m in rows if p])
+        gr.Button('Previsualizar mezcla').click(mix_table,[ev,table],gr.Video())
+        sk=gr.Dropdown(['wind','fire','magic','impact','music'],value='wind')
+        sd=gr.Number(value=5,label='Duración efecto')
+        gr.Button('Crear sonido original CPU').click(generate,[sk,sd],ea)
 if __name__=='__main__':
     user=os.environ.get('NEXARYS_USER')
     password=os.environ.get('NEXARYS_PASSWORD')

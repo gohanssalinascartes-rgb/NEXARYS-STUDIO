@@ -57,10 +57,16 @@ def render(j,planner,anime,clone,design):
      tracks.append({'path':str(wav),'start':cursor,'duration':dur,'gain':1})
      cursor+=dur+.12
     if tracks and cursor-.12>length: raise ValueError(f'Plano {i}: diálogo excede duración; editar plan y reintentar')
+    from soundscape import generate
+    for k,kind in enumerate(shot.get('sound_effects',[])):
+     if kind not in ('wind','fire','magic','impact'): raise ValueError('Efecto no admitido')
+     tracks.append({'path':generate(kind,length,42+i+k),'start':0,'duration':length,'gain':.18})
+    if shot.get('music') is True and not (s['episode']==1 and i*81/16<170):
+     tracks.append({'path':generate('music',length,42+i),'start':0,'duration':length,'gain':.12})
     # Only one visible speaker; never lip-sync narration or multiple faces blindly.
     video=raw
     if shot.get('lip_sync') is True:
-     if len(tracks)!=1 or shot.get('visible_speaker')!=shot['dialogue'][0]['speaker']: raise ValueError('Lip sync requiere un hablante visible')
+     if len(shot['dialogue'])!=1 or shot.get('visible_speaker')!=shot['dialogue'][0]['speaker']: raise ValueError('Lip sync requiere un hablante visible')
      video=pathlib.Path(pipe.lipsync(str(raw),tracks[0]['path']))
     mixed=pipe.mix(str(video),tracks) if tracks else str(video)
     tmp=final.with_suffix('.tmp.mp4')
