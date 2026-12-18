@@ -183,6 +183,24 @@ with gr.Blocks(title='NEXARYS STUDIO') as app:
         sk=gr.Dropdown(['wind','fire','magic','impact','music'],value='wind')
         sd=gr.Number(value=5,label='Duración efecto')
         gr.Button('Crear sonido original CPU').click(generate,[sk,sd],ea)
+    with gr.Tab('Generación de audio independiente'):
+        import audio_only as ao
+        hw=gr.JSON(label='CPU/GPU real')
+        gr.Button('Detectar GPU').click(ao.hardware,[],hw)
+        ar=gr.Textbox(label='Solicitud JSON web',lines=4)
+        ae=gr.Number(value=1,precision=0,label='Episodio')
+        ap=gr.Textbox(label='Prompt de audio')
+        ase=gr.Number(value=180,label='Segundos de planificación')
+        asp=gr.Dropdown(['VOC-001','VOC-002','VOC-003'],value='VOC-003',label='Voz de prueba')
+        at=gr.Textbox(value='Escucha, Kaeryn. Todo comenzó antes de la luz.',label='Diálogo')
+        outaudio=gr.Audio(label='Resultado WAV')
+        def audio_request(raw):
+            import json
+            d=json.loads(raw)
+            return d.get('episode',0),d.get('prompt',''),d.get('seconds',180),d.get('speaker','VOC-003'),d.get('text','')
+        gr.Button('Cargar solicitud web').click(audio_request,ar,[ae,ap,ase,asp,at])
+        gr.Button('GENERAR AUDIO',variant='primary').click(lambda p,s,e:ao.full(p,s,e,clone,design),[ap,ase,ae],outaudio)
+        gr.Button('GENERAR AUDIO DE PRUEBA').click(lambda s,t:ao.test(s,t,clone,design),[asp,at],outaudio)
 if __name__=='__main__':
     user=os.environ.get('NEXARYS_USER')
     password=os.environ.get('NEXARYS_PASSWORD')
