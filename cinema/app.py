@@ -109,7 +109,8 @@ with gr.Blocks(title='NEXARYS STUDIO') as app:
         master=gr.Textbox(label='Prompt único',lines=8)
         seconds=gr.Number(value=30,label='Duración segundos',precision=0)
         planned=gr.JSON(label='Plan de escenas y diálogos')
-        gr.Button('Interpretar prompt localmente').click(pipe.planner,[master,seconds],planned)
+        episode=gr.Number(value=0,precision=0,label='Episodio 1–15 (0 prueba libre)')
+        gr.Button('Interpretar prompt localmente').click(pipe.planner,[master,seconds,episode],planned)
         def plan_job(d):
             return prod.create('Episodio automático','\n'.join(s['visual'].replace('\n',' ') for s in d['shots']))
         gr.Button('Crear cola de video desde plan').click(plan_job,planned,j)

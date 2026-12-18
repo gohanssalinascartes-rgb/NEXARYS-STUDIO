@@ -1,0 +1,1 @@
+La validación determinista requiere metadatos explícitos actors (id, mode), event, reveals_parentage y combat (action,reaction,cost,consequence). No reconoce imágenes ni verifica semántica de diálogos. Nombre del reino invasor y diseño del antagonista pendientes. No se han generado episodios ni probado GPU.

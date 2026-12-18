@@ -2,7 +2,7 @@
 import os,json,uuid,pathlib,subprocess,math
 import production as prod
 ROOT=prod.ROOT
-def planner(prompt,seconds):
+def planner(prompt,seconds,episode=0):
  seconds=int(seconds)
  if not 5<=seconds<=2700: raise ValueError('Duración 5–2700 s')
  model=os.environ.get('NEXARYS_GGUF')
@@ -15,7 +15,7 @@ def planner(prompt,seconds):
   n=min(8,count-start)
   msg=f"""NEXARYS. Crea exactamente {n} planos consecutivos, de índice {start} a {start+n-1}, de una historia de {count} planos. Prompt: {prompt}
 Continuidad previa: {json.dumps(shots[-2:],ensure_ascii=False)}
-Devuelve JSON objeto con shots: lista de objetos con visual (acción, cámara, iluminación, estilo), dialogue (lista de objetos speaker,text). Identificadores oficiales VOC-001 Kaeryn, VOC-002 pareja, VOC-003 Maeryn. Otros personajes identificados por nombre. Diálogo breve para 5 segundos, no inventar voces autorizadas."""
+Devuelve JSON objeto con shots: lista de objetos con visual (acción, cámara, iluminación, estilo), dialogue (lista de objetos speaker,text). Identificadores oficiales VOC-001 Kaeryn, VOC-002 pareja, VOC-003 Maeryn. Otros personajes identificados por nombre. Diálogo breve para 5 segundos, no inventar voces autorizadas. Añade actors (id, mode: present/memory/chronicle/narration), event (maeryn_death solo en episodio 3), reveals_parentage booleano y combat (action,reaction,cost,consequence) si hay pelea. Episodio {episode}. Respeta muerte de Maeryn y continuidad."""
   result=llm.create_chat_completion(messages=[{'role':'user','content':msg}],response_format={'type':'json_object'},max_tokens=3500,temperature=.3)
   batch=json.loads(result['choices'][0]['message']['content'])['shots']
   if len(batch)!=n: raise ValueError('Plan incompleto: reintentar')
@@ -24,6 +24,10 @@ Devuelve JSON objeto con shots: lista de objetos con visual (acción, cámara, i
    for d in s['dialogue']:
     if not isinstance(d.get('speaker'),str) or not isinstance(d.get('text'),str): raise ValueError('Diálogo inválido')
   shots.extend(batch)
+ if episode:
+  from continuity import validate
+  errors=validate(int(episode),shots)
+  if errors: raise ValueError('; '.join(errors))
  return {'shots':shots,'target_seconds':seconds}
 def register_voice(voice_id,audio,transcript,consent):
  if not consent or not transcript.strip() or not audio: raise ValueError('Autorización, audio y transcripción obligatorios')

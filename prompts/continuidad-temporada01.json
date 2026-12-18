@@ -2,106 +2,106 @@
   {
     "id": 1,
     "title": "Episodio 1 — Antes de la luz",
-    "canon_status": "base establecida; ampliación de dirección",
-    "continuity_in": "Libro junto al fuego antes de la luz",
-    "continuity_out": "Maeryn pide perdón; grieta celeste, voz Finalmente. Orden de captura vivo."
+    "canon_status": "Dirección ampliada; detalles nuevos propuestos",
+    "continuity_in": "Creación y vida humilde en Lythar; conservar íntegro el prólogo y los tiempos originales.",
+    "continuity_out": "Maeryn viva; orden real de captura; grieta celeste."
   },
   {
     "id": 2,
     "title": "Episodio 2 — Ecos de lo imposible",
-    "canon_status": "borrador ampliado pendiente de aprobación",
-    "continuity_in": "Grieta celeste, orden de captura vivo y derrumbe",
-    "continuity_out": "Una marca vibra bajo el suelo; ambos se refugian antes de investigar."
+    "canon_status": "Dirección ampliada; detalles nuevos propuestos",
+    "continuity_in": "Continuar tras derrumbe y orden de captura. Kaeryn conoce al compañero adulto; desconfianza inicial.",
+    "continuity_out": "Maeryn viva; amenaza del reino invasor; amistad frágil."
   },
   {
     "id": 3,
     "title": "Episodio 3 — La primera anomalía",
-    "canon_status": "borrador ampliado pendiente de aprobación",
-    "continuity_in": "Marca vibrante bajo el suelo; amistad inicial",
-    "continuity_out": "Maeryn reconoce un símbolo y guarda silencio cuando llaman a la puerta."
+    "canon_status": "Muerte de Maeryn aprobada por usuario; circunstancias detalladas propuestas",
+    "continuity_in": "La amenaza del reino invasor llega a Lythar; Maeryn reconoce sus insignias como las del reino que destruyó su aldea. Nombre del reino pendiente de aprobación.",
+    "continuity_out": "Maeryn fallecida; Kaeryn exhausto y en duelo; compañero vivo; libro recuperado; identidad del agresor individual no confirmada."
   },
   {
     "id": 4,
     "title": "Episodio 4 — El precio del silencio",
-    "canon_status": "borrador ampliado pendiente de aprobación",
-    "continuity_in": "Maeryn reconoce símbolo; llamada a la puerta",
-    "continuity_out": "Una orden de registro lleva el sello real; el grupo prepara refugio."
+    "canon_status": "Dirección ampliada; detalles nuevos propuestos",
+    "continuity_in": "Tras el entierro, Kaeryn culpa a su compañero por haberlo detenido; discusión seria y separación temporal.",
+    "continuity_out": "Maeryn fallecida; Kaeryn herido; confianza dañada; orden de registro real."
   },
   {
     "id": 5,
     "title": "Episodio 5 — La corona de ceniza",
-    "canon_status": "borrador ampliado pendiente de aprobación",
-    "continuity_in": "Orden de registro real; refugio preparado",
-    "continuity_out": "El soldado deja una advertencia sobre un traslado de detenidos."
+    "canon_status": "Dirección ampliada; detalles nuevos propuestos",
+    "continuity_in": "Orden de registro y heridas previas; Vareth III explota políticamente la incursión.",
+    "continuity_out": "Maeryn fallecida; heridas en recuperación; advertencia de traslado."
   },
   {
     "id": 6,
     "title": "Episodio 6 — El juramento roto",
-    "canon_status": "borrador ampliado pendiente de aprobación",
-    "continuity_in": "Advertencia sobre traslado de detenidos",
-    "continuity_out": "Un contacto deja una señal de los Hijos del Silencio."
+    "canon_status": "Dirección ampliada; detalles nuevos propuestos",
+    "continuity_in": "Advertencia de traslado; grupo debate rescate frente a persecución del invasor.",
+    "continuity_out": "Maeryn fallecida; grupo dividido; señal de Hijos del Silencio."
   },
   {
     "id": 7,
     "title": "Episodio 7 — Los hijos del silencio",
-    "canon_status": "borrador ampliado pendiente de aprobación",
-    "continuity_in": "Señal de los Hijos del Silencio",
-    "continuity_out": "El grupo alcanza una entrada marcada por cinco símbolos."
+    "canon_status": "Dirección ampliada; detalles nuevos propuestos",
+    "continuity_in": "Señal de Hijos del Silencio; buscar información sobre el reino invasor.",
+    "continuity_out": "Maeryn fallecida; libro conservado; entrada de cinco símbolos."
   },
   {
     "id": 8,
     "title": "Episodio 8 — El umbral de los planos",
-    "canon_status": "borrador ampliado pendiente de aprobación",
-    "continuity_in": "Entrada marcada por cinco símbolos",
-    "continuity_out": "Una resonancia deja temblor persistente en Kaeryn."
+    "canon_status": "Dirección ampliada; detalles nuevos propuestos",
+    "continuity_in": "Entrada de cinco símbolos; explorar ecos de planos.",
+    "continuity_out": "Maeryn fallecida; temblor persistente; afecto creciente."
   },
   {
     "id": 9,
     "title": "Episodio 9 — Resonancia",
-    "canon_status": "borrador ampliado pendiente de aprobación",
-    "continuity_in": "Temblor persistente tras el umbral",
-    "continuity_out": "Un fragmento de memoria aparece al tocar una marca."
+    "canon_status": "Dirección ampliada; detalles nuevos propuestos",
+    "continuity_in": "Temblor persistente; entrenamiento controlado y recuperación.",
+    "continuity_out": "Maeryn fallecida; fragmento de memoria; confianza en reparación."
   },
   {
     "id": 10,
     "title": "Episodio 10 — La memoria perdida",
-    "canon_status": "borrador ampliado pendiente de aprobación",
-    "continuity_in": "Fragmento de memoria activado",
-    "continuity_out": "Llegan noticias de una disputa por el umbral."
+    "canon_status": "Dirección ampliada; detalles nuevos propuestos",
+    "continuity_in": "Fragmento de memoria; crónicas del pasado y recuerdos de Maeryn.",
+    "continuity_out": "Maeryn fallecida; disputa por umbral; afecto reconocido internamente."
   },
   {
     "id": 11,
     "title": "Episodio 11 — El equilibrio quebrado",
-    "canon_status": "borrador ampliado pendiente de aprobación",
-    "continuity_in": "Disputa entre facciones por el umbral",
-    "continuity_out": "El cielo pierde estrellas gradualmente."
+    "canon_status": "Dirección ampliada; detalles nuevos propuestos",
+    "continuity_in": "Disputa por umbral; facciones enfrentadas.",
+    "continuity_out": "Maeryn fallecida; pareja establecida; cielo pierde estrellas."
   },
   {
     "id": 12,
     "title": "Episodio 12 — La noche sin estrellas",
-    "canon_status": "borrador ampliado pendiente de aprobación",
-    "continuity_in": "Cielo pierde estrellas; evacuación iniciada",
-    "continuity_out": "Un eco de Nhal llama desde la oscuridad."
+    "canon_status": "Dirección ampliada; detalles nuevos propuestos",
+    "continuity_in": "Cielo sin estrellas; evacuación.",
+    "continuity_out": "Maeryn fallecida; pareja unida; eco de Nhal."
   },
   {
     "id": 13,
     "title": "Episodio 13 — El llamado del vacío",
-    "canon_status": "borrador ampliado pendiente de aprobación",
-    "continuity_in": "Eco de Nhal y oscuridad persistente",
-    "continuity_out": "La señal se desplaza hacia una frontera vigilada."
+    "canon_status": "Dirección ampliada; detalles nuevos propuestos",
+    "continuity_in": "Eco de Nhal; investigar sin entrar a ciegas.",
+    "continuity_out": "Maeryn fallecida sin resurrección; señal hacia frontera."
   },
   {
     "id": 14,
     "title": "Episodio 14 — La última frontera",
-    "canon_status": "borrador ampliado pendiente de aprobación",
-    "continuity_in": "Señal desplazada hacia frontera vigilada",
-    "continuity_out": "Grieta creciente y decisión de contenerla juntos."
+    "canon_status": "Dirección ampliada; detalles nuevos propuestos",
+    "continuity_in": "Señal hacia frontera vigilada; convergen ejércitos y facciones.",
+    "continuity_out": "Maeryn fallecida; grieta creciente; aliados con desacuerdos pendientes."
   },
   {
     "id": 15,
     "title": "Episodio 15 — El despertar",
-    "canon_status": "borrador ampliado pendiente de aprobación",
-    "continuity_in": "Grieta creciente; evacuación y decisión de contenerla",
-    "continuity_out": "Una señal desconocida anuncia temporada 2; paternidad de Zhaerys permanece sin confirmar."
+    "canon_status": "Dirección ampliada; detalles nuevos propuestos",
+    "continuity_in": "Grieta creciente y evacuación; clímax.",
+    "continuity_out": "Maeryn fallecida; amenaza política abierta; señal temporada 2; no confirmar paternidad de Zhaerys."
   }
 ]
