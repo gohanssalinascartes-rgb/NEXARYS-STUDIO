@@ -1,5 +1,5 @@
 """Standalone low-resource GPU smoke test. No Gradio, Drive or planner."""
-import os,sys,pathlib,subprocess,time
+import os,sys,pathlib,subprocess,time,hashlib,gc
 os.environ['HF_HOME']='/content/nexarys-v19-cache'
 os.environ['HF_HUB_CACHE']='/content/nexarys-v19-cache/hub'
 os.environ['HF_HUB_DISABLE_PROGRESS_BARS']='0'
@@ -51,10 +51,28 @@ def main():
  def step(p,i,t,kw):
   log(f'Inferencia {i+1}/4; VRAM libre {torch.cuda.mem_get_info()[0]/1024**3:.2f} GiB')
   return kw
- log('Generando 8 fotogramas reales')
- frames=pipe(prompt='Hand drawn 2D anime, '+(sys.argv[1] if len(sys.argv)>1 else 'sword duel, dynamic motion, sparks'),height=192,width=320,num_frames=8,num_inference_steps=4,guidance_scale=1.0,generator=torch.Generator('cpu').manual_seed(42),callback_on_step_end=step).frames[0]
+ prompt=sys.argv[1] if len(sys.argv)>1 else 'sword duel, dynamic motion, sparks'
+ key=hashlib.sha256(('v19-30s:'+prompt).encode()).hexdigest()[:16]
+ root=pathlib.Path('/content/nexarys-v19-segments')/key
+ root.mkdir(parents=True,exist_ok=True)
+ parts=[]
+ for i in range(15):
+  part=root/f'{i:02d}.mp4'
+  if not part.exists() or subprocess.run(['ffprobe','-v','error',str(part)],capture_output=True).returncode:
+   log(f'Segmento {i+1}/15')
+   frames=pipe(prompt='Hand drawn 2D anime, '+prompt,height=192,width=320,num_frames=8,num_inference_steps=4,guidance_scale=1.0,generator=torch.Generator('cpu').manual_seed(42+i),callback_on_step_end=step).frames[0]
+   tmp=part.with_suffix('.partial.mp4')
+   export_to_video(frames,str(tmp),fps=4)
+   subprocess.run(['ffprobe','-v','error',str(tmp)],check=True)
+   os.replace(tmp,part)
+   del frames
+   gc.collect()
+  parts.append(part)
+  log(f'Progreso: {i+1}/15 segmentos, {(i+1)*2}/30 segundos')
+ manifest=root/'concat.txt'
+ manifest.write_text(''.join("file '"+p.name+"'\n" for p in parts))
  out='/content/nexarys-v19-preview.mp4'
- export_to_video(frames,out,fps=4)
+ subprocess.run(['ffmpeg','-y','-v','error','-f','concat','-safe','1','-i',str(manifest),'-c','copy',out],check=True)
  subprocess.run(['ffprobe','-v','error','-show_entries','format=duration',out],check=True)
  log('LISTO: '+out)
 if __name__=='__main__': main()
