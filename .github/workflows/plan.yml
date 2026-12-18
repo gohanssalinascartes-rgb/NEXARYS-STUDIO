@@ -1,0 +1,22 @@
+name: NEXARYS episode planning
+on:
+  workflow_dispatch:
+jobs:
+  plan:
+    runs-on: [self-hosted, linux, nexarys]
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install director
+        run: |
+          python3 -m venv .venv
+          .venv/bin/pip install -r requirements.txt
+      - name: Plan episode 1
+        env:
+          NEXARYS_PROVIDER: ollama
+          OLLAMA_MODEL: gemma4:e4b
+        run: .venv/bin/python director.py prompts/temporada-01/episodio-01.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: episode-01-plan
+          path: plan.json
