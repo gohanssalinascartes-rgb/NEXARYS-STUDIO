@@ -4,6 +4,13 @@ import production as prod
 ROOT=prod.ROOT
 def planner(prompt,seconds,episode=0):
  seconds=int(seconds)
+ episode=int(episode)
+ if not 0<=episode<=15: raise ValueError('Episodio inválido')
+ if episode:
+  season=json.loads(pathlib.Path(__file__).with_name('season01.json').read_text())
+  ep=season['episodes'][episode-1]
+  prompt=ep['prompt']+'\nInstrucciones adicionales compatibles: '+prompt
+  seconds=ep['duration']*60
  if not 5<=seconds<=2700: raise ValueError('Duración 5–2700 s')
  model=os.environ.get('NEXARYS_GGUF')
  if not model or not pathlib.Path(model).is_file(): raise RuntimeError('Configurar NEXARYS_GGUF con modelo local GGUF')
@@ -15,7 +22,7 @@ def planner(prompt,seconds,episode=0):
   n=min(8,count-start)
   msg=f"""NEXARYS. Crea exactamente {n} planos consecutivos, de índice {start} a {start+n-1}, de una historia de {count} planos. Prompt: {prompt}
 Continuidad previa: {json.dumps(shots[-2:],ensure_ascii=False)}
-Devuelve JSON objeto con shots: lista de objetos con visual (acción, cámara, iluminación, estilo), dialogue (lista de objetos speaker,text). Identificadores oficiales VOC-001 Kaeryn, VOC-002 pareja, VOC-003 Maeryn. Otros personajes identificados por nombre. Diálogo breve para 5 segundos, no inventar voces autorizadas. Añade actors (id, mode: present/memory/chronicle/narration), event (maeryn_death solo en episodio 3), reveals_parentage booleano y combat (action,reaction,cost,consequence) si hay pelea. Episodio {episode}. Respeta muerte de Maeryn y continuidad."""
+Devuelve JSON objeto con shots: lista de objetos con visual (acción, cámara, iluminación, estilo), dialogue (lista de objetos speaker,text). Identificadores oficiales VOC-001 Kaeryn, VOC-002 pareja, VOC-003 Maeryn. Otros personajes identificados por nombre. Diálogo breve para 5 segundos, no inventar voces autorizadas. Añade actors (id, mode: present/memory/chronicle/narration), events (lista: maeryn_death episodio 3, mutual_love episodio 10, rhaiven_poisoned y luego kaeryn_conscious_magic episodio 12; prohibidos romantic_confession y formal_relationship), reveals_parentage booleano y combat (type sword/magic/mixed,action,reaction,cost,consequence) si hay pelea. Episodio {episode}. Respeta muerte de Maeryn y continuidad."""
   result=llm.create_chat_completion(messages=[{'role':'user','content':msg}],response_format={'type':'json_object'},max_tokens=3500,temperature=.3)
   batch=json.loads(result['choices'][0]['message']['content'])['shots']
   if len(batch)!=n: raise ValueError('Plan incompleto: reintentar')
