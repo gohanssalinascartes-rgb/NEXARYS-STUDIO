@@ -2,7 +2,7 @@ import os,sys,pathlib,subprocess,threading,json,secrets
 import gradio as gr
 import torch
 ROOT=pathlib.Path(__file__).resolve().parent
-status={'stage':'Servidor listo; motores aún no instalados'}
+status={'stage':'Servidor listo','version':'17','preview_engine':'AnimateLCM'}
 lock=threading.Lock()
 def hardware():
  return {'gpu_available':torch.cuda.is_available(),'gpu':torch.cuda.get_device_name(0) if torch.cuda.is_available() else None,**status}
@@ -18,6 +18,8 @@ def run(raw):
     out=fast_preview.render(d,status)
     status['stage']='Prueba visual sin audio lista'
     return out
+   import fast_preview
+   fast_preview.release()
    if not (ROOT/'.dependencies-ready').exists():
     status['stage']='Instalando dependencias de inferencia'
     subprocess.run([sys.executable,'-m','pip','install','-r',str(ROOT/'requirements.txt')],check=True)
@@ -50,9 +52,9 @@ def run(raw):
 def launch():
  password=secrets.token_urlsafe(24)
  with gr.Blocks(title='NEXARYS GPU') as app:
-  gr.Markdown('# NEXARYS GPU — conexión rápida')
+  gr.Markdown('# NEXARYS GPU v17 — AnimateLCM')
   gr.Button('Estado GPU').click(hardware,[],gr.JSON(),api_name='gpu_status',queue=False)
-  req=gr.Textbox(label='Solicitud')
+  req=gr.Textbox(label='Solicitud',value=json.dumps({'mode':'fast_preview','episode':0,'seconds':5,'profile':'Bajo','prompt':'Original cinematic anime sword combat, dynamic camera'}))
   gr.Button('Generar').click(run,req,gr.File(),api_name='web_generate')
  print('Usuario: nexarys | Contraseña temporal:',password,flush=True)
  app.queue(default_concurrency_limit=1).launch(share=True,auth=('nexarys',password),show_error=False)

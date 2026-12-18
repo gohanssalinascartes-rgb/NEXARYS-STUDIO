@@ -8,7 +8,7 @@ def clone(audio,transcript,text,consent):
     from qwen_tts import Qwen3TTSModel
     if not torch.cuda.is_available(): raise gr.Error('GPU no disponible.')
     with lock:
-        model=Qwen3TTSModel.from_pretrained('Qwen/Qwen3-TTS-12Hz-1.7B-Base',device_map='cuda:0',dtype=torch.bfloat16,attn_implementation='sdpa')
+        model=Qwen3TTSModel.from_pretrained('Qwen/Qwen3-TTS-12Hz-1.7B-Base',device_map='cuda:0',dtype=(torch.bfloat16 if torch.cuda.is_bf16_supported() else torch.float16),attn_implementation='sdpa')
         try:
             wavs,sr=model.generate_voice_clone(text=text,language='Spanish',ref_audio=audio,ref_text=transcript)
             path=tempfile.mktemp(suffix='.wav'); sf.write(path,wavs[0],sr); return path
@@ -28,7 +28,7 @@ def anime_native(prompt,seed,profile='Alto'):
     with lock:
         model_id='Wan-AI/Wan2.1-T2V-1.3B-Diffusers'
         vae=AutoencoderKLWan.from_pretrained(model_id,subfolder='vae',torch_dtype=torch.float32)
-        pipe=WanPipeline.from_pretrained(model_id,vae=vae,torch_dtype=torch.bfloat16)
+        pipe=WanPipeline.from_pretrained(model_id,vae=vae,torch_dtype=(torch.bfloat16 if torch.cuda.is_bf16_supported() else torch.float16))
         pipe.enable_model_cpu_offload()
         try:
             frames=pipe(prompt='Original cinematic Japanese 2D anime, fluid animation, '+prompt,negative_prompt='static slideshow, text, watermark, distorted anatomy',height=height,width=width,num_frames=81,num_inference_steps=steps,generator=torch.Generator('cpu').manual_seed(int(seed))).frames[0]
@@ -43,7 +43,7 @@ def design(text,instruction):
     from qwen_tts import Qwen3TTSModel
     if not torch.cuda.is_available(): raise gr.Error('GPU no disponible')
     with lock:
-        model=Qwen3TTSModel.from_pretrained('Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign',device_map='cuda:0',dtype=torch.bfloat16,attn_implementation='sdpa')
+        model=Qwen3TTSModel.from_pretrained('Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign',device_map='cuda:0',dtype=(torch.bfloat16 if torch.cuda.is_bf16_supported() else torch.float16),attn_implementation='sdpa')
         try:
             wavs,sr=model.generate_voice_design(text=text,language='Spanish',instruct=instruction)
             with tempfile.NamedTemporaryFile(suffix='.wav',delete=False) as file: path=file.name

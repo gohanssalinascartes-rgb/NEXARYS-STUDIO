@@ -1,42 +1,68 @@
-"""Short silent preview, no planner or voice model. Persistent completed clips."""
-import os,pathlib,hashlib,json,subprocess,sys,gc,time
+"""Low-memory animated preview with persistent clip cache."""
+import os,pathlib,hashlib,json,subprocess,sys,gc,math
 ROOT=pathlib.Path(os.environ.get('NEXARYS_DATA_DIR','production_data')).resolve()/'fast_preview'
+_pipe=None
+_ready=False
+def release():
+ global _pipe
+ _pipe=None
+ gc.collect()
+ import torch
+ torch.cuda.empty_cache()
 def render(d,status):
+ global _pipe,_ready
  import torch
  seconds=int(d['seconds'])
  if not 1<=seconds<=10: raise ValueError('Prueba rápida: 1–10 segundos')
  prompt=str(d['prompt']).strip()
  if not prompt: raise ValueError('Prompt vacío')
+ seed=int(d.get('seed',42))
  ROOT.mkdir(parents=True,exist_ok=True)
- key=hashlib.sha256(json.dumps([prompt,seconds,'wan-fast-v1'],ensure_ascii=False).encode()).hexdigest()[:24]
+ key=hashlib.sha256(json.dumps([prompt,seconds,seed,'animated-lcm-v1']).encode()).hexdigest()[:24]
  out=ROOT/(key+'.mp4')
  def valid(p):
   return p.exists() and subprocess.run(['ffprobe','-v','error','-select_streams','v:0','-show_entries','stream=codec_name','-of','csv=p=0',str(p)],capture_output=True).stdout.strip()!=b''
  if valid(out): return str(out)
- status['stage']='Preparando dependencias mínimas de video'
- subprocess.run([sys.executable,'-m','pip','install','--disable-pip-version-check','diffusers>=0.35.2','transformers','accelerate','imageio[ffmpeg]','sentencepiece'],check=True,timeout=900)
- from diffusers import WanPipeline,AutoencoderKLWan
+ if not _ready:
+  status['stage']='Instalando dependencias ligeras'
+  subprocess.run([sys.executable,'-m','pip','install','--disable-pip-version-check','diffusers==0.35.2','transformers==4.56.2','accelerate==1.10.1','peft==0.17.1','imageio[ffmpeg]'],check=True,timeout=900)
+  _ready=True
+ from diffusers import AnimateDiffPipeline,MotionAdapter,LCMScheduler
  from diffusers.utils import export_to_video
- status['stage']='Cargando Wan 1.3B; reutilizando caché de Drive si existe'
- model='Wan-AI/Wan2.1-T2V-1.3B-Diffusers'
- dtype=torch.bfloat16 if torch.cuda.is_bf16_supported() else torch.float16
- vae=AutoencoderKLWan.from_pretrained(model,subfolder='vae',torch_dtype=torch.float32)
- pipe=WanPipeline.from_pretrained(model,vae=vae,torch_dtype=dtype)
- pipe.enable_model_cpu_offload()
- if hasattr(pipe.vae,'enable_tiling'): pipe.vae.enable_tiling()
+ if _pipe is None:
+  status['stage']='Cargando AnimateLCM y SD 1.5 (FP16)'
+  adapter=MotionAdapter.from_pretrained('wangfuyun/AnimateLCM',torch_dtype=torch.float16)
+  p=AnimateDiffPipeline.from_pretrained('stable-diffusion-v1-5/stable-diffusion-v1-5',motion_adapter=adapter,torch_dtype=torch.float16)
+  p.scheduler=LCMScheduler.from_config(p.scheduler.config,beta_schedule='linear')
+  p.load_lora_weights('wangfuyun/AnimateLCM',weight_name='AnimateLCM_sd15_t2v_lora.safetensors',adapter_name='lcm')
+  p.set_adapters(['lcm'],[0.8])
+  p.enable_model_cpu_offload()
+  p.enable_vae_slicing()
+  _pipe=p
+ # Short independent segments bound peak memory; no continuity guarantee.
+ parts=[]
  try:
-  # 4n+1 frames, 8 fps preview; lower temporal quality than production.
-  frames_count=4*((seconds*8+3)//4)+1
-  def progress(p,i,t,kw):
-   status['stage']=f'Render rápido: paso {i+1}/8'
-   return kw
-  frames=pipe(prompt='Original cinematic hand-drawn 2D anime, dynamic motion, '+prompt,negative_prompt='static slideshow, watermark, text, distorted anatomy',height=240,width=416,num_frames=frames_count,num_inference_steps=8,generator=torch.Generator('cpu').manual_seed(42),callback_on_step_end=progress).frames[0]
-  status['stage']='Guardando video de prueba'
+  for i in range(math.ceil(seconds/2)):
+   count=min(16,(seconds-i*2)*8)
+   part=ROOT/(key+f'.{i}.mp4')
+   if not valid(part):
+    def progress(p,step,t,kw):
+     status['stage']=f'AnimateLCM segmento {i+1}/{math.ceil(seconds/2)} paso {step+1}/6'
+     return kw
+    frames=_pipe(prompt='Original hand-drawn cinematic 2D anime, dynamic animation, '+prompt,negative_prompt='watermark, text, distorted anatomy, static slideshow',width=384,height=256,num_frames=count,num_inference_steps=6,guidance_scale=1.5,generator=torch.Generator('cpu').manual_seed(seed+i),callback_on_step_end=progress).frames[0]
+    tmp=part.with_suffix('.partial.mp4')
+    export_to_video(frames,str(tmp),fps=8)
+    del frames
+    if not valid(tmp): raise RuntimeError('Segmento inválido')
+    os.replace(tmp,part)
+   parts.append(part)
+  manifest=ROOT/(key+'.txt')
+  manifest.write_text(''.join("file '"+p.name+"'\n" for p in parts))
   tmp=out.with_suffix('.partial.mp4')
-  export_to_video(frames,str(tmp),fps=8)
+  subprocess.run(['ffmpeg','-y','-v','error','-f','concat','-safe','1','-i',str(manifest),'-c','copy',str(tmp)],check=True)
   if not valid(tmp): raise RuntimeError('Video inválido')
   os.replace(tmp,out)
   return str(out)
- finally:
-  del pipe,vae
-  gc.collect();torch.cuda.empty_cache()
+ except Exception:
+  release()
+  raise
