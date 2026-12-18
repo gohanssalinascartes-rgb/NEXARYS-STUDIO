@@ -17,7 +17,7 @@ def video(prompt,ref,out,seed):
  import torch
  from diffusers import LTXImageToVideoPipeline
  from diffusers.utils import load_image,export_to_video
- p=LTXImageToVideoPipeline.from_pretrained("Lightricks/LTX-Video-0.9.1",torch_dtype=torch.bfloat16 if torch.cuda.is_bf16_supported() else torch.float32)
+ p=LTXImageToVideoPipeline.from_pretrained("Lightricks/LTX-Video-0.9.1",torch_dtype=torch.bfloat16 if torch.cuda.is_bf16_supported() else torch.float16)
  p.enable_model_cpu_offload()
  p.vae.enable_tiling()
  frames=p(image=load_image(str(ref)),prompt=prompt,width=512,height=288,num_frames=49,num_inference_steps=20,guidance_scale=3,generator=torch.Generator("cpu").manual_seed(seed)).frames[0]
