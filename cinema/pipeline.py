@@ -49,7 +49,18 @@ def speak(speaker,text,clone,design):
   if not path.exists(): raise ValueError('Falta referencia privada '+speaker)
   d=json.loads(path.read_text())
   return clone(d['audio'],d['transcript'],text,d['consent'])
- raise ValueError('Registrar identidad sintética persistente antes de usar '+speaker)
+ path=ROOT/'synthetic'/(uuid.uuid5(uuid.NAMESPACE_URL,speaker).hex+'.json')
+ if not path.exists(): raise ValueError('Falta perfil sintético '+speaker)
+ d=json.loads(path.read_text())
+ return clone(d['audio'],d['transcript'],text,True)
+def register_synthetic(speaker,transcript,instruction,design):
+ if not speaker.strip() or speaker in ('VOC-001','VOC-002','VOC-003'): raise ValueError('Identidad reservada')
+ audio=design(transcript,instruction)
+ dest=import_track(audio)
+ folder=ROOT/'synthetic';folder.mkdir(exist_ok=True)
+ path=folder/(uuid.uuid5(uuid.NAMESPACE_URL,speaker).hex+'.json')
+ path.write_text(json.dumps({'audio':dest,'transcript':transcript,'instruction':instruction},ensure_ascii=False))
+ return speaker
 def mix(video,tracks):
  if not video: raise ValueError('Video requerido')
  tracks=json.loads(tracks) if isinstance(tracks,str) else tracks

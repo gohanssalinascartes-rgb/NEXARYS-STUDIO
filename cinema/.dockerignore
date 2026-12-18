@@ -1,0 +1,6 @@
+production_data/
+*.wav
+*.opus
+*.gguf
+*.sqlite
+*.db
