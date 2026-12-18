@@ -2,7 +2,7 @@ import os,sys,pathlib,subprocess,threading,json,secrets
 import gradio as gr
 import torch
 ROOT=pathlib.Path(__file__).resolve().parent
-status={'stage':'Servidor listo','version':'17','preview_engine':'AnimateLCM'}
+status={'stage':'Servidor listo','version':'18','preview_engine':'AnimateLCM'}
 lock=threading.Lock()
 def hardware():
  return {'gpu_available':torch.cuda.is_available(),'gpu':torch.cuda.get_device_name(0) if torch.cuda.is_available() else None,**status}
@@ -14,8 +14,11 @@ def run(raw):
    mode=d.get('mode')
    if mode not in ('audio_test','audio','video','fast_preview'): raise ValueError('Modo inválido')
    if mode=='fast_preview' or (mode=='video' and int(d.get('episode',-1))==0 and int(d.get('seconds',0))<=10 and d.get('profile')=='Bajo'):
-    import fast_preview
-    out=fast_preview.render(d,status)
+    import engine_router
+    out=engine_router.render(d,status)
+    if d.get('interpolate'):
+     import rife_adapter
+     out=rife_adapter.interpolate(out,int(d.get('interpolate')))
     status['stage']='Prueba visual sin audio lista'
     return out
    import fast_preview
@@ -52,7 +55,7 @@ def run(raw):
 def launch():
  password=secrets.token_urlsafe(24)
  with gr.Blocks(title='NEXARYS GPU') as app:
-  gr.Markdown('# NEXARYS GPU v17 — AnimateLCM')
+  gr.Markdown('# NEXARYS GPU v18 — selección de motores')
   gr.Button('Estado GPU').click(hardware,[],gr.JSON(),api_name='gpu_status',queue=False)
   req=gr.Textbox(label='Solicitud',value=json.dumps({'mode':'fast_preview','episode':0,'seconds':5,'profile':'Bajo','prompt':'Original cinematic anime sword combat, dynamic camera'}))
   gr.Button('Generar').click(run,req,gr.File(),api_name='web_generate')
