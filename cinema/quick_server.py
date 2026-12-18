@@ -2,7 +2,7 @@ import os,sys,pathlib,subprocess,threading,json,secrets
 import gradio as gr
 import torch
 ROOT=pathlib.Path(__file__).resolve().parent
-status={'stage':'Servidor listo','version':'18','preview_engine':'AnimateLCM','revision':'18.3-explicit-local'}
+status={'stage':'Servidor listo','version':'18','preview_engine':'AnimateLCM','revision':'18.4-source-check'}
 lock=threading.Lock()
 def hardware():
  return {'gpu_available':torch.cuda.is_available(),'gpu':torch.cuda.get_device_name(0) if torch.cuda.is_available() else None,**status}
@@ -14,14 +14,15 @@ def run(raw):
    mode=d.get('mode')
    if mode not in ('audio_test','audio','video','fast_preview'): raise ValueError('Modo inválido')
    if mode=='fast_preview' or (mode=='video' and int(d.get('episode',-1))==0 and int(d.get('seconds',0))<=10 and d.get('profile')=='Bajo'):
-    import engine_router
-    out=engine_router.render(d,status)
+    import engine_router_v184
+    status['router_source']=engine_router_v184.__file__
+    out=engine_router_v184.render(d,status)
     if d.get('interpolate'):
      import rife_adapter
      out=rife_adapter.interpolate(out,int(d.get('interpolate')))
     status['stage']='Prueba visual sin audio lista'
     return out
-   import fast_preview
+   import preview_local_v184 as fast_preview
    fast_preview.release()
    if not (ROOT/'.dependencies-ready').exists():
     status['stage']='Instalando dependencias de inferencia'
@@ -50,7 +51,10 @@ def run(raw):
    status['stage']='Resultado listo'
    return out
   except Exception as e:
+   import traceback
+   traceback.print_exc()
    status['stage']='Error: '+str(e)
+   status['traceback']=traceback.format_exc()[-3500:]
    raise gr.Error(str(e))
 def launch():
  password=secrets.token_urlsafe(24)
