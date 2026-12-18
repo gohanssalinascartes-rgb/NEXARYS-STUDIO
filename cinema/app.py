@@ -139,7 +139,22 @@ with gr.Blocks(title='NEXARYS STUDIO') as app:
         aid=gr.Textbox(label='ID persistente')
         ast=gr.JSON()
         av=gr.Video(label='Resultado audiovisual')
+        request_json=gr.Textbox(label='Solicitud JSON desde NEXARYS WEB',lines=4)
+        def load_request(raw):
+            import json
+            d=json.loads(raw)
+            return int(d['episode']),d['prompt'],int(d['seconds']),d['profile']
+        gr.Button('Cargar solicitud web').click(load_request,request_json,[ep,mp,sec,pf])
         gr.Button('Crear producción').click(auto.create,[mp,sec,ep,pf],aid)
+        def generate_now(prompt,seconds,episode,profile):
+            j=auto.create(prompt,seconds,episode,profile)
+            state,video=auto.render(j,pipe.planner,anime,clone,design)
+            return j,state,video
+        gr.Button('GENERAR VIDEO',variant='primary').click(generate_now,[mp,sec,ep,pf],[aid,ast,av])
+        def generate_test(prompt,seconds,profile):
+            if not 5<=int(seconds)<=180: raise gr.Error('Prueba de 5 a 180 segundos')
+            return generate_now(prompt,seconds,0,profile)
+        gr.Button('GENERAR VIDEO DE PRUEBA').click(generate_test,[mp,sec,pf],[aid,ast,av])
         gr.Button('Generar o reanudar').click(lambda j:auto.render(j,pipe.planner,anime,clone,design),aid,[ast,av])
         gr.Button('Estado').click(auto.status,aid,ast,queue=False)
         gr.Button('Pausar').click(auto.pause,aid,gr.Textbox(),queue=False)
