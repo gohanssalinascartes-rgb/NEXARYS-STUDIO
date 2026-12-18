@@ -12,7 +12,12 @@ def run(raw):
    d=json.loads(raw)
    if not torch.cuda.is_available(): raise RuntimeError('GPU no asignada')
    mode=d.get('mode')
-   if mode not in ('audio_test','audio','video'): raise ValueError('Modo inválido')
+   if mode not in ('audio_test','audio','video','fast_preview'): raise ValueError('Modo inválido')
+   if mode=='fast_preview' or (mode=='video' and int(d.get('episode',-1))==0 and int(d.get('seconds',0))<=10 and d.get('profile')=='Bajo'):
+    import fast_preview
+    out=fast_preview.render(d,status)
+    status['stage']='Prueba visual sin audio lista'
+    return out
    if not (ROOT/'.dependencies-ready').exists():
     status['stage']='Instalando dependencias de inferencia'
     subprocess.run([sys.executable,'-m','pip','install','-r',str(ROOT/'requirements.txt')],check=True)
