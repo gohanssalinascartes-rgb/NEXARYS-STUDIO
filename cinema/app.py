@@ -14,19 +14,21 @@ def clone(audio,transcript,text,consent):
             path=tempfile.mktemp(suffix='.wav'); sf.write(path,wavs[0],sr); return path
         finally:
             del model; gc.collect(); torch.cuda.empty_cache()
-def anime(prompt,seed):
+def anime(prompt,seed,profile='Alto'):
     if not prompt.strip(): raise gr.Error('Escribe una escena.')
     import torch
     from diffusers import WanPipeline, AutoencoderKLWan
     from diffusers.utils import export_to_video
     if not torch.cuda.is_available(): raise gr.Error('GPU no disponible.')
+    from performance import settings
+    height,width,steps=settings(profile)
     with lock:
         model_id='Wan-AI/Wan2.1-T2V-1.3B-Diffusers'
         vae=AutoencoderKLWan.from_pretrained(model_id,subfolder='vae',torch_dtype=torch.float32)
         pipe=WanPipeline.from_pretrained(model_id,vae=vae,torch_dtype=torch.bfloat16)
         pipe.enable_model_cpu_offload()
         try:
-            frames=pipe(prompt='Original cinematic Japanese 2D anime, fluid animation, '+prompt,negative_prompt='static slideshow, text, watermark, distorted anatomy',height=480,width=832,num_frames=81,num_inference_steps=30,generator=torch.Generator('cpu').manual_seed(int(seed))).frames[0]
+            frames=pipe(prompt='Original cinematic Japanese 2D anime, fluid animation, '+prompt,negative_prompt='static slideshow, text, watermark, distorted anatomy',height=height,width=width,num_frames=81,num_inference_steps=steps,generator=torch.Generator('cpu').manual_seed(int(seed))).frames[0]
             path=tempfile.mktemp(suffix='.mp4'); export_to_video(frames,path,fps=16); return path
         finally:
             del pipe,vae; gc.collect(); torch.cuda.empty_cache()
@@ -85,4 +87,21 @@ with gr.Blocks(title='NEXARYS STUDIO') as app:
         n=gr.Number(label='Índice de plano a reintentar (desde 0)',precision=0)
         gr.Button('Reintentar plano').click(prod.retry,[j,n],report)
         gr.Button('Exportar video').click(prod.export,j,gr.Video())
+    with gr.Tab('Prueba audiovisual y rendimiento'):
+        gr.Markdown('Prueba de hasta 180 segundos. Render de planos reales; voz y video se generan por separado hasta conectar montaje.')
+        test_prompt=gr.Textbox(value="Prueba NEXARYS: Maeryn narra junto al fuego «Escucha, Kaeryn. Todo comenzó antes de la luz». Libro antiguo animado, tinta y oro, Elythra surge del vacío violeta, siete primordiales tejen NEXARYS. Regreso al fuego: Kaeryn pregunta por el séptimo primordial. Mantener referencias visuales, movimiento real, voz autorizada de Maeryn y Kaeryn, respiraciones naturales, viento y fuego, sin música ni subtítulos. No revelar parentesco. Duración máxima 180 segundos.",label='Prompt maestro de prueba',lines=6)
+        profile=gr.Dropdown(['Bajo','Medio','Alto','Automático'],value='Automático',label='Rendimiento')
+        test_shots=gr.Textbox(label='Planos aprobados (uno por línea, máximo 35)',lines=8)
+        test_id=gr.Textbox(label='ID de prueba')
+        def test_create(master,shots):
+            lines=[s.strip() for s in shots.splitlines() if s.strip()]
+            if not 1<=len(lines)<=35: raise gr.Error('Se requieren 1–35 planos')
+            return prod.create('Prueba audiovisual','\n'.join(master+' Plano: '+s for s in lines))
+        gr.Button('Crear prueba').click(test_create,[test_prompt,test_shots],test_id)
+        gr.Button('Renderizar prueba').click(lambda j,p:prod.run(j,lambda s,n:anime(s,n,p)),[test_id,profile],gr.JSON())
+        gr.Button('Ver video de prueba').click(prod.export,test_id,gr.Video())
+        mins=gr.Number(value=45,label='Duración objetivo (min)')
+        measured=gr.Number(value=60,label='Segundos medidos por clip (60 es ejemplo, no medición)')
+        from performance import estimate
+        gr.Button('Estimar tiempo serial').click(estimate,[mins,measured],gr.JSON())
 if __name__=='__main__': app.queue(default_concurrency_limit=1).launch()
