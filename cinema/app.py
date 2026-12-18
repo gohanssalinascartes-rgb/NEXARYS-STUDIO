@@ -104,4 +104,29 @@ with gr.Blocks(title='NEXARYS STUDIO') as app:
         measured=gr.Number(value=60,label='Segundos medidos por clip (60 es ejemplo, no medición)')
         from performance import estimate
         gr.Button('Estimar tiempo serial').click(estimate,[mins,measured],gr.JSON())
+    import pipeline as pipe
+    with gr.Tab('Dirección automática CPU'):
+        master=gr.Textbox(label='Prompt único',lines=8)
+        seconds=gr.Number(value=30,label='Duración segundos',precision=0)
+        planned=gr.JSON(label='Plan de escenas y diálogos')
+        gr.Button('Interpretar prompt localmente').click(pipe.planner,[master,seconds],planned)
+        def plan_job(d):
+            return prod.create('Episodio automático','\n'.join(s['visual'].replace('\n',' ') for s in d['shots']))
+        gr.Button('Crear cola de video desde plan').click(plan_job,planned,j)
+    with gr.Tab('Identidades vocales privadas'):
+        vid=gr.Dropdown(['VOC-001','VOC-002','VOC-003'],label='Identidad')
+        ref=gr.Audio(type='filepath')
+        trans=gr.Textbox(label='Transcripción exacta')
+        yes=gr.Checkbox(label='Autorización expresa')
+        gr.Button('Registrar referencia privada').click(pipe.register_voice,[vid,ref,trans,yes],gr.Textbox())
+        line=gr.Textbox(label='Diálogo nuevo')
+        gr.Button('Generar diálogo por identidad').click(lambda v,t:pipe.speak(v,t,clone,design),[vid,line],gr.Audio())
+    with gr.Tab('Montaje multipista'):
+        source=gr.Video(label='Video original')
+        track=gr.Audio(type='filepath',label='Importar pista')
+        gr.Button('Guardar pista privada').click(pipe.import_track,track,gr.Textbox(label='Ruta para el editor'))
+        tracks=gr.Textbox(value='[]',label='Pistas JSON: path, start, offset, duration, gain, muted, kind',lines=8)
+        gr.Button('Mezclar pistas').click(pipe.mix,[source,tracks],gr.Video(label='Resultado combinado'))
+        lipaudio=gr.Audio(type='filepath',label='Diálogo para sincronizar')
+        gr.Button('Sincronizar labios (motor externo instalado)').click(pipe.lipsync,[source,lipaudio],gr.Video())
 if __name__=='__main__': app.queue(default_concurrency_limit=1).launch()
