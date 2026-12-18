@@ -1,0 +1,107 @@
+[
+  {
+    "id": 1,
+    "title": "Episodio 1 — Antes de la luz",
+    "canon_status": "base establecida; ampliación de dirección",
+    "continuity_in": "Libro junto al fuego antes de la luz",
+    "continuity_out": "Maeryn pide perdón; grieta celeste, voz Finalmente. Orden de captura vivo."
+  },
+  {
+    "id": 2,
+    "title": "Episodio 2 — Ecos de lo imposible",
+    "canon_status": "borrador ampliado pendiente de aprobación",
+    "continuity_in": "Grieta celeste, orden de captura vivo y derrumbe",
+    "continuity_out": "Una marca vibra bajo el suelo; ambos se refugian antes de investigar."
+  },
+  {
+    "id": 3,
+    "title": "Episodio 3 — La primera anomalía",
+    "canon_status": "borrador ampliado pendiente de aprobación",
+    "continuity_in": "Marca vibrante bajo el suelo; amistad inicial",
+    "continuity_out": "Maeryn reconoce un símbolo y guarda silencio cuando llaman a la puerta."
+  },
+  {
+    "id": 4,
+    "title": "Episodio 4 — El precio del silencio",
+    "canon_status": "borrador ampliado pendiente de aprobación",
+    "continuity_in": "Maeryn reconoce símbolo; llamada a la puerta",
+    "continuity_out": "Una orden de registro lleva el sello real; el grupo prepara refugio."
+  },
+  {
+    "id": 5,
+    "title": "Episodio 5 — La corona de ceniza",
+    "canon_status": "borrador ampliado pendiente de aprobación",
+    "continuity_in": "Orden de registro real; refugio preparado",
+    "continuity_out": "El soldado deja una advertencia sobre un traslado de detenidos."
+  },
+  {
+    "id": 6,
+    "title": "Episodio 6 — El juramento roto",
+    "canon_status": "borrador ampliado pendiente de aprobación",
+    "continuity_in": "Advertencia sobre traslado de detenidos",
+    "continuity_out": "Un contacto deja una señal de los Hijos del Silencio."
+  },
+  {
+    "id": 7,
+    "title": "Episodio 7 — Los hijos del silencio",
+    "canon_status": "borrador ampliado pendiente de aprobación",
+    "continuity_in": "Señal de los Hijos del Silencio",
+    "continuity_out": "El grupo alcanza una entrada marcada por cinco símbolos."
+  },
+  {
+    "id": 8,
+    "title": "Episodio 8 — El umbral de los planos",
+    "canon_status": "borrador ampliado pendiente de aprobación",
+    "continuity_in": "Entrada marcada por cinco símbolos",
+    "continuity_out": "Una resonancia deja temblor persistente en Kaeryn."
+  },
+  {
+    "id": 9,
+    "title": "Episodio 9 — Resonancia",
+    "canon_status": "borrador ampliado pendiente de aprobación",
+    "continuity_in": "Temblor persistente tras el umbral",
+    "continuity_out": "Un fragmento de memoria aparece al tocar una marca."
+  },
+  {
+    "id": 10,
+    "title": "Episodio 10 — La memoria perdida",
+    "canon_status": "borrador ampliado pendiente de aprobación",
+    "continuity_in": "Fragmento de memoria activado",
+    "continuity_out": "Llegan noticias de una disputa por el umbral."
+  },
+  {
+    "id": 11,
+    "title": "Episodio 11 — El equilibrio quebrado",
+    "canon_status": "borrador ampliado pendiente de aprobación",
+    "continuity_in": "Disputa entre facciones por el umbral",
+    "continuity_out": "El cielo pierde estrellas gradualmente."
+  },
+  {
+    "id": 12,
+    "title": "Episodio 12 — La noche sin estrellas",
+    "canon_status": "borrador ampliado pendiente de aprobación",
+    "continuity_in": "Cielo pierde estrellas; evacuación iniciada",
+    "continuity_out": "Un eco de Nhal llama desde la oscuridad."
+  },
+  {
+    "id": 13,
+    "title": "Episodio 13 — El llamado del vacío",
+    "canon_status": "borrador ampliado pendiente de aprobación",
+    "continuity_in": "Eco de Nhal y oscuridad persistente",
+    "continuity_out": "La señal se desplaza hacia una frontera vigilada."
+  },
+  {
+    "id": 14,
+    "title": "Episodio 14 — La última frontera",
+    "canon_status": "borrador ampliado pendiente de aprobación",
+    "continuity_in": "Señal desplazada hacia frontera vigilada",
+    "continuity_out": "Grieta creciente y decisión de contenerla juntos."
+  },
+  {
+    "id": 15,
+    "title": "Episodio 15 — El despertar",
+    "canon_status": "borrador ampliado pendiente de aprobación",
+    "continuity_in": "Grieta creciente; evacuación y decisión de contenerla",
+    "continuity_out": "Una señal desconocida anuncia temporada 2; paternidad de Zhaerys permanece sin confirmar."
+  }
+]
