@@ -1,6 +1,6 @@
-import json,sqlite3,uuid,pathlib,subprocess,threading,shutil
-ROOT=pathlib.Path('production_data').resolve()
-ROOT.mkdir(exist_ok=True)
+import json,sqlite3,uuid,pathlib,subprocess,threading,shutil,os
+ROOT=pathlib.Path(os.environ.get('NEXARYS_DATA_DIR','production_data')).resolve()
+ROOT.mkdir(parents=True,exist_ok=True)
 def db():
  c=sqlite3.connect(ROOT/'studio.db',timeout=30)
  c.row_factory=sqlite3.Row
