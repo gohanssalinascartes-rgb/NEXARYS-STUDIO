@@ -8,6 +8,14 @@ def planning_request(prompt,seconds,episode=0,scope=None):
  if scope is not None: payload['scope']=scope
  return GenerationRequest.from_dict(payload)
 
+class LocalServer:
+ def create_chat_completion(self, **payload):
+  from urllib.request import Request,urlopen
+  payload['max_tokens']=min(payload.get('max_tokens',1200),1200)
+  req=Request('http://127.0.0.1:8080/v1/chat/completions',data=json.dumps(payload).encode('utf-8'),headers={'Content-Type':'application/json'})
+  with urlopen(req,timeout=900) as response:
+   return json.load(response)
+
 def planner(prompt,seconds,episode=0,scope=None):
  from schemas import frame_spans,validate_shot,validate_plan
  from project_config import episode_info,load_config,pending_decisions
@@ -20,12 +28,17 @@ def planner(prompt,seconds,episode=0,scope=None):
  config=load_config();fps=config['master']['fps']
  spans=frame_spans(seconds,fps)
  model=os.environ.get('NEXARYS_GGUF')
- if not model or not pathlib.Path(model).is_file(): raise RuntimeError('Configurar NEXARYS_GGUF con modelo local GGUF')
- from llama_cpp import Llama
- llm=Llama(model_path=model,n_ctx=8192,n_threads=max(1,(os.cpu_count() or 2)-1),n_gpu_layers=0,verbose=False)
+ local_server=os.environ.get('NEXARYS_LOCAL_SERVER')=='1'
+ if local_server:
+  llm=LocalServer()
+ else:
+  if not model or not pathlib.Path(model).is_file(): raise RuntimeError('Configurar NEXARYS_GGUF con modelo local GGUF')
+  from llama_cpp import Llama
+  llm=Llama(model_path=model,n_ctx=8192,n_threads=max(1,(os.cpu_count() or 2)-1),n_gpu_layers=0,verbose=False)
  shots=[];count=len(spans)
- for start in range(0,count,8):
-  n=min(8,count-start)
+ batch_size=1 if local_server else 8
+ for start in range(0,count,batch_size):
+  n=min(batch_size,count-start)
   msg=f"""NEXARYS. Crea exactamente {n} planos consecutivos, de índice {start} a {start+n-1}, de una historia de {count} planos. Prompt: {prompt}
 Alcance {request.scope}; duración solicitada {seconds} segundos, sin ampliarla al episodio entero. Perfil técnico {config['master']}.
 Continuidad previa (solo contexto local, no reconocimiento visual): {json.dumps(shots[-2:],ensure_ascii=False)}
