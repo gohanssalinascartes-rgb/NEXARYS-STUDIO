@@ -8,10 +8,23 @@ def planning_request(prompt,seconds,episode=0,scope=None):
  if scope is not None: payload['scope']=scope
  return GenerationRequest.from_dict(payload)
 
+def shot_response_schema():
+ def obj(props):
+  return {'type':'object','properties':props,'required':list(props),'additionalProperties':False}
+ def arr(item):
+  return {'type':'array','items':item}
+ string={'type':'string'}
+ boolean={'type':'boolean'}
+ state=obj({'status':{'type':'string','enum':['unknown','proposed']},'characters':{'type':'object'},'location':{'type':['string','null']},'inventory':{'type':'object'},'knowledge':{'type':'object'}})
+ shot=obj({'visual':string,'dialogue':arr(obj({'speaker':string,'text':string})),'actors':arr(obj({'id':string,'mode':{'type':'string','enum':['present','memory','chronicle','narration']}})),'events':arr(string),'sound_effects':arr({'type':'string','enum':['wind','fire','magic','impact']}),'music':boolean,'lip_sync':boolean,'visible_speaker':string,'reveals_parentage':boolean,'state_in':state,'state_out':state})
+ shot['properties']['combat']=obj({'type':{'type':'string','enum':['sword','magic','mixed']},'action':string,'reaction':string,'cost':string,'consequence':string})
+ return obj({'shots':arr(shot)})
+
 class LocalServer:
  def create_chat_completion(self, **payload):
   from urllib.request import Request,urlopen
   payload['max_tokens']=min(payload.get('max_tokens',1200),1200)
+  payload['response_format']={'type':'json_object','schema':shot_response_schema()}
   req=Request('http://127.0.0.1:8080/v1/chat/completions',data=json.dumps(payload).encode('utf-8'),headers={'Content-Type':'application/json'})
   with urlopen(req,timeout=900) as response:
    return json.load(response)
@@ -44,6 +57,8 @@ Alcance {request.scope}; duración solicitada {seconds} segundos, sin ampliarla 
 Continuidad previa (solo contexto local, no reconocimiento visual): {json.dumps(shots[-2:],ensure_ascii=False)}
 Intervalos obligatorios (inicio,duración en fotogramas): {spans[start:start+n]}
 Devuelve JSON objeto con shots: lista de objetos con visual (UNA CADENA DE TEXTO, no objeto ni lista, que describa acción, cámara, iluminación y estilo), dialogue (lista de objetos speaker,text). Identificadores oficiales VOC-001 Kaeryn, VOC-002 pareja, VOC-003 Maeryn. Otros personajes identificados por nombre. Diálogo breve acorde a cada intervalo, usar perfiles vocales sintéticos originales, sin referencias humanas. Añade sound_effects lista de wind/fire/magic/impact, music booleano (sin música prólogo), lip_sync booleano solo un hablante visible y visible_speaker ID. Añade actors (id, mode: present/memory/chronicle/narration; declarar también cada hablante), events lista ORDENADA (maeryn_death episodio 3, mutual_love episodio 10, rhaiven_poisoned ANTES de kaeryn_conscious_magic episodio 12; prohibidos romantic_confession y formal_relationship), reveals_parentage booleano y combat (type sword/magic/mixed,action,reaction,cost,consequence) si hay pelea. Añade state_in y state_out objetos con status proposed o unknown, characters, location, inventory, knowledge; no inventes estados aprobados. Episodio {episode}. Respeta muerte de Maeryn y continuidad. Las decisiones creativas pendientes no se consideran aprobadas: {json.dumps(pending_decisions(),ensure_ascii=False)}"""
+  if local_server:
+   msg+='\nUsa listas JSON explícitas incluso vacías: events=[], dialogue=[], actors=[], sound_effects=[]. Si no hay hablante visible, visible_speaker es una cadena vacía y lip_sync es false. Estados desconocidos: status unknown, characters {}, location null, inventory {}, knowledge {}.'
   result=llm.create_chat_completion(messages=[{'role':'user','content':msg}],response_format={'type':'json_object'},max_tokens=6000,temperature=.3)
   raw=json.loads(result['choices'][0]['message']['content'])
   batch=raw.get('shots') if isinstance(raw,dict) else None
