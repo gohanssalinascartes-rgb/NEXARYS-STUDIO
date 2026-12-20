@@ -30,7 +30,7 @@ def planner(prompt,seconds,episode=0,scope=None):
 Alcance {request.scope}; duración solicitada {seconds} segundos, sin ampliarla al episodio entero. Perfil técnico {config['master']}.
 Continuidad previa (solo contexto local, no reconocimiento visual): {json.dumps(shots[-2:],ensure_ascii=False)}
 Intervalos obligatorios (inicio,duración en fotogramas): {spans[start:start+n]}
-Devuelve JSON objeto con shots: lista de objetos con visual (acción, cámara, iluminación, estilo), dialogue (lista de objetos speaker,text). Identificadores oficiales VOC-001 Kaeryn, VOC-002 pareja, VOC-003 Maeryn. Otros personajes identificados por nombre. Diálogo breve acorde a cada intervalo, no inventar voces autorizadas. Añade sound_effects lista de wind/fire/magic/impact, music booleano (sin música prólogo), lip_sync booleano solo un hablante visible y visible_speaker ID. Añade actors (id, mode: present/memory/chronicle/narration; declarar también cada hablante), events lista ORDENADA (maeryn_death episodio 3, mutual_love episodio 10, rhaiven_poisoned ANTES de kaeryn_conscious_magic episodio 12; prohibidos romantic_confession y formal_relationship), reveals_parentage booleano y combat (type sword/magic/mixed,action,reaction,cost,consequence) si hay pelea. Añade state_in y state_out objetos con status proposed o unknown, characters, location, inventory, knowledge; no inventes estados aprobados. Episodio {episode}. Respeta muerte de Maeryn y continuidad. Las decisiones creativas pendientes no se consideran aprobadas: {json.dumps(pending_decisions(),ensure_ascii=False)}"""
+Devuelve JSON objeto con shots: lista de objetos con visual (acción, cámara, iluminación, estilo), dialogue (lista de objetos speaker,text). Identificadores oficiales VOC-001 Kaeryn, VOC-002 pareja, VOC-003 Maeryn. Otros personajes identificados por nombre. Diálogo breve acorde a cada intervalo, usar perfiles vocales sintéticos originales, sin referencias humanas. Añade sound_effects lista de wind/fire/magic/impact, music booleano (sin música prólogo), lip_sync booleano solo un hablante visible y visible_speaker ID. Añade actors (id, mode: present/memory/chronicle/narration; declarar también cada hablante), events lista ORDENADA (maeryn_death episodio 3, mutual_love episodio 10, rhaiven_poisoned ANTES de kaeryn_conscious_magic episodio 12; prohibidos romantic_confession y formal_relationship), reveals_parentage booleano y combat (type sword/magic/mixed,action,reaction,cost,consequence) si hay pelea. Añade state_in y state_out objetos con status proposed o unknown, characters, location, inventory, knowledge; no inventes estados aprobados. Episodio {episode}. Respeta muerte de Maeryn y continuidad. Las decisiones creativas pendientes no se consideran aprobadas: {json.dumps(pending_decisions(),ensure_ascii=False)}"""
   result=llm.create_chat_completion(messages=[{'role':'user','content':msg}],response_format={'type':'json_object'},max_tokens=6000,temperature=.3)
   raw=json.loads(result['choices'][0]['message']['content'])
   batch=raw.get('shots') if isinstance(raw,dict) else None
@@ -49,30 +49,32 @@ Devuelve JSON objeto con shots: lista de objetos con visual (acción, cámara, i
        'pending_decisions':pending_decisions(),
        'sequences':[{'id':f'seq-{i//24:03d}','shot_ids':[s['id'] for s in shots[i:i+24]]} for i in range(0,count,24)]}
  return validate_plan(plan)
+VOICE_PROFILES={
+ 'VOC-001':'Young adult male, warm clear tenor, expressive and determined',
+ 'VOC-002':'Young adult male, warm mellow midrange, affectionate and protective',
+ 'VOC-003':'Adult female, elegant firm lower register',
+ 'Kaeryn':'Young adult male, warm clear tenor, expressive and determined',
+ 'Elytra':'Young adult female, gentle mysterious luminous voice',
+ 'Abuela':'Elderly female, warm wise storyteller, natural pauses',
+ 'Maeryn':'Adult female, elegant firm lower register',
+}
 def register_voice(voice_id,audio,transcript,consent):
- if not consent or not transcript.strip() or not audio: raise ValueError('Autorización, audio y transcripción obligatorios')
- if voice_id not in ('VOC-001','VOC-002','VOC-003'): raise ValueError('Identidad no admitida')
- clean=prod.clean(audio)
- path=ROOT/(voice_id+'.json')
- path.write_text(json.dumps({'audio':clean,'transcript':transcript,'consent':True},ensure_ascii=False))
- return voice_id
+ raise ValueError('NEXARYS: referencias humanas y clonación deshabilitadas')
 def speak(speaker,text,clone,design):
- if speaker in ('VOC-001','VOC-002','VOC-003'):
-  path=ROOT/(speaker+'.json')
-  if not path.exists(): raise ValueError('Falta referencia privada '+speaker)
-  d=json.loads(path.read_text())
-  return clone(d['audio'],d['transcript'],text,d['consent'])
+ if not text.strip(): raise ValueError('Diálogo vacío')
+ profile=VOICE_PROFILES.get(speaker)
  path=ROOT/'synthetic'/(uuid.uuid5(uuid.NAMESPACE_URL,speaker).hex+'.json')
- if not path.exists(): raise ValueError('Falta perfil sintético '+speaker)
- d=json.loads(path.read_text())
- return clone(d['audio'],d['transcript'],text,True)
+ if path.exists():
+  d=json.loads(path.read_text(encoding='utf-8'))
+  if d.get('origin')=='original_design': profile=d['instruction']
+ if not profile: raise ValueError('Registrar perfil original para '+speaker)
+ return design(text,profile+'. Natural Latin American Spanish, expressive acting, contextual emotion, natural pauses and pitch variation; no imitation of real people.')
 def register_synthetic(speaker,transcript,instruction,design):
- if not speaker.strip() or speaker in ('VOC-001','VOC-002','VOC-003'): raise ValueError('Identidad reservada')
+ if not speaker.strip() or not instruction.strip(): raise ValueError('Identidad y descripción requeridas')
  audio=design(transcript,instruction)
- dest=import_track(audio)
  folder=ROOT/'synthetic';folder.mkdir(exist_ok=True)
  path=folder/(uuid.uuid5(uuid.NAMESPACE_URL,speaker).hex+'.json')
- path.write_text(json.dumps({'audio':dest,'transcript':transcript,'instruction':instruction},ensure_ascii=False))
+ path.write_text(json.dumps({'origin':'original_design','instruction':instruction,'preview':import_track(audio)},ensure_ascii=False),encoding='utf-8')
  return speaker
 def mix(video,tracks):
  if not video: raise ValueError('Video requerido')
