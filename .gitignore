@@ -1,4 +1,34 @@
 engines/
-.env
 __pycache__/
 plan.json
+
+# Local environments and credentials (keep shareable templates).
+.env
+.env.*
+!.env.example
+!.env.template
+.venv/
+venv/
+env/
+envs/
+secrets/
+credentials.json
+*.pem
+*.key
+
+# Private/generated state, not source or example manifests.
+model_cache/
+.cache/
+cache/
+checkpoints/
+production_data/
+voice_refs/
+voice_references/
+voices/private/
+voices/references/
+*.gguf
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+*.onnx

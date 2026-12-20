@@ -2,40 +2,53 @@
 import os,json,uuid,pathlib,subprocess,math
 import production as prod
 ROOT=prod.ROOT
-def planner(prompt,seconds,episode=0):
- seconds=int(seconds)
- episode=int(episode)
- if not 0<=episode<=15: raise ValueError('Episodio inválido')
+def planning_request(prompt,seconds,episode=0,scope=None):
+ from schemas import GenerationRequest
+ payload={'mode':'video','prompt':prompt,'seconds':seconds,'episode':episode}
+ if scope is not None: payload['scope']=scope
+ return GenerationRequest.from_dict(payload)
+
+def planner(prompt,seconds,episode=0,scope=None):
+ from schemas import frame_spans,validate_shot,validate_plan
+ from project_config import episode_info,load_config,pending_decisions
+ request=planning_request(prompt,seconds,episode,scope)
+ seconds=request.seconds;episode=request.episode
  if episode:
-  season=json.loads(pathlib.Path(__file__).with_name('season01.json').read_text())
-  ep=season['episodes'][episode-1]
-  prompt=ep['prompt']+'\nInstrucciones adicionales compatibles: '+prompt
-  seconds=ep['duration']*60
- if not 5<=seconds<=2700: raise ValueError('Duración 5–2700 s')
+  ep=episode_info(episode)
+  prompt=ep['prompt']+'\nInstrucciones adicionales compatibles: '+request.prompt
+ else: prompt=request.prompt
+ config=load_config();fps=config['master']['fps']
+ spans=frame_spans(seconds,fps)
  model=os.environ.get('NEXARYS_GGUF')
  if not model or not pathlib.Path(model).is_file(): raise RuntimeError('Configurar NEXARYS_GGUF con modelo local GGUF')
  from llama_cpp import Llama
  llm=Llama(model_path=model,n_ctx=8192,n_threads=max(1,(os.cpu_count() or 2)-1),n_gpu_layers=0,verbose=False)
- shots=[]
- count=math.ceil(seconds/(81/16))
+ shots=[];count=len(spans)
  for start in range(0,count,8):
   n=min(8,count-start)
   msg=f"""NEXARYS. Crea exactamente {n} planos consecutivos, de índice {start} a {start+n-1}, de una historia de {count} planos. Prompt: {prompt}
-Continuidad previa: {json.dumps(shots[-2:],ensure_ascii=False)}
-Devuelve JSON objeto con shots: lista de objetos con visual (acción, cámara, iluminación, estilo), dialogue (lista de objetos speaker,text). Identificadores oficiales VOC-001 Kaeryn, VOC-002 pareja, VOC-003 Maeryn. Otros personajes identificados por nombre. Diálogo breve para 5 segundos, no inventar voces autorizadas. Añade sound_effects lista de wind/fire/magic/impact, music booleano (sin música prólogo), lip_sync booleano solo un hablante visible y visible_speaker ID. Añade actors (id, mode: present/memory/chronicle/narration), events (lista: maeryn_death episodio 3, mutual_love episodio 10, rhaiven_poisoned y luego kaeryn_conscious_magic episodio 12; prohibidos romantic_confession y formal_relationship), reveals_parentage booleano y combat (type sword/magic/mixed,action,reaction,cost,consequence) si hay pelea. Episodio {episode}. Respeta muerte de Maeryn y continuidad."""
-  result=llm.create_chat_completion(messages=[{'role':'user','content':msg}],response_format={'type':'json_object'},max_tokens=3500,temperature=.3)
-  batch=json.loads(result['choices'][0]['message']['content'])['shots']
-  if len(batch)!=n: raise ValueError('Plan incompleto: reintentar')
-  for s in batch:
-   if not isinstance(s.get('visual'),str) or not isinstance(s.get('dialogue'),list): raise ValueError('Plano inválido')
-   for d in s['dialogue']:
-    if not isinstance(d.get('speaker'),str) or not isinstance(d.get('text'),str): raise ValueError('Diálogo inválido')
+Alcance {request.scope}; duración solicitada {seconds} segundos, sin ampliarla al episodio entero. Perfil técnico {config['master']}.
+Continuidad previa (solo contexto local, no reconocimiento visual): {json.dumps(shots[-2:],ensure_ascii=False)}
+Intervalos obligatorios (inicio,duración en fotogramas): {spans[start:start+n]}
+Devuelve JSON objeto con shots: lista de objetos con visual (acción, cámara, iluminación, estilo), dialogue (lista de objetos speaker,text). Identificadores oficiales VOC-001 Kaeryn, VOC-002 pareja, VOC-003 Maeryn. Otros personajes identificados por nombre. Diálogo breve acorde a cada intervalo, no inventar voces autorizadas. Añade sound_effects lista de wind/fire/magic/impact, music booleano (sin música prólogo), lip_sync booleano solo un hablante visible y visible_speaker ID. Añade actors (id, mode: present/memory/chronicle/narration; declarar también cada hablante), events lista ORDENADA (maeryn_death episodio 3, mutual_love episodio 10, rhaiven_poisoned ANTES de kaeryn_conscious_magic episodio 12; prohibidos romantic_confession y formal_relationship), reveals_parentage booleano y combat (type sword/magic/mixed,action,reaction,cost,consequence) si hay pelea. Añade state_in y state_out objetos con status proposed o unknown, characters, location, inventory, knowledge; no inventes estados aprobados. Episodio {episode}. Respeta muerte de Maeryn y continuidad. Las decisiones creativas pendientes no se consideran aprobadas: {json.dumps(pending_decisions(),ensure_ascii=False)}"""
+  result=llm.create_chat_completion(messages=[{'role':'user','content':msg}],response_format={'type':'json_object'},max_tokens=6000,temperature=.3)
+  raw=json.loads(result['choices'][0]['message']['content'])
+  batch=raw.get('shots') if isinstance(raw,dict) else None
+  if not isinstance(batch,list) or len(batch)!=n: raise ValueError('Plan incompleto: reintentar')
+  for offset,s in enumerate(batch):
+   validate_shot(s)
+   index=start+offset;begin,length=spans[index]
+   s.update(id=f'shot-{index:05d}',start_frame=begin,duration_frames=length)
   shots.extend(batch)
  if episode:
   from continuity import validate
-  errors=validate(int(episode),shots)
+  errors=validate(episode,shots,strict=True,require_milestones=request.scope=='episode')
   if errors: raise ValueError('; '.join(errors))
- return {'shots':shots,'target_seconds':seconds}
+ plan={'schema_version':1,'shots':shots,'target_seconds':seconds,'fps':fps,
+       'episode':episode,'scope':request.scope,'status':'proposed',
+       'pending_decisions':pending_decisions(),
+       'sequences':[{'id':f'seq-{i//24:03d}','shot_ids':[s['id'] for s in shots[i:i+24]]} for i in range(0,count,24)]}
+ return validate_plan(plan)
 def register_voice(voice_id,audio,transcript,consent):
  if not consent or not transcript.strip() or not audio: raise ValueError('Autorización, audio y transcripción obligatorios')
  if voice_id not in ('VOC-001','VOC-002','VOC-003'): raise ValueError('Identidad no admitida')

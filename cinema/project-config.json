@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "project_id": "nexarys",
+  "title": "NEXARYS STUDIO",
+  "episode_seconds": {"min": 2100, "max": 2700},
+  "preview_seconds": {"min": 5, "max": 180},
+  "master": {"resolution": "720p", "width": 1280, "height": 720, "fps": 24, "aspect_ratio": "16:9", "sample_rate": 48000},
+  "delivery": {"resolution": "720p", "fps": 60, "status": "pending_validation", "native_frames": false},
+  "native_clip": {"frames": 81, "fps": 16},
+  "profiles": ["Bajo", "Medio", "Alto", "Automático"],
+  "modes": ["video", "audio", "audio_test", "fast_preview", "pretrained"],
+  "pretrained_seconds": 30,
+  "canon_decisions": [
+    {"id": "relationship-status", "status": "pending", "description": "Conciliar pareja establecida en la continuidad antigua con enamoramiento interior en episodio 10 y confesión solo en temporada 2.", "sources": ["prompts/continuidad-temporada01.json", "prompts/progresion-kaeryn.json", "prompts/relaciones-temporada01.json"]},
+    {"id": "character-approval", "status": "pending", "description": "Confirmar nombres, diseños y hojas de personajes; los perfiles actuales contienen propuestas, no activos visuales aprobados.", "sources": ["cinema/characters-season01.json", "cinema/season01.json"]},
+    {"id": "maeryn-aggressor", "status": "pending", "description": "Confirmar identidad del agresor y reino invasor; no transformar la propuesta sobre Vaelrik en un hecho aprobado.", "sources": ["cinema/season01.json", "prompts/continuidad-temporada01.json"]},
+    {"id": "poison-placement", "status": "pending", "description": "Confirmar ubicación propuesta del envenenamiento en episodio 12; las reglas estructurales actuales conservan esa ubicación provisional.", "sources": ["prompts/progresion-kaeryn.json"]},
+    {"id": "delivery-format", "status": "pending", "description": "El perfil técnico actual produce 16:9 720p24. Conciliar petición antigua 21:9 y entrega 720p60; no afirmar 60 fps nativos ni interpolación validada.", "sources": ["prompts/temporada-01/episodio-01.txt", "prompts/regla-maestra.txt"]}
+  ]
+}
