@@ -1,0 +1,304 @@
+{
+  "extracted": [
+    {
+      "name": "head",
+      "source_box": [
+        5,
+        8,
+        85,
+        100
+      ],
+      "width": 59,
+      "height": 79,
+      "visual_validated": false
+    },
+    {
+      "name": "hair_front",
+      "source_box": [
+        91,
+        4,
+        176,
+        109
+      ],
+      "width": 66,
+      "height": 91,
+      "visual_validated": false
+    },
+    {
+      "name": "hair_accessory",
+      "source_box": [
+        177,
+        2,
+        219,
+        108
+      ],
+      "width": 30,
+      "height": 93,
+      "visual_validated": false
+    },
+    {
+      "name": "hair_front_long",
+      "source_box": [
+        207,
+        0,
+        323,
+        153
+      ],
+      "width": 109,
+      "height": 139,
+      "visual_validated": false
+    },
+    {
+      "name": "hair_strand",
+      "source_box": [
+        312,
+        5,
+        346,
+        99
+      ],
+      "width": 20,
+      "height": 63,
+      "visual_validated": false
+    },
+    {
+      "name": "hair_back",
+      "source_box": [
+        329,
+        0,
+        449,
+        207
+      ],
+      "width": 116,
+      "height": 196,
+      "visual_validated": false
+    },
+    {
+      "name": "torso",
+      "source_box": [
+        5,
+        102,
+        112,
+        229
+      ],
+      "width": 98,
+      "height": 113,
+      "visual_validated": false
+    },
+    {
+      "name": "sleeve_original",
+      "source_box": [
+        108,
+        113,
+        185,
+        209
+      ],
+      "width": 73,
+      "height": 86,
+      "visual_validated": false
+    },
+    {
+      "name": "skirt_front",
+      "source_box": [
+        2,
+        234,
+        115,
+        370
+      ],
+      "width": 107,
+      "height": 125,
+      "visual_validated": false
+    },
+    {
+      "name": "skirt_variant",
+      "source_box": [
+        112,
+        211,
+        219,
+        348
+      ],
+      "width": 105,
+      "height": 125,
+      "visual_validated": false
+    },
+    {
+      "name": "skirt_back",
+      "source_box": [
+        210,
+        211,
+        386,
+        446
+      ],
+      "width": 172,
+      "height": 226,
+      "visual_validated": false
+    },
+    {
+      "name": "arm_guard",
+      "source_box": [
+        354,
+        211,
+        428,
+        332
+      ],
+      "width": 71,
+      "height": 113,
+      "visual_validated": false
+    },
+    {
+      "name": "boot_variant_01",
+      "source_box": [
+        430,
+        237,
+        463,
+        334
+      ],
+      "width": 23,
+      "height": 89,
+      "visual_validated": false
+    },
+    {
+      "name": "boot_variant_02",
+      "source_box": [
+        466,
+        236,
+        502,
+        334
+      ],
+      "width": 18,
+      "height": 68,
+      "visual_validated": false
+    },
+    {
+      "name": "pelvis",
+      "source_box": [
+        106,
+        349,
+        203,
+        446
+      ],
+      "width": 82,
+      "height": 90,
+      "visual_validated": false
+    },
+    {
+      "name": "belt_variant",
+      "source_box": [
+        10,
+        382,
+        99,
+        435
+      ],
+      "width": 81,
+      "height": 41,
+      "visual_validated": false
+    },
+    {
+      "name": "belt",
+      "source_box": [
+        427,
+        199,
+        502,
+        230
+      ],
+      "width": 67,
+      "height": 21,
+      "visual_validated": false
+    },
+    {
+      "name": "hand_01",
+      "source_box": [
+        392,
+        333,
+        427,
+        382
+      ],
+      "width": 26,
+      "height": 40,
+      "visual_validated": false
+    },
+    {
+      "name": "hand_02",
+      "source_box": [
+        432,
+        333,
+        462,
+        379
+      ],
+      "width": 25,
+      "height": 31,
+      "visual_validated": false
+    },
+    {
+      "name": "hand_03",
+      "source_box": [
+        465,
+        333,
+        500,
+        382
+      ],
+      "width": 25,
+      "height": 39,
+      "visual_validated": false
+    },
+    {
+      "name": "hand_04",
+      "source_box": [
+        393,
+        382,
+        427,
+        434
+      ],
+      "width": 26,
+      "height": 40,
+      "visual_validated": false
+    },
+    {
+      "name": "hand_05",
+      "source_box": [
+        431,
+        380,
+        464,
+        434
+      ],
+      "width": 24,
+      "height": 37,
+      "visual_validated": false
+    },
+    {
+      "name": "hand_06",
+      "source_box": [
+        465,
+        382,
+        501,
+        434
+      ],
+      "width": 24,
+      "height": 39,
+      "visual_validated": false
+    }
+  ],
+  "warnings": [],
+  "video_generated": false,
+  "available_parts": 11,
+  "missing_parts": [
+    "neck",
+    "mouth",
+    "eye_left",
+    "eye_right",
+    "brow_left",
+    "brow_right",
+    "accessory",
+    "upper_arm_left",
+    "forearm_left",
+    "thigh_left",
+    "shin_left",
+    "hair_left",
+    "sleeve_left",
+    "upper_arm_right",
+    "forearm_right",
+    "thigh_right",
+    "shin_right",
+    "hair_right",
+    "sleeve_right"
+  ]
+}

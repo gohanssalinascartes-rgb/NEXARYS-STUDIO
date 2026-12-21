@@ -3,7 +3,7 @@
     "name": "head",
     "bone": "head",
     "file": "parts/head.png",
-    "available": false
+    "available": true
   },
   {
     "name": "neck",
@@ -15,25 +15,25 @@
     "name": "torso",
     "bone": "chest",
     "file": "parts/torso.png",
-    "available": false
+    "available": true
   },
   {
     "name": "pelvis",
     "bone": "pelvis",
     "file": "parts/pelvis.png",
-    "available": false
+    "available": true
   },
   {
     "name": "hair_front",
     "bone": "head",
     "file": "parts/hair_front.png",
-    "available": false
+    "available": true
   },
   {
     "name": "hair_back",
     "bone": "hair_back",
     "file": "parts/hair_back.png",
-    "available": false
+    "available": true
   },
   {
     "name": "mouth",
@@ -69,13 +69,13 @@
     "name": "skirt_front",
     "bone": "skirt_front",
     "file": "parts/skirt_front.png",
-    "available": false
+    "available": true
   },
   {
     "name": "skirt_back",
     "bone": "skirt_back",
     "file": "parts/skirt_back.png",
-    "available": false
+    "available": true
   },
   {
     "name": "accessory",
@@ -99,7 +99,7 @@
     "name": "hand_left",
     "bone": "hand_L",
     "file": "parts/hand_left.png",
-    "available": false
+    "available": true
   },
   {
     "name": "thigh_left",
@@ -117,7 +117,7 @@
     "name": "foot_left",
     "bone": "foot_L",
     "file": "parts/foot_left.png",
-    "available": false
+    "available": true
   },
   {
     "name": "hair_left",
@@ -147,7 +147,7 @@
     "name": "hand_right",
     "bone": "hand_R",
     "file": "parts/hand_right.png",
-    "available": false
+    "available": true
   },
   {
     "name": "thigh_right",
@@ -165,7 +165,7 @@
     "name": "foot_right",
     "bone": "foot_R",
     "file": "parts/foot_right.png",
-    "available": false
+    "available": true
   },
   {
     "name": "hair_right",
