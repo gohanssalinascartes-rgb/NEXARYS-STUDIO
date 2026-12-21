@@ -1,0 +1,87 @@
+{
+  "episode": 1,
+  "season": 1,
+  "status": "draft",
+  "fps": 24,
+  "duration_seconds": 2400,
+  "scenes": [
+    {
+      "id": "SC01",
+      "duration": 180,
+      "description": "Prologo de los siete Primordiales",
+      "status": "awaiting_screenplay"
+    },
+    {
+      "id": "SC02",
+      "duration": 120,
+      "description": "La abuela cuenta la historia",
+      "status": "awaiting_screenplay"
+    },
+    {
+      "id": "SC03",
+      "duration": 180,
+      "description": "Presentacion del reino en ruinas",
+      "status": "awaiting_screenplay"
+    },
+    {
+      "id": "SC04",
+      "duration": 180,
+      "description": "Vida cotidiana de Kaeryn",
+      "status": "awaiting_screenplay"
+    },
+    {
+      "id": "SC05",
+      "duration": 180,
+      "description": "Conflicto social y escasez",
+      "status": "awaiting_screenplay"
+    },
+    {
+      "id": "SC06",
+      "duration": 180,
+      "description": "Presentacion de personajes",
+      "status": "awaiting_screenplay"
+    },
+    {
+      "id": "SC07",
+      "duration": 180,
+      "description": "Reclutamiento de adolescentes",
+      "status": "awaiting_screenplay"
+    },
+    {
+      "id": "SC08",
+      "duration": 180,
+      "description": "Conflicto con las autoridades",
+      "status": "awaiting_screenplay"
+    },
+    {
+      "id": "SC09",
+      "duration": 180,
+      "description": "Descubrimiento de un peligro",
+      "status": "awaiting_screenplay"
+    },
+    {
+      "id": "SC10",
+      "duration": 180,
+      "description": "Preparacion y decisiones",
+      "status": "awaiting_screenplay"
+    },
+    {
+      "id": "SC11",
+      "duration": 240,
+      "description": "Conflicto principal del episodio",
+      "status": "awaiting_screenplay"
+    },
+    {
+      "id": "SC12",
+      "duration": 180,
+      "description": "Consecuencias del enfrentamiento",
+      "status": "awaiting_screenplay"
+    },
+    {
+      "id": "SC13",
+      "duration": 240,
+      "description": "Resolucion parcial y final abierto",
+      "status": "awaiting_screenplay"
+    }
+  ]
+}

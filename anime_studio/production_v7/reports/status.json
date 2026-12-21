@@ -1,0 +1,19 @@
+{
+  "versions": [
+    4,
+    5,
+    6,
+    7
+  ],
+  "clips": 8,
+  "animation_frames": 70,
+  "processed_sheets": 0,
+  "xsheets": 8,
+  "missing_asset_groups": 24,
+  "missing_drawings": 210,
+  "episode_1_minutes": 40.0,
+  "rhubarb_found": true,
+  "new_original_art_generated": 0,
+  "video_generated": false,
+  "production_ready": false
+}

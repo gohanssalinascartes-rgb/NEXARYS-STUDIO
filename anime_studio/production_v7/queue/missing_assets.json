@@ -1,0 +1,194 @@
+[
+  {
+    "character": "Elytra",
+    "action": "idle",
+    "required": 6,
+    "available": 0,
+    "missing": 6,
+    "status": "original_art_required"
+  },
+  {
+    "character": "Elytra",
+    "action": "walk",
+    "required": 8,
+    "available": 0,
+    "missing": 8,
+    "status": "original_art_required"
+  },
+  {
+    "character": "Elytra",
+    "action": "run",
+    "required": 8,
+    "available": 0,
+    "missing": 8,
+    "status": "original_art_required"
+  },
+  {
+    "character": "Elytra",
+    "action": "talk",
+    "required": 8,
+    "available": 0,
+    "missing": 8,
+    "status": "original_art_required"
+  },
+  {
+    "character": "Elytra",
+    "action": "jump",
+    "required": 8,
+    "available": 0,
+    "missing": 8,
+    "status": "original_art_required"
+  },
+  {
+    "character": "Elytra",
+    "action": "magic",
+    "required": 12,
+    "available": 0,
+    "missing": 12,
+    "status": "original_art_required"
+  },
+  {
+    "character": "Elytra",
+    "action": "combat",
+    "required": 12,
+    "available": 0,
+    "missing": 12,
+    "status": "original_art_required"
+  },
+  {
+    "character": "Elytra",
+    "action": "turnaround",
+    "required": 8,
+    "available": 0,
+    "missing": 8,
+    "status": "original_art_required"
+  },
+  {
+    "character": "Kaeryn_Vhal",
+    "action": "idle",
+    "required": 6,
+    "available": 0,
+    "missing": 6,
+    "status": "original_art_required"
+  },
+  {
+    "character": "Kaeryn_Vhal",
+    "action": "walk",
+    "required": 8,
+    "available": 0,
+    "missing": 8,
+    "status": "original_art_required"
+  },
+  {
+    "character": "Kaeryn_Vhal",
+    "action": "run",
+    "required": 8,
+    "available": 0,
+    "missing": 8,
+    "status": "original_art_required"
+  },
+  {
+    "character": "Kaeryn_Vhal",
+    "action": "talk",
+    "required": 8,
+    "available": 0,
+    "missing": 8,
+    "status": "original_art_required"
+  },
+  {
+    "character": "Kaeryn_Vhal",
+    "action": "jump",
+    "required": 8,
+    "available": 0,
+    "missing": 8,
+    "status": "original_art_required"
+  },
+  {
+    "character": "Kaeryn_Vhal",
+    "action": "magic",
+    "required": 12,
+    "available": 0,
+    "missing": 12,
+    "status": "original_art_required"
+  },
+  {
+    "character": "Kaeryn_Vhal",
+    "action": "combat",
+    "required": 12,
+    "available": 0,
+    "missing": 12,
+    "status": "original_art_required"
+  },
+  {
+    "character": "Kaeryn_Vhal",
+    "action": "turnaround",
+    "required": 8,
+    "available": 0,
+    "missing": 8,
+    "status": "original_art_required"
+  },
+  {
+    "character": "Rhaiven",
+    "action": "idle",
+    "required": 6,
+    "available": 0,
+    "missing": 6,
+    "status": "original_art_required"
+  },
+  {
+    "character": "Rhaiven",
+    "action": "walk",
+    "required": 8,
+    "available": 0,
+    "missing": 8,
+    "status": "original_art_required"
+  },
+  {
+    "character": "Rhaiven",
+    "action": "run",
+    "required": 8,
+    "available": 0,
+    "missing": 8,
+    "status": "original_art_required"
+  },
+  {
+    "character": "Rhaiven",
+    "action": "talk",
+    "required": 8,
+    "available": 0,
+    "missing": 8,
+    "status": "original_art_required"
+  },
+  {
+    "character": "Rhaiven",
+    "action": "jump",
+    "required": 8,
+    "available": 0,
+    "missing": 8,
+    "status": "original_art_required"
+  },
+  {
+    "character": "Rhaiven",
+    "action": "magic",
+    "required": 12,
+    "available": 0,
+    "missing": 12,
+    "status": "original_art_required"
+  },
+  {
+    "character": "Rhaiven",
+    "action": "combat",
+    "required": 12,
+    "available": 0,
+    "missing": 12,
+    "status": "original_art_required"
+  },
+  {
+    "character": "Rhaiven",
+    "action": "turnaround",
+    "required": 8,
+    "available": 0,
+    "missing": 8,
+    "status": "original_art_required"
+  }
+]
