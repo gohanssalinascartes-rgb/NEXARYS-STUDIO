@@ -1,24 +1,35 @@
 {
+  "imported_parts": [],
+  "engine": "Blender",
   "bone_motion_test": true,
-  "bones": 41,
-  "facial_artwork_validated": false,
-  "smooth_weighting_validated": false,
-  "facial_controls_created": true,
   "version": "2.79 (sub 0)",
   "video_generated": false,
-  "synfig_export_validated": false,
-  "imported_parts": [],
-  "visual_alignment_validated": false,
-  "engine": "Blender",
-  "secondary_controls": [
-    "hair_L",
-    "hair_R",
-    "hair_tip_L",
-    "hair_tip_R",
-    "hair_back",
-    "hair_back_tip",
-    "skirt_front",
-    "skirt_back"
+  "facial_artwork_validated": false,
+  "ik_constraints": [
+    {
+      "target": "IK_hand_L",
+      "bone": "forearm_L",
+      "influence": 0.0,
+      "type": "IK"
+    },
+    {
+      "target": "IK_foot_L",
+      "bone": "shin_L",
+      "influence": 0.0,
+      "type": "IK"
+    },
+    {
+      "target": "IK_hand_R",
+      "bone": "forearm_R",
+      "influence": 0.0,
+      "type": "IK"
+    },
+    {
+      "target": "IK_foot_R",
+      "bone": "shin_R",
+      "influence": 0.0,
+      "type": "IK"
+    }
   ],
   "missing_parts": [
     "head",
@@ -52,31 +63,20 @@
     "hair_right",
     "sleeve_right"
   ],
+  "visual_alignment_validated": false,
+  "bones": 41,
+  "facial_controls_created": true,
+  "smooth_weighting_validated": false,
   "production_ready": false,
-  "ik_constraints": [
-    {
-      "type": "IK",
-      "bone": "forearm_L",
-      "target": "IK_hand_L",
-      "influence": 0.0
-    },
-    {
-      "type": "IK",
-      "bone": "shin_L",
-      "target": "IK_foot_L",
-      "influence": 0.0
-    },
-    {
-      "type": "IK",
-      "bone": "forearm_R",
-      "target": "IK_hand_R",
-      "influence": 0.0
-    },
-    {
-      "type": "IK",
-      "bone": "shin_R",
-      "target": "IK_foot_R",
-      "influence": 0.0
-    }
-  ]
+  "secondary_controls": [
+    "hair_L",
+    "hair_R",
+    "hair_tip_L",
+    "hair_tip_R",
+    "hair_back",
+    "hair_back_tip",
+    "skirt_front",
+    "skirt_back"
+  ],
+  "synfig_export_validated": false
 }
