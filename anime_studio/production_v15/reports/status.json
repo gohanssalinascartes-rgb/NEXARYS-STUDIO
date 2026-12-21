@@ -1,0 +1,29 @@
+{
+  "versions": [
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "original_animation_frames": 70,
+  "clips": 8,
+  "sequence_frame_limit": null,
+  "fps": 24,
+  "target_resolution": [
+    1920,
+    1080
+  ],
+  "basic_library_target": 2460,
+  "missing_original_drawings": 2390,
+  "generation_batches": 302,
+  "voice_profiles": 4,
+  "voice_files_detected": 6,
+  "rhubarb_available": true,
+  "original_art_generated": 0,
+  "video_generated": false,
+  "production_ready": false
+}

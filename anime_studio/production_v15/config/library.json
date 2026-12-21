@@ -1,0 +1,144 @@
+{
+  "Elytra/walk": {
+    "id": "Elytra/walk",
+    "character": "Elytra",
+    "action": "walk",
+    "frames": [
+      "anime_studio\\frame_library_v2\\characters\\Elytra\\frames\\caminata\\caminata.0001.png",
+      "anime_studio\\frame_library_v2\\characters\\Elytra\\frames\\caminata\\caminata.0002.png",
+      "anime_studio\\frame_library_v2\\characters\\Elytra\\frames\\caminata\\caminata.0003.png",
+      "anime_studio\\frame_library_v2\\characters\\Elytra\\frames\\caminata\\caminata.0004.png",
+      "anime_studio\\frame_library_v2\\characters\\Elytra\\frames\\caminata\\caminata.0005.png",
+      "anime_studio\\frame_library_v2\\characters\\Elytra\\frames\\caminata\\caminata.0006.png",
+      "anime_studio\\frame_library_v2\\characters\\Elytra\\frames\\caminata\\caminata.0007.png",
+      "anime_studio\\frame_library_v2\\characters\\Elytra\\frames\\caminata\\caminata.0008.png"
+    ],
+    "exposure": 2,
+    "loop": true
+  },
+  "Elytra/run": {
+    "id": "Elytra/run",
+    "character": "Elytra",
+    "action": "run",
+    "frames": [
+      "anime_studio\\frame_library_v2\\characters\\Elytra\\frames\\carrera\\carrera.0001.png",
+      "anime_studio\\frame_library_v2\\characters\\Elytra\\frames\\carrera\\carrera.0002.png",
+      "anime_studio\\frame_library_v2\\characters\\Elytra\\frames\\carrera\\carrera.0003.png",
+      "anime_studio\\frame_library_v2\\characters\\Elytra\\frames\\carrera\\carrera.0004.png",
+      "anime_studio\\frame_library_v2\\characters\\Elytra\\frames\\carrera\\carrera.0005.png",
+      "anime_studio\\frame_library_v2\\characters\\Elytra\\frames\\carrera\\carrera.0006.png",
+      "anime_studio\\frame_library_v2\\characters\\Elytra\\frames\\carrera\\carrera.0007.png",
+      "anime_studio\\frame_library_v2\\characters\\Elytra\\frames\\carrera\\carrera.0008.png"
+    ],
+    "exposure": 1,
+    "loop": true
+  },
+  "Elytra/talk": {
+    "id": "Elytra/talk",
+    "character": "Elytra",
+    "action": "talk",
+    "frames": [
+      "anime_studio\\frame_library_v2\\characters\\Elytra\\frames\\dialogo\\dialogo.0001.png",
+      "anime_studio\\frame_library_v2\\characters\\Elytra\\frames\\dialogo\\dialogo.0002.png",
+      "anime_studio\\frame_library_v2\\characters\\Elytra\\frames\\dialogo\\dialogo.0003.png",
+      "anime_studio\\frame_library_v2\\characters\\Elytra\\frames\\dialogo\\dialogo.0004.png",
+      "anime_studio\\frame_library_v2\\characters\\Elytra\\frames\\dialogo\\dialogo.0005.png",
+      "anime_studio\\frame_library_v2\\characters\\Elytra\\frames\\dialogo\\dialogo.0006.png",
+      "anime_studio\\frame_library_v2\\characters\\Elytra\\frames\\dialogo\\dialogo.0007.png",
+      "anime_studio\\frame_library_v2\\characters\\Elytra\\frames\\dialogo\\dialogo.0008.png"
+    ],
+    "exposure": 2,
+    "loop": true
+  },
+  "Elytra/combat": {
+    "id": "Elytra/combat",
+    "character": "Elytra",
+    "action": "combat",
+    "frames": [
+      "anime_studio\\frame_library_v2\\characters\\Elytra\\frames\\espada\\espada.0001.png",
+      "anime_studio\\frame_library_v2\\characters\\Elytra\\frames\\espada\\espada.0002.png",
+      "anime_studio\\frame_library_v2\\characters\\Elytra\\frames\\espada\\espada.0003.png",
+      "anime_studio\\frame_library_v2\\characters\\Elytra\\frames\\espada\\espada.0004.png",
+      "anime_studio\\frame_library_v2\\characters\\Elytra\\frames\\espada\\espada.0005.png",
+      "anime_studio\\frame_library_v2\\characters\\Elytra\\frames\\espada\\espada.0006.png",
+      "anime_studio\\frame_library_v2\\characters\\Elytra\\frames\\espada\\espada.0007.png",
+      "anime_studio\\frame_library_v2\\characters\\Elytra\\frames\\espada\\espada.0008.png",
+      "anime_studio\\frame_library_v2\\characters\\Elytra\\frames\\espada\\espada.0009.png",
+      "anime_studio\\frame_library_v2\\characters\\Elytra\\frames\\espada\\espada.0010.png",
+      "anime_studio\\frame_library_v2\\characters\\Elytra\\frames\\espada\\espada.0011.png",
+      "anime_studio\\frame_library_v2\\characters\\Elytra\\frames\\espada\\espada.0012.png"
+    ],
+    "exposure": 1,
+    "loop": false
+  },
+  "Elytra/turnaround": {
+    "id": "Elytra/turnaround",
+    "character": "Elytra",
+    "action": "turnaround",
+    "frames": [
+      "anime_studio\\frame_library_v2\\characters\\Elytra\\frames\\giro\\giro.0001.png",
+      "anime_studio\\frame_library_v2\\characters\\Elytra\\frames\\giro\\giro.0002.png",
+      "anime_studio\\frame_library_v2\\characters\\Elytra\\frames\\giro\\giro.0003.png",
+      "anime_studio\\frame_library_v2\\characters\\Elytra\\frames\\giro\\giro.0004.png",
+      "anime_studio\\frame_library_v2\\characters\\Elytra\\frames\\giro\\giro.0005.png",
+      "anime_studio\\frame_library_v2\\characters\\Elytra\\frames\\giro\\giro.0006.png",
+      "anime_studio\\frame_library_v2\\characters\\Elytra\\frames\\giro\\giro.0007.png",
+      "anime_studio\\frame_library_v2\\characters\\Elytra\\frames\\giro\\giro.0008.png"
+    ],
+    "exposure": 2,
+    "loop": false
+  },
+  "Elytra/magic": {
+    "id": "Elytra/magic",
+    "character": "Elytra",
+    "action": "magic",
+    "frames": [
+      "anime_studio\\frame_library_v2\\characters\\Elytra\\frames\\magia\\magia.0001.png",
+      "anime_studio\\frame_library_v2\\characters\\Elytra\\frames\\magia\\magia.0002.png",
+      "anime_studio\\frame_library_v2\\characters\\Elytra\\frames\\magia\\magia.0003.png",
+      "anime_studio\\frame_library_v2\\characters\\Elytra\\frames\\magia\\magia.0004.png",
+      "anime_studio\\frame_library_v2\\characters\\Elytra\\frames\\magia\\magia.0005.png",
+      "anime_studio\\frame_library_v2\\characters\\Elytra\\frames\\magia\\magia.0006.png",
+      "anime_studio\\frame_library_v2\\characters\\Elytra\\frames\\magia\\magia.0007.png",
+      "anime_studio\\frame_library_v2\\characters\\Elytra\\frames\\magia\\magia.0008.png",
+      "anime_studio\\frame_library_v2\\characters\\Elytra\\frames\\magia\\magia.0009.png",
+      "anime_studio\\frame_library_v2\\characters\\Elytra\\frames\\magia\\magia.0010.png",
+      "anime_studio\\frame_library_v2\\characters\\Elytra\\frames\\magia\\magia.0011.png",
+      "anime_studio\\frame_library_v2\\characters\\Elytra\\frames\\magia\\magia.0012.png"
+    ],
+    "exposure": 1,
+    "loop": false
+  },
+  "Elytra/idle": {
+    "id": "Elytra/idle",
+    "character": "Elytra",
+    "action": "idle",
+    "frames": [
+      "anime_studio\\frame_library_v2\\characters\\Elytra\\frames\\reposo\\reposo.0001.png",
+      "anime_studio\\frame_library_v2\\characters\\Elytra\\frames\\reposo\\reposo.0002.png",
+      "anime_studio\\frame_library_v2\\characters\\Elytra\\frames\\reposo\\reposo.0003.png",
+      "anime_studio\\frame_library_v2\\characters\\Elytra\\frames\\reposo\\reposo.0004.png",
+      "anime_studio\\frame_library_v2\\characters\\Elytra\\frames\\reposo\\reposo.0005.png",
+      "anime_studio\\frame_library_v2\\characters\\Elytra\\frames\\reposo\\reposo.0006.png"
+    ],
+    "exposure": 2,
+    "loop": true
+  },
+  "Elytra/jump": {
+    "id": "Elytra/jump",
+    "character": "Elytra",
+    "action": "jump",
+    "frames": [
+      "anime_studio\\frame_library_v2\\characters\\Elytra\\frames\\salto\\salto.0001.png",
+      "anime_studio\\frame_library_v2\\characters\\Elytra\\frames\\salto\\salto.0002.png",
+      "anime_studio\\frame_library_v2\\characters\\Elytra\\frames\\salto\\salto.0003.png",
+      "anime_studio\\frame_library_v2\\characters\\Elytra\\frames\\salto\\salto.0004.png",
+      "anime_studio\\frame_library_v2\\characters\\Elytra\\frames\\salto\\salto.0005.png",
+      "anime_studio\\frame_library_v2\\characters\\Elytra\\frames\\salto\\salto.0006.png",
+      "anime_studio\\frame_library_v2\\characters\\Elytra\\frames\\salto\\salto.0007.png",
+      "anime_studio\\frame_library_v2\\characters\\Elytra\\frames\\salto\\salto.0008.png"
+    ],
+    "exposure": 2,
+    "loop": false
+  }
+}

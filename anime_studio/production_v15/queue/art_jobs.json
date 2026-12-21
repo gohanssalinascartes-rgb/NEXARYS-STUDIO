@@ -1,0 +1,332 @@
+[
+  {
+    "character": "Elytra",
+    "action": "idle",
+    "available": 6,
+    "target": 24,
+    "missing": 18,
+    "requires_original_art": true,
+    "sheet_batch_size": 8,
+    "batches": 3
+  },
+  {
+    "character": "Elytra",
+    "action": "walk",
+    "available": 8,
+    "target": 32,
+    "missing": 24,
+    "requires_original_art": true,
+    "sheet_batch_size": 8,
+    "batches": 3
+  },
+  {
+    "character": "Elytra",
+    "action": "run",
+    "available": 8,
+    "target": 36,
+    "missing": 28,
+    "requires_original_art": true,
+    "sheet_batch_size": 8,
+    "batches": 4
+  },
+  {
+    "character": "Elytra",
+    "action": "talk",
+    "available": 8,
+    "target": 48,
+    "missing": 40,
+    "requires_original_art": true,
+    "sheet_batch_size": 8,
+    "batches": 5
+  },
+  {
+    "character": "Elytra",
+    "action": "jump",
+    "available": 8,
+    "target": 48,
+    "missing": 40,
+    "requires_original_art": true,
+    "sheet_batch_size": 8,
+    "batches": 5
+  },
+  {
+    "character": "Elytra",
+    "action": "magic",
+    "available": 12,
+    "target": 96,
+    "missing": 84,
+    "requires_original_art": true,
+    "sheet_batch_size": 8,
+    "batches": 11
+  },
+  {
+    "character": "Elytra",
+    "action": "combat",
+    "available": 12,
+    "target": 72,
+    "missing": 60,
+    "requires_original_art": true,
+    "sheet_batch_size": 8,
+    "batches": 8
+  },
+  {
+    "character": "Elytra",
+    "action": "turnaround",
+    "available": 8,
+    "target": 48,
+    "missing": 40,
+    "requires_original_art": true,
+    "sheet_batch_size": 8,
+    "batches": 5
+  },
+  {
+    "character": "Elytra",
+    "action": "expressions",
+    "available": 0,
+    "target": 32,
+    "missing": 32,
+    "requires_original_art": true,
+    "sheet_batch_size": 8,
+    "batches": 4
+  },
+  {
+    "character": "Elytra",
+    "action": "transformation",
+    "available": 0,
+    "target": 144,
+    "missing": 144,
+    "requires_original_art": true,
+    "sheet_batch_size": 8,
+    "batches": 18
+  },
+  {
+    "character": "Elytra",
+    "action": "battle",
+    "available": 0,
+    "target": 240,
+    "missing": 240,
+    "requires_original_art": true,
+    "sheet_batch_size": 8,
+    "batches": 30
+  },
+  {
+    "character": "Kaeryn_Vhal",
+    "action": "idle",
+    "available": 0,
+    "target": 24,
+    "missing": 24,
+    "requires_original_art": true,
+    "sheet_batch_size": 8,
+    "batches": 3
+  },
+  {
+    "character": "Kaeryn_Vhal",
+    "action": "walk",
+    "available": 0,
+    "target": 32,
+    "missing": 32,
+    "requires_original_art": true,
+    "sheet_batch_size": 8,
+    "batches": 4
+  },
+  {
+    "character": "Kaeryn_Vhal",
+    "action": "run",
+    "available": 0,
+    "target": 36,
+    "missing": 36,
+    "requires_original_art": true,
+    "sheet_batch_size": 8,
+    "batches": 5
+  },
+  {
+    "character": "Kaeryn_Vhal",
+    "action": "talk",
+    "available": 0,
+    "target": 48,
+    "missing": 48,
+    "requires_original_art": true,
+    "sheet_batch_size": 8,
+    "batches": 6
+  },
+  {
+    "character": "Kaeryn_Vhal",
+    "action": "jump",
+    "available": 0,
+    "target": 48,
+    "missing": 48,
+    "requires_original_art": true,
+    "sheet_batch_size": 8,
+    "batches": 6
+  },
+  {
+    "character": "Kaeryn_Vhal",
+    "action": "magic",
+    "available": 0,
+    "target": 96,
+    "missing": 96,
+    "requires_original_art": true,
+    "sheet_batch_size": 8,
+    "batches": 12
+  },
+  {
+    "character": "Kaeryn_Vhal",
+    "action": "combat",
+    "available": 0,
+    "target": 72,
+    "missing": 72,
+    "requires_original_art": true,
+    "sheet_batch_size": 8,
+    "batches": 9
+  },
+  {
+    "character": "Kaeryn_Vhal",
+    "action": "turnaround",
+    "available": 0,
+    "target": 48,
+    "missing": 48,
+    "requires_original_art": true,
+    "sheet_batch_size": 8,
+    "batches": 6
+  },
+  {
+    "character": "Kaeryn_Vhal",
+    "action": "expressions",
+    "available": 0,
+    "target": 32,
+    "missing": 32,
+    "requires_original_art": true,
+    "sheet_batch_size": 8,
+    "batches": 4
+  },
+  {
+    "character": "Kaeryn_Vhal",
+    "action": "transformation",
+    "available": 0,
+    "target": 144,
+    "missing": 144,
+    "requires_original_art": true,
+    "sheet_batch_size": 8,
+    "batches": 18
+  },
+  {
+    "character": "Kaeryn_Vhal",
+    "action": "battle",
+    "available": 0,
+    "target": 240,
+    "missing": 240,
+    "requires_original_art": true,
+    "sheet_batch_size": 8,
+    "batches": 30
+  },
+  {
+    "character": "Rhaiven",
+    "action": "idle",
+    "available": 0,
+    "target": 24,
+    "missing": 24,
+    "requires_original_art": true,
+    "sheet_batch_size": 8,
+    "batches": 3
+  },
+  {
+    "character": "Rhaiven",
+    "action": "walk",
+    "available": 0,
+    "target": 32,
+    "missing": 32,
+    "requires_original_art": true,
+    "sheet_batch_size": 8,
+    "batches": 4
+  },
+  {
+    "character": "Rhaiven",
+    "action": "run",
+    "available": 0,
+    "target": 36,
+    "missing": 36,
+    "requires_original_art": true,
+    "sheet_batch_size": 8,
+    "batches": 5
+  },
+  {
+    "character": "Rhaiven",
+    "action": "talk",
+    "available": 0,
+    "target": 48,
+    "missing": 48,
+    "requires_original_art": true,
+    "sheet_batch_size": 8,
+    "batches": 6
+  },
+  {
+    "character": "Rhaiven",
+    "action": "jump",
+    "available": 0,
+    "target": 48,
+    "missing": 48,
+    "requires_original_art": true,
+    "sheet_batch_size": 8,
+    "batches": 6
+  },
+  {
+    "character": "Rhaiven",
+    "action": "magic",
+    "available": 0,
+    "target": 96,
+    "missing": 96,
+    "requires_original_art": true,
+    "sheet_batch_size": 8,
+    "batches": 12
+  },
+  {
+    "character": "Rhaiven",
+    "action": "combat",
+    "available": 0,
+    "target": 72,
+    "missing": 72,
+    "requires_original_art": true,
+    "sheet_batch_size": 8,
+    "batches": 9
+  },
+  {
+    "character": "Rhaiven",
+    "action": "turnaround",
+    "available": 0,
+    "target": 48,
+    "missing": 48,
+    "requires_original_art": true,
+    "sheet_batch_size": 8,
+    "batches": 6
+  },
+  {
+    "character": "Rhaiven",
+    "action": "expressions",
+    "available": 0,
+    "target": 32,
+    "missing": 32,
+    "requires_original_art": true,
+    "sheet_batch_size": 8,
+    "batches": 4
+  },
+  {
+    "character": "Rhaiven",
+    "action": "transformation",
+    "available": 0,
+    "target": 144,
+    "missing": 144,
+    "requires_original_art": true,
+    "sheet_batch_size": 8,
+    "batches": 18
+  },
+  {
+    "character": "Rhaiven",
+    "action": "battle",
+    "available": 0,
+    "target": 240,
+    "missing": 240,
+    "requires_original_art": true,
+    "sheet_batch_size": 8,
+    "batches": 30
+  }
+]
