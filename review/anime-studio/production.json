@@ -1,0 +1,55 @@
+﻿{
+    "project":  "NEXARYS",
+    "season":  1,
+    "episodes":  15,
+    "minimum_episode_minutes":  35,
+    "maximum_episode_minutes":  45,
+    "animation":  {
+                      "character_modes":  [
+                                              "2D",
+                                              "2.5D",
+                                              "3D"
+                                          ],
+                      "primary_engine":  "Blender",
+                      "procedural_placeholder_clothes":  false,
+                      "timeline_fps":  24,
+                      "exposure_modes":  [
+                                             1,
+                                             2,
+                                             3
+                                         ],
+                      "generate_video":  false
+                  },
+    "hardware":  {
+                     "final_width":  1920,
+                     "preview_width":  640,
+                     "cpu_threads":  4,
+                     "gpu_required":  false,
+                     "final_height":  1080,
+                     "preview_height":  640
+                 },
+    "production":  {
+                       "continuity":  true,
+                       "genga":  true,
+                       "xsheet":  true,
+                       "ekonte":  true,
+                       "douga":  true,
+                       "preproduction":  true,
+                       "shiage":  true,
+                       "satsuei":  true
+                   },
+    "audio":  {
+                  "lipsync":  "Rhubarb",
+                  "voice_clone_candidate":  "OpenVoice",
+                  "preserve_official_voices":  true,
+                  "synthetic_voice_engine":  "Kokoro"
+              },
+    "policy":  {
+                   "publish_private_audio":  false,
+                   "allow_unverified_assets":  false,
+                   "require_asset_license":  true,
+                   "publish_heavy_models":  false,
+                   "paid_apis":  false,
+                   "subscriptions":  false
+               }
+}

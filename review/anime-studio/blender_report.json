@@ -1,0 +1,1869 @@
+{
+  "actions": [
+    {
+      "name": "Armature|Action_dance|BaseLayer",
+      "range": [
+        1.0,
+        31.0
+      ],
+      "channels": 660
+    },
+    {
+      "name": "Armature|Action_dance|BaseLayer.001",
+      "range": [
+        1.0,
+        31.0
+      ],
+      "channels": 660
+    },
+    {
+      "name": "Armature|Action_interact|BaseLayer",
+      "range": [
+        1.0,
+        61.0
+      ],
+      "channels": 660
+    },
+    {
+      "name": "Armature|Action_interact|BaseLayer.001",
+      "range": [
+        1.0,
+        61.0
+      ],
+      "channels": 660
+    },
+    {
+      "name": "Armature|Action_pick_up_from_a_table|BaseLayer",
+      "range": [
+        1.0,
+        25.0
+      ],
+      "channels": 660
+    },
+    {
+      "name": "Armature|Action_pick_up_from_a_table|BaseLayer.001",
+      "range": [
+        1.0,
+        25.0
+      ],
+      "channels": 660
+    },
+    {
+      "name": "Armature|Action_sit_down|BaseLayer",
+      "range": [
+        1.0,
+        40.0
+      ],
+      "channels": 660
+    },
+    {
+      "name": "Armature|Action_stand_up_from_sitting|BaseLayer",
+      "range": [
+        1.0,
+        32.0
+      ],
+      "channels": 660
+    },
+    {
+      "name": "Armature|Armature|A_TPose|Armature|A_TPose",
+      "range": [
+        1.0,
+        76.0
+      ],
+      "channels": 659
+    },
+    {
+      "name": "Armature|Armature|A_TPose|Armature|A_TPose.001",
+      "range": [
+        1.0,
+        76.0
+      ],
+      "channels": 659
+    },
+    {
+      "name": "Armature|Armature|A_TPose|Armature|A_TPose.002",
+      "range": [
+        1.0,
+        76.0
+      ],
+      "channels": 659
+    },
+    {
+      "name": "Armature|Armature|Chest_Open|Armature|Chest_Open",
+      "range": [
+        1.0,
+        42.0
+      ],
+      "channels": 659
+    },
+    {
+      "name": "Armature|Armature|ClimbUp_1m|Armature|ClimbUp_1m",
+      "range": [
+        1.0,
+        21.0
+      ],
+      "channels": 659
+    },
+    {
+      "name": "Armature|Armature|Consume|Armature|Consume",
+      "range": [
+        1.0,
+        41.0
+      ],
+      "channels": 659
+    },
+    {
+      "name": "Armature|Armature|Crouch_Fwd_Loop|Armature|Crouch_Fwd_Loop",
+      "range": [
+        1.0,
+        61.0
+      ],
+      "channels": 659
+    },
+    {
+      "name": "Armature|Armature|Crouch_Fwd_Loop|Armature|Crouch_Fwd_Loop.001",
+      "range": [
+        1.0,
+        61.0
+      ],
+      "channels": 659
+    },
+    {
+      "name": "Armature|Armature|Crouch_Idle_Loop|Armature|Crouch_Idle_Loo.000",
+      "range": [
+        1.0,
+        89.0
+      ],
+      "channels": 659
+    },
+    {
+      "name": "Armature|Armature|Crouch_Idle_Loop|Armature|Crouch_Idle_Loop",
+      "range": [
+        1.0,
+        89.0
+      ],
+      "channels": 659
+    },
+    {
+      "name": "Armature|Armature|Dance_Loop|Armature|Dance_Loop",
+      "range": [
+        1.0,
+        31.0
+      ],
+      "channels": 659
+    },
+    {
+      "name": "Armature|Armature|Dance_Loop|Armature|Dance_Loop.001",
+      "range": [
+        1.0,
+        31.0
+      ],
+      "channels": 659
+    },
+    {
+      "name": "Armature|Armature|Death01|Armature|Death01",
+      "range": [
+        1.0,
+        73.0
+      ],
+      "channels": 659
+    },
+    {
+      "name": "Armature|Armature|Death01|Armature|Death01.001",
+      "range": [
+        1.0,
+        73.0
+      ],
+      "channels": 659
+    },
+    {
+      "name": "Armature|Armature|Driving_Loop|Armature|Driving_Loop",
+      "range": [
+        1.0,
+        51.0
+      ],
+      "channels": 659
+    },
+    {
+      "name": "Armature|Armature|Driving_Loop|Armature|Driving_Loop.001",
+      "range": [
+        1.0,
+        51.0
+      ],
+      "channels": 659
+    },
+    {
+      "name": "Armature|Armature|Farm_Harvest|Armature|Farm_Harvest",
+      "range": [
+        1.0,
+        76.0
+      ],
+      "channels": 659
+    },
+    {
+      "name": "Armature|Armature|Farm_PlantSeed|Armature|Farm_PlantSeed",
+      "range": [
+        1.0,
+        84.0
+      ],
+      "channels": 659
+    },
+    {
+      "name": "Armature|Armature|Farm_Watering|Armature|Farm_Watering",
+      "range": [
+        1.0,
+        115.0
+      ],
+      "channels": 659
+    },
+    {
+      "name": "Armature|Armature|Fixing_Kneeling|Armature|Fixing_Kneeling",
+      "range": [
+        1.0,
+        157.0
+      ],
+      "channels": 659
+    },
+    {
+      "name": "Armature|Armature|Fixing_Kneeling|Armature|Fixing_Kneeling.001",
+      "range": [
+        1.0,
+        157.0
+      ],
+      "channels": 659
+    },
+    {
+      "name": "Armature|Armature|Hit_Chest|Armature|Hit_Chest",
+      "range": [
+        1.0,
+        11.0
+      ],
+      "channels": 659
+    },
+    {
+      "name": "Armature|Armature|Hit_Chest|Armature|Hit_Chest.001",
+      "range": [
+        1.0,
+        11.0
+      ],
+      "channels": 659
+    },
+    {
+      "name": "Armature|Armature|Hit_Head|Armature|Hit_Head",
+      "range": [
+        1.0,
+        14.0
+      ],
+      "channels": 659
+    },
+    {
+      "name": "Armature|Armature|Hit_Head|Armature|Hit_Head.001",
+      "range": [
+        1.0,
+        14.0
+      ],
+      "channels": 659
+    },
+    {
+      "name": "Armature|Armature|Hit_Knockback|Armature|Hit_Knockback",
+      "range": [
+        1.0,
+        26.0
+      ],
+      "channels": 659
+    },
+    {
+      "name": "Armature|Armature|Idle_FoldArms_Loop|Armature|Idle_FoldArms_Loo",
+      "range": [
+        1.0,
+        76.0
+      ],
+      "channels": 659
+    },
+    {
+      "name": "Armature|Armature|Idle_Lantern_Loop|Armature|Idle_Lantern_Loop",
+      "range": [
+        1.0,
+        76.0
+      ],
+      "channels": 659
+    },
+    {
+      "name": "Armature|Armature|Idle_Loop|Armature|Idle_Loop",
+      "range": [
+        1.0,
+        76.0
+      ],
+      "channels": 659
+    },
+    {
+      "name": "Armature|Armature|Idle_Loop|Armature|Idle_Loop.001",
+      "range": [
+        1.0,
+        76.0
+      ],
+      "channels": 659
+    },
+    {
+      "name": "Armature|Armature|Idle_No_Loop|Armature|Idle_No_Loop",
+      "range": [
+        1.0,
+        76.0
+      ],
+      "channels": 659
+    },
+    {
+      "name": "Armature|Armature|Idle_Rail_Call|Armature|Idle_Rail_Call",
+      "range": [
+        1.0,
+        76.0
+      ],
+      "channels": 659
+    },
+    {
+      "name": "Armature|Armature|Idle_Rail_Loop|Armature|Idle_Rail_Loop",
+      "range": [
+        1.0,
+        76.0
+      ],
+      "channels": 659
+    },
+    {
+      "name": "Armature|Armature|Idle_Shield_Break|Armature|Idle_Shield_Break",
+      "range": [
+        1.0,
+        33.0
+      ],
+      "channels": 659
+    },
+    {
+      "name": "Armature|Armature|Idle_Shield_Loop|Armature|Idle_Shield_Loop",
+      "range": [
+        1.0,
+        76.0
+      ],
+      "channels": 659
+    },
+    {
+      "name": "Armature|Armature|Idle_Talking_Loop|Armature|Idle_Talking_L.000",
+      "range": [
+        1.0,
+        89.0
+      ],
+      "channels": 659
+    },
+    {
+      "name": "Armature|Armature|Idle_Talking_Loop|Armature|Idle_Talking_Loop",
+      "range": [
+        1.0,
+        89.0
+      ],
+      "channels": 659
+    },
+    {
+      "name": "Armature|Armature|Idle_TalkingPhone_Loop|Armature|Idle_TalkingP",
+      "range": [
+        1.0,
+        89.0
+      ],
+      "channels": 659
+    },
+    {
+      "name": "Armature|Armature|Idle_Torch_Loop|Armature|Idle_Torch_Loop",
+      "range": [
+        1.0,
+        39.0
+      ],
+      "channels": 659
+    },
+    {
+      "name": "Armature|Armature|Idle_Torch_Loop|Armature|Idle_Torch_Loop.001",
+      "range": [
+        1.0,
+        39.0
+      ],
+      "channels": 659
+    },
+    {
+      "name": "Armature|Armature|Interact|Armature|Interact",
+      "range": [
+        1.0,
+        61.0
+      ],
+      "channels": 659
+    },
+    {
+      "name": "Armature|Armature|Interact|Armature|Interact.001",
+      "range": [
+        1.0,
+        61.0
+      ],
+      "channels": 659
+    },
+    {
+      "name": "Armature|Armature|Jog_Fwd_Loop|Armature|Jog_Fwd_Loop",
+      "range": [
+        1.0,
+        29.0
+      ],
+      "channels": 659
+    },
+    {
+      "name": "Armature|Armature|Jog_Fwd_Loop|Armature|Jog_Fwd_Loop.001",
+      "range": [
+        1.0,
+        29.0
+      ],
+      "channels": 659
+    },
+    {
+      "name": "Armature|Armature|Jump_Land|Armature|Jump_Land",
+      "range": [
+        1.0,
+        39.0
+      ],
+      "channels": 659
+    },
+    {
+      "name": "Armature|Armature|Jump_Land|Armature|Jump_Land.001",
+      "range": [
+        1.0,
+        39.0
+      ],
+      "channels": 659
+    },
+    {
+      "name": "Armature|Armature|Jump_Loop|Armature|Jump_Loop",
+      "range": [
+        1.0,
+        76.0
+      ],
+      "channels": 659
+    },
+    {
+      "name": "Armature|Armature|Jump_Loop|Armature|Jump_Loop.001",
+      "range": [
+        1.0,
+        76.0
+      ],
+      "channels": 659
+    },
+    {
+      "name": "Armature|Armature|Jump_Start|Armature|Jump_Start",
+      "range": [
+        1.0,
+        41.0
+      ],
+      "channels": 659
+    },
+    {
+      "name": "Armature|Armature|Jump_Start|Armature|Jump_Start.001",
+      "range": [
+        1.0,
+        41.0
+      ],
+      "channels": 659
+    },
+    {
+      "name": "Armature|Armature|LayToIdle|Armature|LayToIdle",
+      "range": [
+        1.0,
+        47.0
+      ],
+      "channels": 659
+    },
+    {
+      "name": "Armature|Armature|Melee_Hook_Rec|Armature|Melee_Hook_Rec",
+      "range": [
+        1.0,
+        19.0
+      ],
+      "channels": 659
+    },
+    {
+      "name": "Armature|Armature|Melee_Hook|Armature|Melee_Hook",
+      "range": [
+        1.0,
+        15.0
+      ],
+      "channels": 659
+    },
+    {
+      "name": "Armature|Armature|NinjaJump_Idle_Loop|Armature|NinjaJump_Idle_L",
+      "range": [
+        1.0,
+        61.0
+      ],
+      "channels": 659
+    },
+    {
+      "name": "Armature|Armature|NinjaJump_Land|Armature|NinjaJump_Land",
+      "range": [
+        1.0,
+        39.0
+      ],
+      "channels": 659
+    },
+    {
+      "name": "Armature|Armature|NinjaJump_Start|Armature|NinjaJump_Start",
+      "range": [
+        1.0,
+        30.0
+      ],
+      "channels": 659
+    },
+    {
+      "name": "Armature|Armature|OverhandThrow|Armature|OverhandThrow",
+      "range": [
+        1.0,
+        41.0
+      ],
+      "channels": 659
+    },
+    {
+      "name": "Armature|Armature|PickUp_Table|Armature|PickUp_Table",
+      "range": [
+        1.0,
+        26.0
+      ],
+      "channels": 659
+    },
+    {
+      "name": "Armature|Armature|PickUp_Table|Armature|PickUp_Table.001",
+      "range": [
+        1.0,
+        26.0
+      ],
+      "channels": 659
+    },
+    {
+      "name": "Armature|Armature|Pistol_Aim_Down|Armature|Pistol_Aim_Down",
+      "range": [
+        1.0,
+        6.0
+      ],
+      "channels": 659
+    },
+    {
+      "name": "Armature|Armature|Pistol_Aim_Down|Armature|Pistol_Aim_Down.001",
+      "range": [
+        1.0,
+        6.0
+      ],
+      "channels": 659
+    },
+    {
+      "name": "Armature|Armature|Pistol_Aim_Neutral|Armature|Pistol_Aim_Ne.000",
+      "range": [
+        1.0,
+        6.0
+      ],
+      "channels": 659
+    },
+    {
+      "name": "Armature|Armature|Pistol_Aim_Neutral|Armature|Pistol_Aim_Neutra",
+      "range": [
+        1.0,
+        6.0
+      ],
+      "channels": 659
+    },
+    {
+      "name": "Armature|Armature|Pistol_Aim_Up|Armature|Pistol_Aim_Up",
+      "range": [
+        1.0,
+        6.0
+      ],
+      "channels": 659
+    },
+    {
+      "name": "Armature|Armature|Pistol_Aim_Up|Armature|Pistol_Aim_Up.001",
+      "range": [
+        1.0,
+        6.0
+      ],
+      "channels": 659
+    },
+    {
+      "name": "Armature|Armature|Pistol_Idle_Loop|Armature|Pistol_Idle_Loo.000",
+      "range": [
+        1.0,
+        51.0
+      ],
+      "channels": 659
+    },
+    {
+      "name": "Armature|Armature|Pistol_Idle_Loop|Armature|Pistol_Idle_Loop",
+      "range": [
+        1.0,
+        51.0
+      ],
+      "channels": 659
+    },
+    {
+      "name": "Armature|Armature|Pistol_Reload|Armature|Pistol_Reload",
+      "range": [
+        1.0,
+        51.0
+      ],
+      "channels": 659
+    },
+    {
+      "name": "Armature|Armature|Pistol_Reload|Armature|Pistol_Reload.001",
+      "range": [
+        1.0,
+        51.0
+      ],
+      "channels": 659
+    },
+    {
+      "name": "Armature|Armature|Pistol_Shoot|Armature|Pistol_Shoot",
+      "range": [
+        1.0,
+        20.0
+      ],
+      "channels": 659
+    },
+    {
+      "name": "Armature|Armature|Pistol_Shoot|Armature|Pistol_Shoot.001",
+      "range": [
+        1.0,
+        20.0
+      ],
+      "channels": 659
+    },
+    {
+      "name": "Armature|Armature|Punch_Cross|Armature|Punch_Cross",
+      "range": [
+        1.0,
+        31.0
+      ],
+      "channels": 659
+    },
+    {
+      "name": "Armature|Armature|Punch_Cross|Armature|Punch_Cross.001",
+      "range": [
+        1.0,
+        31.0
+      ],
+      "channels": 659
+    },
+    {
+      "name": "Armature|Armature|Punch_Jab|Armature|Punch_Jab",
+      "range": [
+        1.0,
+        27.0
+      ],
+      "channels": 659
+    },
+    {
+      "name": "Armature|Armature|Punch_Jab|Armature|Punch_Jab.001",
+      "range": [
+        1.0,
+        27.0
+      ],
+      "channels": 659
+    },
+    {
+      "name": "Armature|Armature|Push_Loop|Armature|Push_Loop",
+      "range": [
+        1.0,
+        81.0
+      ],
+      "channels": 659
+    },
+    {
+      "name": "Armature|Armature|Push_Loop|Armature|Push_Loop.001",
+      "range": [
+        1.0,
+        81.0
+      ],
+      "channels": 659
+    },
+    {
+      "name": "Armature|Armature|Roll|Armature|Roll",
+      "range": [
+        1.0,
+        45.0
+      ],
+      "channels": 659
+    },
+    {
+      "name": "Armature|Armature|Roll|Armature|Roll.001",
+      "range": [
+        1.0,
+        45.0
+      ],
+      "channels": 659
+    },
+    {
+      "name": "Armature|Armature|Shield_Dash|Armature|Shield_Dash",
+      "range": [
+        1.0,
+        34.0
+      ],
+      "channels": 659
+    },
+    {
+      "name": "Armature|Armature|Shield_OneShot|Armature|Shield_OneShot",
+      "range": [
+        1.0,
+        26.0
+      ],
+      "channels": 659
+    },
+    {
+      "name": "Armature|Armature|Sitting_Enter|Armature|Sitting_Enter",
+      "range": [
+        1.0,
+        40.0
+      ],
+      "channels": 659
+    },
+    {
+      "name": "Armature|Armature|Sitting_Enter|Armature|Sitting_Enter.001",
+      "range": [
+        1.0,
+        40.0
+      ],
+      "channels": 659
+    },
+    {
+      "name": "Armature|Armature|Sitting_Exit|Armature|Sitting_Exit",
+      "range": [
+        1.0,
+        32.0
+      ],
+      "channels": 659
+    },
+    {
+      "name": "Armature|Armature|Sitting_Exit|Armature|Sitting_Exit.001",
+      "range": [
+        1.0,
+        32.0
+      ],
+      "channels": 659
+    },
+    {
+      "name": "Armature|Armature|Sitting_Idle_Loop|Armature|Sitting_Idle_L.000",
+      "range": [
+        1.0,
+        51.0
+      ],
+      "channels": 659
+    },
+    {
+      "name": "Armature|Armature|Sitting_Idle_Loop|Armature|Sitting_Idle_Loop",
+      "range": [
+        1.0,
+        51.0
+      ],
+      "channels": 659
+    },
+    {
+      "name": "Armature|Armature|Sitting_Talking_Loop|Armature|Sitting_Tal.000",
+      "range": [
+        1.0,
+        89.0
+      ],
+      "channels": 659
+    },
+    {
+      "name": "Armature|Armature|Sitting_Talking_Loop|Armature|Sitting_Talking",
+      "range": [
+        1.0,
+        89.0
+      ],
+      "channels": 659
+    },
+    {
+      "name": "Armature|Armature|Slide_Exit|Armature|Slide_Exit",
+      "range": [
+        1.0,
+        16.0
+      ],
+      "channels": 659
+    },
+    {
+      "name": "Armature|Armature|Slide_Loop|Armature|Slide_Loop",
+      "range": [
+        1.0,
+        61.0
+      ],
+      "channels": 659
+    },
+    {
+      "name": "Armature|Armature|Slide_Start|Armature|Slide_Start",
+      "range": [
+        1.0,
+        26.0
+      ],
+      "channels": 659
+    },
+    {
+      "name": "Armature|Armature|Spell_Simple_Enter|Armature|Spell_Simple_.000",
+      "range": [
+        1.0,
+        17.0
+      ],
+      "channels": 659
+    },
+    {
+      "name": "Armature|Armature|Spell_Simple_Enter|Armature|Spell_Simple_Ente",
+      "range": [
+        1.0,
+        17.0
+      ],
+      "channels": 659
+    },
+    {
+      "name": "Armature|Armature|Spell_Simple_Exit|Armature|Spell_Simple_E.000",
+      "range": [
+        1.0,
+        14.0
+      ],
+      "channels": 659
+    },
+    {
+      "name": "Armature|Armature|Spell_Simple_Exit|Armature|Spell_Simple_Exit",
+      "range": [
+        1.0,
+        14.0
+      ],
+      "channels": 659
+    },
+    {
+      "name": "Armature|Armature|Spell_Simple_Idle_Loop|Armature|Spell_Sim.000",
+      "range": [
+        1.0,
+        64.0
+      ],
+      "channels": 659
+    },
+    {
+      "name": "Armature|Armature|Spell_Simple_Idle_Loop|Armature|Spell_Simple_",
+      "range": [
+        1.0,
+        64.0
+      ],
+      "channels": 659
+    },
+    {
+      "name": "Armature|Armature|Spell_Simple_Shoot|Armature|Spell_Simple_.000",
+      "range": [
+        1.0,
+        16.0
+      ],
+      "channels": 659
+    },
+    {
+      "name": "Armature|Armature|Spell_Simple_Shoot|Armature|Spell_Simple_Shoo",
+      "range": [
+        1.0,
+        16.0
+      ],
+      "channels": 659
+    },
+    {
+      "name": "Armature|Armature|Sprint_Loop|Armature|Sprint_Loop",
+      "range": [
+        1.0,
+        21.0
+      ],
+      "channels": 659
+    },
+    {
+      "name": "Armature|Armature|Sprint_Loop|Armature|Sprint_Loop.001",
+      "range": [
+        1.0,
+        21.0
+      ],
+      "channels": 659
+    },
+    {
+      "name": "Armature|Armature|Swim_Fwd_Loop|Armature|Swim_Fwd_Loop",
+      "range": [
+        1.0,
+        41.0
+      ],
+      "channels": 659
+    },
+    {
+      "name": "Armature|Armature|Swim_Fwd_Loop|Armature|Swim_Fwd_Loop.001",
+      "range": [
+        1.0,
+        41.0
+      ],
+      "channels": 659
+    },
+    {
+      "name": "Armature|Armature|Swim_Idle_Loop|Armature|Swim_Idle_Loop",
+      "range": [
+        1.0,
+        101.0
+      ],
+      "channels": 659
+    },
+    {
+      "name": "Armature|Armature|Swim_Idle_Loop|Armature|Swim_Idle_Loop.001",
+      "range": [
+        1.0,
+        101.0
+      ],
+      "channels": 659
+    },
+    {
+      "name": "Armature|Armature|Sword_Attack|Armature|Sword_Attack",
+      "range": [
+        1.0,
+        47.0
+      ],
+      "channels": 659
+    },
+    {
+      "name": "Armature|Armature|Sword_Attack|Armature|Sword_Attack.001",
+      "range": [
+        1.0,
+        47.0
+      ],
+      "channels": 659
+    },
+    {
+      "name": "Armature|Armature|Sword_Block|Armature|Sword_Block",
+      "range": [
+        1.0,
+        38.0
+      ],
+      "channels": 659
+    },
+    {
+      "name": "Armature|Armature|Sword_Dash|Armature|Sword_Dash",
+      "range": [
+        1.0,
+        48.0
+      ],
+      "channels": 659
+    },
+    {
+      "name": "Armature|Armature|Sword_Heavy_Combo|Armature|Sword_Heavy_Combo",
+      "range": [
+        1.0,
+        131.0
+      ],
+      "channels": 659
+    },
+    {
+      "name": "Armature|Armature|Sword_Idle|Armature|Sword_Idle",
+      "range": [
+        1.0,
+        51.0
+      ],
+      "channels": 659
+    },
+    {
+      "name": "Armature|Armature|Sword_Idle|Armature|Sword_Idle.001",
+      "range": [
+        1.0,
+        51.0
+      ],
+      "channels": 659
+    },
+    {
+      "name": "Armature|Armature|Sword_Regular_A_Rec|Armature|Sword_Regular_A_",
+      "range": [
+        1.0,
+        30.0
+      ],
+      "channels": 659
+    },
+    {
+      "name": "Armature|Armature|Sword_Regular_A|Armature|Sword_Regular_A",
+      "range": [
+        1.0,
+        14.0
+      ],
+      "channels": 659
+    },
+    {
+      "name": "Armature|Armature|Sword_Regular_B_Rec|Armature|Sword_Regular_B_",
+      "range": [
+        1.0,
+        32.0
+      ],
+      "channels": 659
+    },
+    {
+      "name": "Armature|Armature|Sword_Regular_B|Armature|Sword_Regular_B",
+      "range": [
+        1.0,
+        17.0
+      ],
+      "channels": 659
+    },
+    {
+      "name": "Armature|Armature|Sword_Regular_Combo|Armature|Sword_Regular_Co",
+      "range": [
+        1.0,
+        91.0
+      ],
+      "channels": 659
+    },
+    {
+      "name": "Armature|Armature|Sword_Regular_C|Armature|Sword_Regular_C",
+      "range": [
+        1.0,
+        61.0
+      ],
+      "channels": 659
+    },
+    {
+      "name": "Armature|Armature|TreeChopping_Loop|Armature|TreeChopping_Loop",
+      "range": [
+        1.0,
+        30.0
+      ],
+      "channels": 659
+    },
+    {
+      "name": "Armature|Armature|Walk_Carry_Loop|Armature|Walk_Carry_Loop",
+      "range": [
+        1.0,
+        61.0
+      ],
+      "channels": 659
+    },
+    {
+      "name": "Armature|Armature|Walk_Formal_Loop|Armature|Walk_Formal_Loo.000",
+      "range": [
+        1.0,
+        41.0
+      ],
+      "channels": 659
+    },
+    {
+      "name": "Armature|Armature|Walk_Formal_Loop|Armature|Walk_Formal_Loop",
+      "range": [
+        1.0,
+        41.0
+      ],
+      "channels": 659
+    },
+    {
+      "name": "Armature|Armature|Walk_Loop|Armature|Walk_Loop",
+      "range": [
+        1.0,
+        41.0
+      ],
+      "channels": 659
+    },
+    {
+      "name": "Armature|Armature|Walk_Loop|Armature|Walk_Loop.001",
+      "range": [
+        1.0,
+        41.0
+      ],
+      "channels": 659
+    },
+    {
+      "name": "Armature|Armature|Yes|Armature|Yes",
+      "range": [
+        1.0,
+        76.0
+      ],
+      "channels": 659
+    },
+    {
+      "name": "Armature|Armature|Zombie_Idle_Loop|Armature|Zombie_Idle_Loop",
+      "range": [
+        1.0,
+        41.0
+      ],
+      "channels": 659
+    },
+    {
+      "name": "Armature|Armature|Zombie_Scratch|Armature|Zombie_Scratch",
+      "range": [
+        1.0,
+        55.0
+      ],
+      "channels": 659
+    },
+    {
+      "name": "Armature|Armature|Zombie_Walk_Fwd_Loop|Armature|Zombie_Walk_Fwd",
+      "range": [
+        1.0,
+        41.0
+      ],
+      "channels": 659
+    },
+    {
+      "name": "Armature|Block_with_the_sword|BaseLayer",
+      "range": [
+        1.0,
+        37.0
+      ],
+      "channels": 660
+    },
+    {
+      "name": "Armature|Block_with_the_sword|BaseLayer.001",
+      "range": [
+        1.0,
+        37.0
+      ],
+      "channels": 660
+    },
+    {
+      "name": "Armature|Death_fall_backwards|BaseLayer",
+      "range": [
+        1.0,
+        72.0
+      ],
+      "channels": 660
+    },
+    {
+      "name": "Armature|Dodge_roll|BaseLayer",
+      "range": [
+        1.0,
+        44.0
+      ],
+      "channels": 660
+    },
+    {
+      "name": "Armature|Dodge_roll|BaseLayer.001",
+      "range": [
+        1.0,
+        44.0
+      ],
+      "channels": 660
+    },
+    {
+      "name": "Armature|Hit_knockback|BaseLayer",
+      "range": [
+        1.0,
+        26.0
+      ],
+      "channels": 660
+    },
+    {
+      "name": "Armature|Hit_to_the_chest|BaseLayer",
+      "range": [
+        1.0,
+        11.0
+      ],
+      "channels": 660
+    },
+    {
+      "name": "Armature|Hit_to_the_head|BaseLayer",
+      "range": [
+        1.0,
+        14.0
+      ],
+      "channels": 660
+    },
+    {
+      "name": "Armature|Idle_arms_folded_waiting|BaseLayer",
+      "range": [
+        1.0,
+        76.0
+      ],
+      "channels": 660
+    },
+    {
+      "name": "Armature|Idle_crouching|BaseLayer",
+      "range": [
+        1.0,
+        89.0
+      ],
+      "channels": 660
+    },
+    {
+      "name": "Armature|Idle_relaxed|BaseLayer",
+      "range": [
+        1.0,
+        76.0
+      ],
+      "channels": 660
+    },
+    {
+      "name": "Armature|Idle_relaxed|BaseLayer.001",
+      "range": [
+        1.0,
+        76.0
+      ],
+      "channels": 660
+    },
+    {
+      "name": "Armature|Idle_sitting|BaseLayer",
+      "range": [
+        1.0,
+        51.0
+      ],
+      "channels": 660
+    },
+    {
+      "name": "Armature|Idle_talking|BaseLayer",
+      "range": [
+        1.0,
+        89.0
+      ],
+      "channels": 660
+    },
+    {
+      "name": "Armature|Idle_talking|BaseLayer.001",
+      "range": [
+        1.0,
+        89.0
+      ],
+      "channels": 660
+    },
+    {
+      "name": "Armature|Idle_with_a_sword|BaseLayer",
+      "range": [
+        1.0,
+        51.0
+      ],
+      "channels": 660
+    },
+    {
+      "name": "Armature|Idle_with_a_sword|BaseLayer.001",
+      "range": [
+        1.0,
+        51.0
+      ],
+      "channels": 660
+    },
+    {
+      "name": "Armature|Idle_zombie|BaseLayer",
+      "range": [
+        1.0,
+        41.0
+      ],
+      "channels": 660
+    },
+    {
+      "name": "Armature|Jump_in_the_air|BaseLayer",
+      "range": [
+        1.0,
+        76.0
+      ],
+      "channels": 660
+    },
+    {
+      "name": "Armature|Jump_in_the_air|BaseLayer.001",
+      "range": [
+        1.0,
+        76.0
+      ],
+      "channels": 660
+    },
+    {
+      "name": "Armature|Jump_landing|BaseLayer",
+      "range": [
+        1.0,
+        38.0
+      ],
+      "channels": 660
+    },
+    {
+      "name": "Armature|Jump_take_off|BaseLayer",
+      "range": [
+        1.0,
+        38.0
+      ],
+      "channels": 660
+    },
+    {
+      "name": "Armature|KinemIQ_Mannequin|BaseLayer",
+      "range": [
+        1.0,
+        76.0
+      ],
+      "channels": 660
+    },
+    {
+      "name": "Armature|Move_climb_up_1_m|BaseLayer",
+      "range": [
+        1.0,
+        20.0
+      ],
+      "channels": 660
+    },
+    {
+      "name": "Armature|Move_get_up_from_the_ground|BaseLayer",
+      "range": [
+        1.0,
+        46.0
+      ],
+      "channels": 660
+    },
+    {
+      "name": "Armature|Punch_cross_right_2|BaseLayer",
+      "range": [
+        1.0,
+        29.0
+      ],
+      "channels": 660
+    },
+    {
+      "name": "Armature|Punch_hook_right_2|BaseLayer",
+      "range": [
+        1.0,
+        14.0
+      ],
+      "channels": 660
+    },
+    {
+      "name": "Armature|Punch_jab_left_2|BaseLayer",
+      "range": [
+        1.0,
+        25.0
+      ],
+      "channels": 660
+    },
+    {
+      "name": "Armature|Run_jog_forwards|BaseLayer",
+      "range": [
+        1.0,
+        27.0
+      ],
+      "channels": 660
+    },
+    {
+      "name": "Armature|Run_jog_forwards|BaseLayer.001",
+      "range": [
+        1.0,
+        27.0
+      ],
+      "channels": 660
+    },
+    {
+      "name": "Armature|Run_sprint|BaseLayer",
+      "range": [
+        1.0,
+        20.0
+      ],
+      "channels": 660
+    },
+    {
+      "name": "Armature|Strike_zombie_scratch|BaseLayer",
+      "range": [
+        1.0,
+        55.0
+      ],
+      "channels": 660
+    },
+    {
+      "name": "Armature|Sword_slash|BaseLayer",
+      "range": [
+        1.0,
+        47.0
+      ],
+      "channels": 660
+    },
+    {
+      "name": "Armature|Sword_slash|BaseLayer.001",
+      "range": [
+        1.0,
+        47.0
+      ],
+      "channels": 660
+    },
+    {
+      "name": "Armature|Walk_carrying|BaseLayer",
+      "range": [
+        1.0,
+        61.0
+      ],
+      "channels": 660
+    },
+    {
+      "name": "Armature|Walk_crouched_forwards|BaseLayer",
+      "range": [
+        1.0,
+        61.0
+      ],
+      "channels": 660
+    },
+    {
+      "name": "Armature|Walk_formal|BaseLayer",
+      "range": [
+        1.0,
+        40.0
+      ],
+      "channels": 660
+    },
+    {
+      "name": "Armature|Walk_forwards|BaseLayer",
+      "range": [
+        1.0,
+        40.0
+      ],
+      "channels": 660
+    },
+    {
+      "name": "Armature|Walk_forwards|BaseLayer.001",
+      "range": [
+        1.0,
+        40.0
+      ],
+      "channels": 660
+    },
+    {
+      "name": "Armature|Walk_zombie_forwards|BaseLayer",
+      "range": [
+        1.0,
+        39.0
+      ],
+      "channels": 660
+    },
+    {
+      "name": "Elytra_Cabello_LavandaAction",
+      "range": [
+        1.0,
+        235.0
+      ],
+      "channels": 2
+    },
+    {
+      "name": "NEXARYS_Action_dance",
+      "range": [
+        1.0,
+        31.0
+      ],
+      "channels": 208
+    },
+    {
+      "name": "NEXARYS_Action_interact",
+      "range": [
+        1.0,
+        61.0
+      ],
+      "channels": 208
+    },
+    {
+      "name": "NEXARYS_Action_pick_up_from_a_table",
+      "range": [
+        1.0,
+        25.0
+      ],
+      "channels": 208
+    },
+    {
+      "name": "NEXARYS_Block_with_the_sword",
+      "range": [
+        1.0,
+        37.0
+      ],
+      "channels": 208
+    },
+    {
+      "name": "NEXARYS_Dodge_roll",
+      "range": [
+        1.0,
+        44.0
+      ],
+      "channels": 208
+    },
+    {
+      "name": "NEXARYS_Idle_relaxed",
+      "range": [
+        1.0,
+        76.0
+      ],
+      "channels": 208
+    },
+    {
+      "name": "NEXARYS_Idle_talking",
+      "range": [
+        1.0,
+        89.0
+      ],
+      "channels": 208
+    },
+    {
+      "name": "NEXARYS_Idle_with_a_sword",
+      "range": [
+        1.0,
+        51.0
+      ],
+      "channels": 208
+    },
+    {
+      "name": "NEXARYS_Jump_in_the_air",
+      "range": [
+        1.0,
+        76.0
+      ],
+      "channels": 208
+    },
+    {
+      "name": "NEXARYS_Run_jog_forwards",
+      "range": [
+        1.0,
+        27.0
+      ],
+      "channels": 208
+    },
+    {
+      "name": "NEXARYS_Sword_slash",
+      "range": [
+        1.0,
+        47.0
+      ],
+      "channels": 208
+    },
+    {
+      "name": "NEXARYS_Walk_forwards",
+      "range": [
+        1.0,
+        40.0
+      ],
+      "channels": 208
+    },
+    {
+      "name": "V11_Capa_Lateral_DerechaAction",
+      "range": [
+        1.0,
+        233.0
+      ],
+      "channels": 1
+    },
+    {
+      "name": "V11_Capa_Lateral_IzquierdaAction",
+      "range": [
+        1.0,
+        233.0
+      ],
+      "channels": 1
+    },
+    {
+      "name": "V12_Caminar_Corregido",
+      "range": [
+        1.0,
+        40.0
+      ],
+      "channels": 208
+    }
+  ],
+  "missing_textures": [
+    "T_Eye_Brown.png",
+    "T_Eye_Normal.png.001",
+    "T_Hair_2_BaseColor.png.001",
+    "T_Hair_2_Normal.png.001",
+    "T_Superhero_Female_Dark_BaseColor.png",
+    "T_Superhero_Female_Normal.png",
+    "T_Superhero_Female_Roughness.png"
+  ],
+  "characters": [
+    {
+      "bones": 65,
+      "constraints": [],
+      "rig": "Elytra_Esqueleto",
+      "meshes": [
+        {
+          "name": "Eyebrows",
+          "shape_keys": [],
+          "uv_maps": [
+            "UVMap",
+            "Gradient",
+            "Bake Sclera",
+            "Bake Iris"
+          ],
+          "vertices": 748,
+          "modifiers": [
+            "ARMATURE"
+          ]
+        },
+        {
+          "name": "Elytra_Base",
+          "shape_keys": [],
+          "uv_maps": [
+            "UVMap",
+            "UV",
+            "Gradient",
+            "Bake Sclera",
+            "Bake Iris"
+          ],
+          "vertices": 6408,
+          "modifiers": [
+            "ARMATURE"
+          ]
+        },
+        {
+          "name": "Eyes",
+          "shape_keys": [],
+          "uv_maps": [
+            "UVMap",
+            "Gradient",
+            "Bake Sclera",
+            "Bake Iris"
+          ],
+          "vertices": 388,
+          "modifiers": [
+            "ARMATURE"
+          ]
+        },
+        {
+          "name": "V11_Manga_right",
+          "shape_keys": [],
+          "uv_maps": [],
+          "vertices": 360,
+          "modifiers": [
+            "ARMATURE",
+            "SOLIDIFY"
+          ]
+        },
+        {
+          "name": "V11_Manga_left",
+          "shape_keys": [],
+          "uv_maps": [],
+          "vertices": 360,
+          "modifiers": [
+            "ARMATURE",
+            "SOLIDIFY"
+          ]
+        },
+        {
+          "name": "V11_Cinturon_Dorado",
+          "shape_keys": [],
+          "uv_maps": [],
+          "vertices": 128,
+          "modifiers": [
+            "ARMATURE",
+            "SOLIDIFY"
+          ]
+        },
+        {
+          "name": "V11_Capa_Lateral_Derecha_Borde_28",
+          "shape_keys": [],
+          "uv_maps": [],
+          "vertices": 38,
+          "modifiers": [
+            "ARMATURE"
+          ]
+        },
+        {
+          "name": "V11_Capa_Lateral_Derecha_Borde_0",
+          "shape_keys": [],
+          "uv_maps": [],
+          "vertices": 38,
+          "modifiers": [
+            "ARMATURE"
+          ]
+        },
+        {
+          "name": "V11_Capa_Lateral_Izquierda_Borde_28",
+          "shape_keys": [],
+          "uv_maps": [],
+          "vertices": 38,
+          "modifiers": [
+            "ARMATURE"
+          ]
+        },
+        {
+          "name": "V11_Capa_Lateral_Izquierda_Borde_0",
+          "shape_keys": [],
+          "uv_maps": [],
+          "vertices": 38,
+          "modifiers": [
+            "ARMATURE"
+          ]
+        },
+        {
+          "name": "V11_Capa_Lateral_Derecha",
+          "shape_keys": [
+            "Basis",
+            "V11_Movimiento_Tela"
+          ],
+          "uv_maps": [],
+          "vertices": 551,
+          "modifiers": [
+            "ARMATURE",
+            "SOLIDIFY"
+          ]
+        },
+        {
+          "name": "V11_Capa_Lateral_Izquierda",
+          "shape_keys": [
+            "Basis",
+            "V11_Movimiento_Tela"
+          ],
+          "uv_maps": [],
+          "vertices": 551,
+          "modifiers": [
+            "ARMATURE",
+            "SOLIDIFY"
+          ]
+        },
+        {
+          "name": "Elytra_Cabello_Lavanda",
+          "shape_keys": [
+            "Basis",
+            "Balanceo_Cabello",
+            "V11_Viento"
+          ],
+          "uv_maps": [],
+          "vertices": 1521,
+          "modifiers": [
+            "ARMATURE"
+          ]
+        },
+        {
+          "name": "Elytra_Cristal_Eter",
+          "shape_keys": [],
+          "uv_maps": [],
+          "vertices": 12,
+          "modifiers": [
+            "ARMATURE"
+          ]
+        },
+        {
+          "name": "Brazalete_right",
+          "shape_keys": [],
+          "uv_maps": [],
+          "vertices": 256,
+          "modifiers": [
+            "ARMATURE"
+          ]
+        },
+        {
+          "name": "Brazalete_left",
+          "shape_keys": [],
+          "uv_maps": [],
+          "vertices": 256,
+          "modifiers": [
+            "ARMATURE"
+          ]
+        },
+        {
+          "name": "Elytra_Falda_Violeta",
+          "shape_keys": [],
+          "uv_maps": [],
+          "vertices": 704,
+          "modifiers": [
+            "ARMATURE",
+            "SOLIDIFY"
+          ]
+        },
+        {
+          "name": "Elytra_Falda_Interior",
+          "shape_keys": [],
+          "uv_maps": [],
+          "vertices": 704,
+          "modifiers": [
+            "ARMATURE",
+            "SOLIDIFY"
+          ]
+        },
+        {
+          "name": "Elytra_Botas",
+          "shape_keys": [],
+          "uv_maps": [],
+          "vertices": 1170,
+          "modifiers": [
+            "ARMATURE",
+            "SOLIDIFY"
+          ]
+        },
+        {
+          "name": "Elytra_Corse",
+          "shape_keys": [],
+          "uv_maps": [],
+          "vertices": 1155,
+          "modifiers": [
+            "ARMATURE",
+            "SOLIDIFY"
+          ]
+        }
+      ],
+      "facial_keys": []
+    }
+  ],
+  "blender": "2.79 (sub 0)",
+  "status": "inspection_completed",
+  "errors": [],
+  "video_generated": false,
+  "source": "Elytra_Stable.blend",
+  "engines": {
+    "SOLIDIFY": true,
+    "DATA_TRANSFER": true,
+    "rigify": true,
+    "CLOTH": true,
+    "ARMATURE": true,
+    "freestyle": true,
+    "SOFT_BODY": true,
+    "SHRINKWRAP": true,
+    "grease_pencil_legacy": true,
+    "SUBSURF": true,
+    "COLLISION": true
+  },
+  "tests": {
+    "moving_bones": [
+      "pelvis",
+      "spine_01",
+      "spine_02",
+      "spine_03",
+      "neck_01",
+      "Head",
+      "clavicle_l",
+      "upperarm_l",
+      "lowerarm_l",
+      "hand_l",
+      "index_01_l",
+      "index_02_l",
+      "index_03_l",
+      "index_04_leaf_l",
+      "middle_01_l",
+      "middle_02_l",
+      "middle_03_l",
+      "middle_04_leaf_l",
+      "pinky_01_l",
+      "pinky_02_l",
+      "pinky_03_l",
+      "pinky_04_leaf_l",
+      "ring_01_l",
+      "ring_02_l",
+      "ring_03_l",
+      "ring_04_leaf_l",
+      "thumb_01_l",
+      "thumb_02_l",
+      "thumb_03_l",
+      "thumb_04_leaf_l",
+      "clavicle_r",
+      "upperarm_r",
+      "lowerarm_r",
+      "hand_r",
+      "index_01_r",
+      "index_02_r",
+      "index_03_r",
+      "index_04_leaf_r",
+      "middle_01_r",
+      "middle_02_r",
+      "middle_03_r",
+      "middle_04_leaf_r",
+      "pinky_01_r",
+      "pinky_02_r",
+      "pinky_03_r",
+      "pinky_04_leaf_r",
+      "ring_01_r",
+      "ring_02_r",
+      "ring_03_r",
+      "ring_04_leaf_r",
+      "thumb_01_r",
+      "thumb_02_r",
+      "thumb_03_r",
+      "thumb_04_leaf_r",
+      "thigh_l",
+      "calf_l",
+      "foot_l",
+      "ball_l",
+      "ball_leaf_l",
+      "thigh_r",
+      "calf_r",
+      "foot_r",
+      "ball_r",
+      "ball_leaf_r"
+    ],
+    "walk_selected": "V12_Caminar_Corregido"
+  }
+}

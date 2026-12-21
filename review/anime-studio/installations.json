@@ -1,0 +1,58 @@
+﻿[
+    {
+        "name":  "Krita",
+        "role":  "Model sheets and backgrounds",
+        "status":  "installed",
+        "integration":  "not_validated"
+    },
+    {
+        "name":  "OpenToonz",
+        "role":  "Genga Douga Shiage",
+        "status":  "package_not_found",
+        "integration":  "not_validated"
+    },
+    {
+        "name":  "Synfig",
+        "role":  "2D interpolation",
+        "status":  "installed",
+        "integration":  "not_validated"
+    },
+    {
+        "name":  "Audacity",
+        "role":  "Audio editing",
+        "status":  "installed",
+        "integration":  "not_validated"
+    },
+    {
+        "name":  "LMMS",
+        "role":  "Music production",
+        "status":  "installed",
+        "integration":  "not_validated"
+    },
+    {
+        "name":  "Subtitle Edit",
+        "role":  "Subtitles",
+        "status":  "installed",
+        "integration":  "not_validated"
+    },
+    {
+        "name":  "FreeMoCap",
+        "status":  "existing_repository",
+        "integration":  "not_validated"
+    },
+    {
+        "name":  "Rhubarb-Lip-Sync",
+        "status":  "existing_repository",
+        "integration":  "not_validated"
+    },
+    {
+        "name":  "OpenVoice",
+        "status":  "source_downloaded",
+        "integration":  "not_validated"
+    },
+    {
+        "name":  "Storyboarder",
+        "status":  "source_downloaded",
+        "integration":  "not_validated"
+    }
+]
