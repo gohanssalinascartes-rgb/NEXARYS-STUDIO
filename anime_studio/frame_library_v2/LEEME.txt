@@ -1,0 +1,4 @@
+NEXARYS FRAMES
+Abrir ABRIR.cmd para vista previa local. En OpenToonz cargar el primer PNG de una secuencia mediante Load Level; exponer cada dibujo durante dos fotogramas a 24 FPS. CSV de exposiciones incluido como referencia, no importador nativo. INSTALAR.ps1 copia a anime_studio/frame_library sin modificar motores anteriores. Los dibujos proceden de las hojas existentes; ampliacion Lanczos y nitidez moderada, no detalle nativo nuevo. Las poses y los bordes necesitan revision visual. No hay generacion IA ni videos.
+
+V2: lienzos 2048 x 2400, separacion por componentes, margen transparente. Dialogo contiene poses originalmente unidas; revisar bordes.

@@ -1,0 +1,74 @@
+{
+  "caminata": {
+    "drawings": 8,
+    "fps": 24,
+    "exposure": 2,
+    "canvas": [
+      2048,
+      2400
+    ]
+  },
+  "carrera": {
+    "drawings": 8,
+    "fps": 24,
+    "exposure": 2,
+    "canvas": [
+      2048,
+      2400
+    ]
+  },
+  "reposo": {
+    "drawings": 6,
+    "fps": 24,
+    "exposure": 2,
+    "canvas": [
+      2048,
+      2400
+    ]
+  },
+  "dialogo": {
+    "drawings": 8,
+    "fps": 24,
+    "exposure": 2,
+    "canvas": [
+      2048,
+      2400
+    ]
+  },
+  "magia": {
+    "drawings": 12,
+    "fps": 24,
+    "exposure": 2,
+    "canvas": [
+      2048,
+      2400
+    ]
+  },
+  "espada": {
+    "drawings": 12,
+    "fps": 24,
+    "exposure": 2,
+    "canvas": [
+      2048,
+      2400
+    ]
+  },
+  "salto": {
+    "drawings": 8,
+    "fps": 24,
+    "exposure": 2,
+    "canvas": [
+      2048,
+      2400
+    ]
+  },
+  "giro": {
+    "drawings": 8,
+    "fps": 24,
+    "exposure": 2,
+    "canvas": [
+      2048,
+      2400
+    ]
+  }
+}
