@@ -1,0 +1,121 @@
+{
+  "visual_validated": false,
+  "missing_files": [],
+  "meshes_created": 15,
+  "anatomical_alignment_validated": false,
+  "moving_meshes": [
+    "ART_sleeve_R",
+    "ART_skirt_front",
+    "ART_hand_right",
+    "ART_foot_left",
+    "ART_hand_left",
+    "ART_guard_R",
+    "ART_skirt_back",
+    "ART_sleeve_L",
+    "ART_guard_L",
+    "ART_foot_right"
+  ],
+  "video_generated": false,
+  "bones": 41,
+  "animations_preserved": [
+    "ELYTRA_2D_Attack",
+    "ELYTRA_2D_Idle",
+    "ELYTRA_2D_Jump",
+    "ELYTRA_2D_Run",
+    "ELYTRA_2D_Talk",
+    "ELYTRA_2D_Walk"
+  ],
+  "parts": [
+    {
+      "source": "hair_back.png",
+      "bone": "hair_back",
+      "vertices": 81,
+      "name": "hair_back"
+    },
+    {
+      "source": "skirt_back.png",
+      "bone": "skirt_back",
+      "vertices": 81,
+      "name": "skirt_back"
+    },
+    {
+      "source": "pelvis.png",
+      "bone": "pelvis",
+      "vertices": 81,
+      "name": "pelvis"
+    },
+    {
+      "source": "torso.png",
+      "bone": "chest",
+      "vertices": 81,
+      "name": "torso"
+    },
+    {
+      "source": "head.png",
+      "bone": "head",
+      "vertices": 81,
+      "name": "head"
+    },
+    {
+      "source": "hair_front.png",
+      "bone": "head",
+      "vertices": 81,
+      "name": "hair_front"
+    },
+    {
+      "source": "skirt_front.png",
+      "bone": "skirt_front",
+      "vertices": 81,
+      "name": "skirt_front"
+    },
+    {
+      "source": "hand_left.png",
+      "bone": "hand_L",
+      "vertices": 81,
+      "name": "hand_left"
+    },
+    {
+      "source": "hand_right.png",
+      "bone": "hand_R",
+      "vertices": 81,
+      "name": "hand_right"
+    },
+    {
+      "source": "foot_left.png",
+      "bone": "foot_L",
+      "vertices": 81,
+      "name": "foot_left"
+    },
+    {
+      "source": "foot_right.png",
+      "bone": "foot_R",
+      "vertices": 81,
+      "name": "foot_right"
+    },
+    {
+      "source": "sleeve_original.png",
+      "bone": "upper_arm_L",
+      "vertices": 81,
+      "name": "sleeve_L"
+    },
+    {
+      "source": "arm_guard.png",
+      "bone": "forearm_L",
+      "vertices": 81,
+      "name": "guard_L"
+    },
+    {
+      "source": "sleeve_original.png",
+      "bone": "upper_arm_R",
+      "vertices": 81,
+      "name": "sleeve_R"
+    },
+    {
+      "source": "arm_guard.png",
+      "bone": "forearm_R",
+      "vertices": 81,
+      "name": "guard_R"
+    }
+  ],
+  "production_ready": false
+}

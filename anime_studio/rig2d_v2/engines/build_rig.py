@@ -6,7 +6,7 @@ import sys
 
 from mathutils import Vector
 
-args = sys.argv[sys.argv.index("--")+1:]
+args = sys.argv[sys.argv.index("--")+1]
 root = os.path.abspath(args[0])
 
 bpy.ops.wm.read_factory_settings(use_empty=True)
@@ -218,7 +218,7 @@ def import_part(entry):
     obj = bpy.data.objects.new(name,mesh)
     scene.objects.link(obj)
 
-    uv = mesh.uv_layers.new(name="UVMap")
+    mesh.uv_textures.new(name="UVMap"); uv = mesh.uv_layers.active
 
     for poly in mesh.polygons:
         for li in poly.loop_indices:
@@ -391,3 +391,4 @@ with open(
 
 print(json.dumps(report,indent=2))
 print("NEXARYS RIG2D STAGE 1 COMPLETED")
+
