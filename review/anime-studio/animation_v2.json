@@ -1,0 +1,257 @@
+{
+  "bones": 65,
+  "video_generated": false,
+  "textures_recovered": [],
+  "textures_missing": [],
+  "sequence": [
+    {
+      "start": 1,
+      "end": 49,
+      "action": "ANIME_idle_2"
+    },
+    {
+      "start": 43,
+      "end": 91,
+      "action": "ANIME_walk_2"
+    },
+    {
+      "start": 85,
+      "end": 133,
+      "action": "ANIME_idle_2"
+    },
+    {
+      "start": 127,
+      "end": 175,
+      "action": "ANIME_talk_2"
+    }
+  ],
+  "actions": [
+    {
+      "name": "ANIME_idle_1",
+      "channels": 208,
+      "source": "NEXARYS_Idle_relaxed",
+      "exposure": 1,
+      "status": "created",
+      "frames": 76
+    },
+    {
+      "name": "ANIME_idle_2",
+      "channels": 208,
+      "source": "NEXARYS_Idle_relaxed",
+      "exposure": 2,
+      "status": "created",
+      "frames": 76
+    },
+    {
+      "name": "ANIME_idle_3",
+      "channels": 208,
+      "source": "NEXARYS_Idle_relaxed",
+      "exposure": 3,
+      "status": "created",
+      "frames": 76
+    },
+    {
+      "name": "ANIME_walk_1",
+      "channels": 208,
+      "source": "V12_Caminar_Corregido",
+      "exposure": 1,
+      "status": "created",
+      "frames": 40
+    },
+    {
+      "name": "ANIME_walk_2",
+      "channels": 208,
+      "source": "V12_Caminar_Corregido",
+      "exposure": 2,
+      "status": "created",
+      "frames": 40
+    },
+    {
+      "name": "ANIME_walk_3",
+      "channels": 208,
+      "source": "V12_Caminar_Corregido",
+      "exposure": 3,
+      "status": "created",
+      "frames": 40
+    },
+    {
+      "name": "ANIME_run_1",
+      "channels": 208,
+      "source": "NEXARYS_Run_jog_forwards",
+      "exposure": 1,
+      "status": "created",
+      "frames": 27
+    },
+    {
+      "name": "ANIME_run_2",
+      "channels": 208,
+      "source": "NEXARYS_Run_jog_forwards",
+      "exposure": 2,
+      "status": "created",
+      "frames": 27
+    },
+    {
+      "name": "ANIME_run_3",
+      "channels": 208,
+      "source": "NEXARYS_Run_jog_forwards",
+      "exposure": 3,
+      "status": "created",
+      "frames": 27
+    },
+    {
+      "name": "ANIME_talk_1",
+      "channels": 208,
+      "source": "NEXARYS_Idle_talking",
+      "exposure": 1,
+      "status": "created",
+      "frames": 89
+    },
+    {
+      "name": "ANIME_talk_2",
+      "channels": 208,
+      "source": "NEXARYS_Idle_talking",
+      "exposure": 2,
+      "status": "created",
+      "frames": 89
+    },
+    {
+      "name": "ANIME_talk_3",
+      "channels": 208,
+      "source": "NEXARYS_Idle_talking",
+      "exposure": 3,
+      "status": "created",
+      "frames": 89
+    },
+    {
+      "name": "ANIME_jump_1",
+      "channels": 208,
+      "source": "NEXARYS_Jump_in_the_air",
+      "exposure": 1,
+      "status": "created",
+      "frames": 76
+    },
+    {
+      "name": "ANIME_jump_2",
+      "channels": 208,
+      "source": "NEXARYS_Jump_in_the_air",
+      "exposure": 2,
+      "status": "created",
+      "frames": 76
+    },
+    {
+      "name": "ANIME_jump_3",
+      "channels": 208,
+      "source": "NEXARYS_Jump_in_the_air",
+      "exposure": 3,
+      "status": "created",
+      "frames": 76
+    },
+    {
+      "name": "ANIME_attack_1",
+      "channels": 208,
+      "source": "NEXARYS_Sword_slash",
+      "exposure": 1,
+      "status": "created",
+      "frames": 47
+    },
+    {
+      "name": "ANIME_attack_2",
+      "channels": 208,
+      "source": "NEXARYS_Sword_slash",
+      "exposure": 2,
+      "status": "created",
+      "frames": 47
+    },
+    {
+      "name": "ANIME_attack_3",
+      "channels": 208,
+      "source": "NEXARYS_Sword_slash",
+      "exposure": 3,
+      "status": "created",
+      "frames": 47
+    },
+    {
+      "name": "ANIME_dodge_1",
+      "channels": 208,
+      "source": "NEXARYS_Dodge_roll",
+      "exposure": 1,
+      "status": "created",
+      "frames": 44
+    },
+    {
+      "name": "ANIME_dodge_2",
+      "channels": 208,
+      "source": "NEXARYS_Dodge_roll",
+      "exposure": 2,
+      "status": "created",
+      "frames": 44
+    },
+    {
+      "name": "ANIME_dodge_3",
+      "channels": 208,
+      "source": "NEXARYS_Dodge_roll",
+      "exposure": 3,
+      "status": "created",
+      "frames": 44
+    },
+    {
+      "name": "ANIME_block_1",
+      "channels": 208,
+      "source": "NEXARYS_Block_with_the_sword",
+      "exposure": 1,
+      "status": "created",
+      "frames": 37
+    },
+    {
+      "name": "ANIME_block_2",
+      "channels": 208,
+      "source": "NEXARYS_Block_with_the_sword",
+      "exposure": 2,
+      "status": "created",
+      "frames": 37
+    },
+    {
+      "name": "ANIME_block_3",
+      "channels": 208,
+      "source": "NEXARYS_Block_with_the_sword",
+      "exposure": 3,
+      "status": "created",
+      "frames": 37
+    }
+  ],
+  "errors": [],
+  "textures_ambiguous": [
+    "T_Eye_Brown.png",
+    "T_Eye_Normal.png.001",
+    "T_Hair_2_BaseColor.png.001",
+    "T_Hair_2_Normal.png.001",
+    "T_Superhero_Female_Dark_BaseColor.png",
+    "T_Superhero_Female_Normal.png",
+    "T_Superhero_Female_Roughness.png"
+  ],
+  "facial_controls": [
+    {
+      "shape_keys": [
+        "Basis",
+        "V11_Movimiento_Tela"
+      ],
+      "object": "V11_Capa_Lateral_Derecha"
+    },
+    {
+      "shape_keys": [
+        "Basis",
+        "V11_Movimiento_Tela"
+      ],
+      "object": "V11_Capa_Lateral_Izquierda"
+    },
+    {
+      "shape_keys": [
+        "Basis",
+        "Balanceo_Cabello",
+        "V11_Viento"
+      ],
+      "object": "Elytra_Cabello_Lavanda"
+    }
+  ],
+  "status": "completed"
+}

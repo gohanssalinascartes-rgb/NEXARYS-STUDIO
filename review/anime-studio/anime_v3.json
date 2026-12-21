@@ -1,0 +1,26 @@
+﻿{
+    "episode_minutes_max":  45,
+    "fps":  24,
+    "exposure_modes":  [
+                           1,
+                           2,
+                           3
+                       ],
+    "paid_apis":  false,
+    "original_artwork_required":  true,
+    "project":  "NEXARYS",
+    "generate_video":  false,
+    "facial_controls_required":  true,
+    "procedural_placeholder_clothes":  false,
+    "episodes":  15,
+    "episode_minutes_min":  35,
+    "subscriptions":  false,
+    "publish_private_audio":  false,
+    "character_modes":  [
+                            "2D",
+                            "2.5D",
+                            "3D"
+                        ],
+    "primary_engine":  "Blender",
+    "preserve_official_voices":  true
+}

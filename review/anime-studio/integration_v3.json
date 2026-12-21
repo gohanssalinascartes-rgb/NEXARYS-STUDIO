@@ -1,0 +1,59 @@
+{
+  "applications": {
+    "blender": {
+      "executable_found": true,
+      "integration_tested": true,
+      "exit_code": 0,
+      "output": "Blender 2.79 (sub 0)\r\n\tbuild date: Thu 03/22/2018\r\n\tbuild time: 09:59 AM\r\n\tbuild commit date: 2018-03-22\r\n\tbuild commit time: 14:10\r\n\tbuild hash: f4dc9f9d68b\r\n\tbuild platform: Windows\r\n\tbuild type: \r\n\tbuild c flags: /W3 /w34062 /wd4018 /wd4146 /wd4065 /wd4127 /wd4181 /wd4200 /wd4244 /wd4267 /wd4305 /wd4800 /we4013 /we4431  /DWIN32 /D_WINDOWS /W3 /nologo /J /Gd /MP /openmp     \r\n\tbuild c++ flags: /W3 /w34062 /wd4018 /wd4146 /wd4065 /wd4127 /wd4181 /wd4200 /wd4244 /wd4267 /wd4305 /wd4800 /we4013 /we4431  /DWIN32 /D_WINDOWS /W3 /GR /EHsc /nologo /J /Gd /MP /EHsc /openmp     \r\n\tbuild link flags: /MACHINE:X64 /SUBSYSTEM:CONSOLE /STACK:2097152 /INCREMENTAL:NO  /NODEFAULTLIB:msvcrt.lib /NODEFAULTLIB:msvcmrt.lib /NODEFAULTLIB:msvcurt.lib /NODEFAULTLIB:msvcrtd.lib  /ignore:4049 /ignore:4217 /ignore:4221\r\n\tbuild system: CMake\r\n"
+    },
+    "opentoonz": {
+      "executable_found": true,
+      "integration_tested": false
+    },
+    "krita": {
+      "executable_found": true,
+      "integration_tested": false
+    },
+    "synfig": {
+      "executable_found": true,
+      "integration_tested": false
+    },
+    "audacity": {
+      "executable_found": false,
+      "integration_tested": false
+    },
+    "lmms": {
+      "executable_found": true,
+      "integration_tested": false
+    },
+    "subtitle_edit": {
+      "executable_found": true,
+      "integration_tested": false
+    },
+    "storyboarder": {
+      "executable_found": false,
+      "integration_tested": false
+    },
+    "rhubarb": {
+      "executable_found": true,
+      "integration_tested": true,
+      "exit_code": 0,
+      "output": "\r\nRhubarb Lip Sync version 1.14.0\r\n\r\n"
+    },
+    "ffmpeg": {
+      "executable_found": true,
+      "integration_tested": true,
+      "exit_code": 0,
+      "output": "ffmpeg version 9.1-full_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers\r\nbuilt with gcc 16.2.0 (Rev6, Built by MSYS2 project)\r\nconfiguration: --enable-gpl --enable-version3 --enable-static --disable-w32threads --disable-autodetect --enable-cairo --enable-fontconfig --enable-iconv --enable-gnutls --enable-lcms2 --enable-libxml2 --enable-gmp --enable-bzlib --enable-lzma --enable-libsnappy --enable-zlib --enable-libcurl --enable-librabbitmq --enable-librist --enable-libsrt --enable-libssh --enable-libzmq --enable-avisynth --enable-libbluray --enable-libcaca --enable-libdvdnav --enable-libdvdread --enable-sdl2 --enable-vapoursynth --enable-libaribb24 --enable-libaribcaption --enable-libdav1d --enable-libdavs2 --enable-liblcevc-dec --enable-libopenjpeg --enable-libquirc --enable-libuavs3d --enable-libxevd --enable-libzvbi --enable-libastcenc --enable-liboapv --enable-libqrencode --enable-librav1e --enable-libsvtav1 --enable-libvvenc --enable-libwebp --enable-libx264 --enabl"
+    },
+    "python": {
+      "executable_found": true,
+      "integration_tested": true,
+      "exit_code": 0,
+      "output": "Python 3.11.9\r\n"
+    }
+  },
+  "qwen_active": true,
+  "video_generated": false,
+  "production_ready": false
+}
