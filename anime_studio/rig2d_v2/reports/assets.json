@@ -1,0 +1,318 @@
+{
+  "character": "Elytra",
+  "video_generated": false,
+  "references": [
+    {
+      "path": "assets\\characters\\Elytra\\elytra_reference.png",
+      "width": 1199,
+      "height": 1312,
+      "mode": "RGB",
+      "sha256": "ed4049d9312947b5eb8bb74859508b7307c32e0ddb7d5107365f460985e3161d"
+    },
+    {
+      "path": "assets\\characters\\Elytra\\references\\back.png",
+      "width": 180,
+      "height": 512,
+      "mode": "RGBA",
+      "sha256": "7c59bb524f7ff24caa2dec9ac68f0cf915f6d9a024bf48eac3b4d7a6b08f5989"
+    },
+    {
+      "path": "assets\\characters\\Elytra\\references\\body_parts.png",
+      "width": 503,
+      "height": 447,
+      "mode": "RGBA",
+      "sha256": "ba1a34efc0842707e277b73af17932b7d77981bf26daac8195c6371ed4b1ef67"
+    },
+    {
+      "path": "assets\\characters\\Elytra\\references\\expressions.png",
+      "width": 1163,
+      "height": 151,
+      "mode": "RGBA",
+      "sha256": "19d85ccf8a8ceb52ae1456106f793bf7d1034805651b64330789afdb43de156c"
+    },
+    {
+      "path": "assets\\characters\\Elytra\\references\\eyes.png",
+      "width": 414,
+      "height": 131,
+      "mode": "RGBA",
+      "sha256": "f97a5b764cfccaf28148d702a89bce9552049d694ebd84f2b8d453d79b74423e"
+    },
+    {
+      "path": "assets\\characters\\Elytra\\references\\front.png",
+      "width": 204,
+      "height": 512,
+      "mode": "RGBA",
+      "sha256": "6f7dd431c217a394a0647c21c67d5af7fe50be85f75bb4c5adbaf849b4c695f2"
+    },
+    {
+      "path": "assets\\characters\\Elytra\\references\\mouth_shapes.png",
+      "width": 408,
+      "height": 177,
+      "mode": "RGBA",
+      "sha256": "ea211b3a90ca10f8bfa4be2ca6cf375b21fb15b39fb4c91a3b342dd899a366ab"
+    },
+    {
+      "path": "assets\\characters\\Elytra\\references\\portrait.png",
+      "width": 360,
+      "height": 525,
+      "mode": "RGBA",
+      "sha256": "5a23909121d432a7a0233d8677b444ff36f33f9648326fea2cf0bdb77bb1bdd7"
+    },
+    {
+      "path": "assets\\characters\\Elytra\\references\\side.png",
+      "width": 131,
+      "height": 512,
+      "mode": "RGBA",
+      "sha256": "a7ca838bad92e08408dc0087fba9f9e2493f146ff99b6529b4780599a3b92af2"
+    },
+    {
+      "path": "assets\\characters\\Elytra\\references\\skeleton_reference.png",
+      "width": 204,
+      "height": 447,
+      "mode": "RGBA",
+      "sha256": "4918ff850ec7e0587438c4db55730a716691dc906df2dbd47b66a6182e9546b8"
+    },
+    {
+      "path": "assets\\characters\\Elytra\\sprites\\back.png",
+      "width": 180,
+      "height": 512,
+      "mode": "RGBA",
+      "sha256": "15c6ba28b2f5404941d3652b9f51777d5f407115130d713f1cf857fd8c690521"
+    },
+    {
+      "path": "assets\\characters\\Elytra\\sprites\\front.png",
+      "width": 204,
+      "height": 512,
+      "mode": "RGBA",
+      "sha256": "1e69c72fc9df26cf4ea8318def7ba428b4ad3f1c8ce6d4f8b326e9cf18840d32"
+    },
+    {
+      "path": "assets\\characters\\Elytra\\sprites\\front_clean.png",
+      "width": 184,
+      "height": 484,
+      "mode": "RGBA",
+      "sha256": "4a9f9cb08b43403759eb2ba344954380e35ec5c9b49687b02fdef9d40605c264"
+    },
+    {
+      "path": "assets\\characters\\Elytra\\sprites\\side.png",
+      "width": 131,
+      "height": 512,
+      "mode": "RGBA",
+      "sha256": "bfde6d1a2d0ae5cced659b30d6642ff8f9a876736cf1b284e03de4e6c1c02790"
+    },
+    {
+      "path": "assets\\characters\\Elytra\\sprites_hd\\back.png",
+      "width": 177,
+      "height": 484,
+      "mode": "RGBA",
+      "sha256": "9e3bcbe346153168764198ade2a7ad63fcea82e20f76481629b885638109f8e9"
+    },
+    {
+      "path": "assets\\characters\\Elytra\\sprites_hd\\front.png",
+      "width": 195,
+      "height": 489,
+      "mode": "RGBA",
+      "sha256": "791e29d59085a2a50c2b4c0f513ba5cf47412417ba6481138610b321102779de"
+    },
+    {
+      "path": "assets\\characters\\Elytra\\sprites_hd\\front_3d_clean.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGB",
+      "sha256": "620dd73c089d6b313d798a581503c1c6a545524411963cb549004ef92cbf4a8d"
+    },
+    {
+      "path": "assets\\characters\\Elytra\\sprites_hd\\side.png",
+      "width": 115,
+      "height": 481,
+      "mode": "RGBA",
+      "sha256": "b11e69c1810838d28d930c946c8d4eb17e649ccf8bbf191eaad5e051e72ea4e1"
+    }
+  ],
+  "parts": [
+    {
+      "name": "head",
+      "bone": "head",
+      "file": "parts/head.png",
+      "available": false
+    },
+    {
+      "name": "neck",
+      "bone": "neck",
+      "file": "parts/neck.png",
+      "available": false
+    },
+    {
+      "name": "torso",
+      "bone": "chest",
+      "file": "parts/torso.png",
+      "available": false
+    },
+    {
+      "name": "pelvis",
+      "bone": "pelvis",
+      "file": "parts/pelvis.png",
+      "available": false
+    },
+    {
+      "name": "hair_front",
+      "bone": "head",
+      "file": "parts/hair_front.png",
+      "available": false
+    },
+    {
+      "name": "hair_back",
+      "bone": "hair_back",
+      "file": "parts/hair_back.png",
+      "available": false
+    },
+    {
+      "name": "mouth",
+      "bone": "jaw",
+      "file": "parts/mouth.png",
+      "available": false
+    },
+    {
+      "name": "eye_left",
+      "bone": "eye_L",
+      "file": "parts/eye_left.png",
+      "available": false
+    },
+    {
+      "name": "eye_right",
+      "bone": "eye_R",
+      "file": "parts/eye_right.png",
+      "available": false
+    },
+    {
+      "name": "brow_left",
+      "bone": "head",
+      "file": "parts/brow_left.png",
+      "available": false
+    },
+    {
+      "name": "brow_right",
+      "bone": "head",
+      "file": "parts/brow_right.png",
+      "available": false
+    },
+    {
+      "name": "skirt_front",
+      "bone": "skirt_front",
+      "file": "parts/skirt_front.png",
+      "available": false
+    },
+    {
+      "name": "skirt_back",
+      "bone": "skirt_back",
+      "file": "parts/skirt_back.png",
+      "available": false
+    },
+    {
+      "name": "accessory",
+      "bone": "chest",
+      "file": "parts/accessory.png",
+      "available": false
+    },
+    {
+      "name": "upper_arm_left",
+      "bone": "upper_arm_L",
+      "file": "parts/upper_arm_left.png",
+      "available": false
+    },
+    {
+      "name": "forearm_left",
+      "bone": "forearm_L",
+      "file": "parts/forearm_left.png",
+      "available": false
+    },
+    {
+      "name": "hand_left",
+      "bone": "hand_L",
+      "file": "parts/hand_left.png",
+      "available": false
+    },
+    {
+      "name": "thigh_left",
+      "bone": "thigh_L",
+      "file": "parts/thigh_left.png",
+      "available": false
+    },
+    {
+      "name": "shin_left",
+      "bone": "shin_L",
+      "file": "parts/shin_left.png",
+      "available": false
+    },
+    {
+      "name": "foot_left",
+      "bone": "foot_L",
+      "file": "parts/foot_left.png",
+      "available": false
+    },
+    {
+      "name": "hair_left",
+      "bone": "hair_L",
+      "file": "parts/hair_left.png",
+      "available": false
+    },
+    {
+      "name": "sleeve_left",
+      "bone": "upper_arm_L",
+      "file": "parts/sleeve_left.png",
+      "available": false
+    },
+    {
+      "name": "upper_arm_right",
+      "bone": "upper_arm_R",
+      "file": "parts/upper_arm_right.png",
+      "available": false
+    },
+    {
+      "name": "forearm_right",
+      "bone": "forearm_R",
+      "file": "parts/forearm_right.png",
+      "available": false
+    },
+    {
+      "name": "hand_right",
+      "bone": "hand_R",
+      "file": "parts/hand_right.png",
+      "available": false
+    },
+    {
+      "name": "thigh_right",
+      "bone": "thigh_R",
+      "file": "parts/thigh_right.png",
+      "available": false
+    },
+    {
+      "name": "shin_right",
+      "bone": "shin_R",
+      "file": "parts/shin_right.png",
+      "available": false
+    },
+    {
+      "name": "foot_right",
+      "bone": "foot_R",
+      "file": "parts/foot_right.png",
+      "available": false
+    },
+    {
+      "name": "hair_right",
+      "bone": "hair_R",
+      "file": "parts/hair_right.png",
+      "available": false
+    },
+    {
+      "name": "sleeve_right",
+      "bone": "upper_arm_R",
+      "file": "parts/sleeve_right.png",
+      "available": false
+    }
+  ],
+  "warnings": [],
+  "selected_reference": "assets\\characters\\Elytra\\sprites_hd\\front.png",
+  "parts_available": 0,
+  "parts_required": 30
+}

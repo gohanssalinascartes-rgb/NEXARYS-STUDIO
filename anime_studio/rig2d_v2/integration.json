@@ -1,0 +1,18 @@
+﻿{
+    "local_only":  true,
+    "traditional_animation":  "OpenToonz",
+    "opentoonz_export":  "pending",
+    "exposures":  [
+                      1,
+                      2,
+                      3,
+                      4
+                  ],
+    "primary_engine":  "Blender",
+    "fps":  24,
+    "paid_api":  false,
+    "secondary_engine":  "Synfig",
+    "video_generation":  false,
+    "technique":  "2D skeletal animation",
+    "synfig_export":  "pending"
+}
