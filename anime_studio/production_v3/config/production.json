@@ -1,0 +1,41 @@
+﻿{
+    "project": "NEXARYS",
+    "version": 3,
+    "season": 1,
+    "episodes": 15,
+    "duration_minutes": {
+        "minimum": 35,
+        "target": 40,
+        "maximum": 45
+    },
+    "resolution": [1920,1080],
+    "preview_resolution": [1280,720],
+    "fps": 24,
+    "language": "es-CL",
+    "animation": {
+        "engine": "OpenToonz",
+        "method": "traditional_2d_frames",
+        "default_exposure": 2,
+        "allowed_exposures": [1,2,3,4],
+        "reuse_cycles": true
+    },
+    "hardware": {
+        "device": "cpu",
+        "threads": 4,
+        "parallel_images": 2
+    },
+    "qwen": {
+        "url": "http://127.0.0.1:8080/v1",
+        "context": 4096
+    },
+    "audio": {
+        "preserve_official_voices": true,
+        "original_synthesis": true,
+        "authorized_cloning_only": true
+    },
+    "production": {
+        "paid_apis": false,
+        "video_render_enabled": false,
+        "overwrite_originals": false
+    }
+}

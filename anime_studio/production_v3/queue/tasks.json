@@ -1,0 +1,902 @@
+[
+  {
+    "id": "EP01_script",
+    "episode": 1,
+    "stage": "script",
+    "status": "pending"
+  },
+  {
+    "id": "EP01_storyboard",
+    "episode": 1,
+    "stage": "storyboard",
+    "status": "pending"
+  },
+  {
+    "id": "EP01_asset_selection",
+    "episode": 1,
+    "stage": "asset_selection",
+    "status": "pending"
+  },
+  {
+    "id": "EP01_missing_drawings",
+    "episode": 1,
+    "stage": "missing_drawings",
+    "status": "pending"
+  },
+  {
+    "id": "EP01_layout",
+    "episode": 1,
+    "stage": "layout",
+    "status": "pending"
+  },
+  {
+    "id": "EP01_animation",
+    "episode": 1,
+    "stage": "animation",
+    "status": "pending"
+  },
+  {
+    "id": "EP01_dialogue",
+    "episode": 1,
+    "stage": "dialogue",
+    "status": "pending"
+  },
+  {
+    "id": "EP01_soundscape",
+    "episode": 1,
+    "stage": "soundscape",
+    "status": "pending"
+  },
+  {
+    "id": "EP01_composition",
+    "episode": 1,
+    "stage": "composition",
+    "status": "pending"
+  },
+  {
+    "id": "EP01_quality_review",
+    "episode": 1,
+    "stage": "quality_review",
+    "status": "pending"
+  },
+  {
+    "id": "EP02_script",
+    "episode": 2,
+    "stage": "script",
+    "status": "pending"
+  },
+  {
+    "id": "EP02_storyboard",
+    "episode": 2,
+    "stage": "storyboard",
+    "status": "pending"
+  },
+  {
+    "id": "EP02_asset_selection",
+    "episode": 2,
+    "stage": "asset_selection",
+    "status": "pending"
+  },
+  {
+    "id": "EP02_missing_drawings",
+    "episode": 2,
+    "stage": "missing_drawings",
+    "status": "pending"
+  },
+  {
+    "id": "EP02_layout",
+    "episode": 2,
+    "stage": "layout",
+    "status": "pending"
+  },
+  {
+    "id": "EP02_animation",
+    "episode": 2,
+    "stage": "animation",
+    "status": "pending"
+  },
+  {
+    "id": "EP02_dialogue",
+    "episode": 2,
+    "stage": "dialogue",
+    "status": "pending"
+  },
+  {
+    "id": "EP02_soundscape",
+    "episode": 2,
+    "stage": "soundscape",
+    "status": "pending"
+  },
+  {
+    "id": "EP02_composition",
+    "episode": 2,
+    "stage": "composition",
+    "status": "pending"
+  },
+  {
+    "id": "EP02_quality_review",
+    "episode": 2,
+    "stage": "quality_review",
+    "status": "pending"
+  },
+  {
+    "id": "EP03_script",
+    "episode": 3,
+    "stage": "script",
+    "status": "pending"
+  },
+  {
+    "id": "EP03_storyboard",
+    "episode": 3,
+    "stage": "storyboard",
+    "status": "pending"
+  },
+  {
+    "id": "EP03_asset_selection",
+    "episode": 3,
+    "stage": "asset_selection",
+    "status": "pending"
+  },
+  {
+    "id": "EP03_missing_drawings",
+    "episode": 3,
+    "stage": "missing_drawings",
+    "status": "pending"
+  },
+  {
+    "id": "EP03_layout",
+    "episode": 3,
+    "stage": "layout",
+    "status": "pending"
+  },
+  {
+    "id": "EP03_animation",
+    "episode": 3,
+    "stage": "animation",
+    "status": "pending"
+  },
+  {
+    "id": "EP03_dialogue",
+    "episode": 3,
+    "stage": "dialogue",
+    "status": "pending"
+  },
+  {
+    "id": "EP03_soundscape",
+    "episode": 3,
+    "stage": "soundscape",
+    "status": "pending"
+  },
+  {
+    "id": "EP03_composition",
+    "episode": 3,
+    "stage": "composition",
+    "status": "pending"
+  },
+  {
+    "id": "EP03_quality_review",
+    "episode": 3,
+    "stage": "quality_review",
+    "status": "pending"
+  },
+  {
+    "id": "EP04_script",
+    "episode": 4,
+    "stage": "script",
+    "status": "pending"
+  },
+  {
+    "id": "EP04_storyboard",
+    "episode": 4,
+    "stage": "storyboard",
+    "status": "pending"
+  },
+  {
+    "id": "EP04_asset_selection",
+    "episode": 4,
+    "stage": "asset_selection",
+    "status": "pending"
+  },
+  {
+    "id": "EP04_missing_drawings",
+    "episode": 4,
+    "stage": "missing_drawings",
+    "status": "pending"
+  },
+  {
+    "id": "EP04_layout",
+    "episode": 4,
+    "stage": "layout",
+    "status": "pending"
+  },
+  {
+    "id": "EP04_animation",
+    "episode": 4,
+    "stage": "animation",
+    "status": "pending"
+  },
+  {
+    "id": "EP04_dialogue",
+    "episode": 4,
+    "stage": "dialogue",
+    "status": "pending"
+  },
+  {
+    "id": "EP04_soundscape",
+    "episode": 4,
+    "stage": "soundscape",
+    "status": "pending"
+  },
+  {
+    "id": "EP04_composition",
+    "episode": 4,
+    "stage": "composition",
+    "status": "pending"
+  },
+  {
+    "id": "EP04_quality_review",
+    "episode": 4,
+    "stage": "quality_review",
+    "status": "pending"
+  },
+  {
+    "id": "EP05_script",
+    "episode": 5,
+    "stage": "script",
+    "status": "pending"
+  },
+  {
+    "id": "EP05_storyboard",
+    "episode": 5,
+    "stage": "storyboard",
+    "status": "pending"
+  },
+  {
+    "id": "EP05_asset_selection",
+    "episode": 5,
+    "stage": "asset_selection",
+    "status": "pending"
+  },
+  {
+    "id": "EP05_missing_drawings",
+    "episode": 5,
+    "stage": "missing_drawings",
+    "status": "pending"
+  },
+  {
+    "id": "EP05_layout",
+    "episode": 5,
+    "stage": "layout",
+    "status": "pending"
+  },
+  {
+    "id": "EP05_animation",
+    "episode": 5,
+    "stage": "animation",
+    "status": "pending"
+  },
+  {
+    "id": "EP05_dialogue",
+    "episode": 5,
+    "stage": "dialogue",
+    "status": "pending"
+  },
+  {
+    "id": "EP05_soundscape",
+    "episode": 5,
+    "stage": "soundscape",
+    "status": "pending"
+  },
+  {
+    "id": "EP05_composition",
+    "episode": 5,
+    "stage": "composition",
+    "status": "pending"
+  },
+  {
+    "id": "EP05_quality_review",
+    "episode": 5,
+    "stage": "quality_review",
+    "status": "pending"
+  },
+  {
+    "id": "EP06_script",
+    "episode": 6,
+    "stage": "script",
+    "status": "pending"
+  },
+  {
+    "id": "EP06_storyboard",
+    "episode": 6,
+    "stage": "storyboard",
+    "status": "pending"
+  },
+  {
+    "id": "EP06_asset_selection",
+    "episode": 6,
+    "stage": "asset_selection",
+    "status": "pending"
+  },
+  {
+    "id": "EP06_missing_drawings",
+    "episode": 6,
+    "stage": "missing_drawings",
+    "status": "pending"
+  },
+  {
+    "id": "EP06_layout",
+    "episode": 6,
+    "stage": "layout",
+    "status": "pending"
+  },
+  {
+    "id": "EP06_animation",
+    "episode": 6,
+    "stage": "animation",
+    "status": "pending"
+  },
+  {
+    "id": "EP06_dialogue",
+    "episode": 6,
+    "stage": "dialogue",
+    "status": "pending"
+  },
+  {
+    "id": "EP06_soundscape",
+    "episode": 6,
+    "stage": "soundscape",
+    "status": "pending"
+  },
+  {
+    "id": "EP06_composition",
+    "episode": 6,
+    "stage": "composition",
+    "status": "pending"
+  },
+  {
+    "id": "EP06_quality_review",
+    "episode": 6,
+    "stage": "quality_review",
+    "status": "pending"
+  },
+  {
+    "id": "EP07_script",
+    "episode": 7,
+    "stage": "script",
+    "status": "pending"
+  },
+  {
+    "id": "EP07_storyboard",
+    "episode": 7,
+    "stage": "storyboard",
+    "status": "pending"
+  },
+  {
+    "id": "EP07_asset_selection",
+    "episode": 7,
+    "stage": "asset_selection",
+    "status": "pending"
+  },
+  {
+    "id": "EP07_missing_drawings",
+    "episode": 7,
+    "stage": "missing_drawings",
+    "status": "pending"
+  },
+  {
+    "id": "EP07_layout",
+    "episode": 7,
+    "stage": "layout",
+    "status": "pending"
+  },
+  {
+    "id": "EP07_animation",
+    "episode": 7,
+    "stage": "animation",
+    "status": "pending"
+  },
+  {
+    "id": "EP07_dialogue",
+    "episode": 7,
+    "stage": "dialogue",
+    "status": "pending"
+  },
+  {
+    "id": "EP07_soundscape",
+    "episode": 7,
+    "stage": "soundscape",
+    "status": "pending"
+  },
+  {
+    "id": "EP07_composition",
+    "episode": 7,
+    "stage": "composition",
+    "status": "pending"
+  },
+  {
+    "id": "EP07_quality_review",
+    "episode": 7,
+    "stage": "quality_review",
+    "status": "pending"
+  },
+  {
+    "id": "EP08_script",
+    "episode": 8,
+    "stage": "script",
+    "status": "pending"
+  },
+  {
+    "id": "EP08_storyboard",
+    "episode": 8,
+    "stage": "storyboard",
+    "status": "pending"
+  },
+  {
+    "id": "EP08_asset_selection",
+    "episode": 8,
+    "stage": "asset_selection",
+    "status": "pending"
+  },
+  {
+    "id": "EP08_missing_drawings",
+    "episode": 8,
+    "stage": "missing_drawings",
+    "status": "pending"
+  },
+  {
+    "id": "EP08_layout",
+    "episode": 8,
+    "stage": "layout",
+    "status": "pending"
+  },
+  {
+    "id": "EP08_animation",
+    "episode": 8,
+    "stage": "animation",
+    "status": "pending"
+  },
+  {
+    "id": "EP08_dialogue",
+    "episode": 8,
+    "stage": "dialogue",
+    "status": "pending"
+  },
+  {
+    "id": "EP08_soundscape",
+    "episode": 8,
+    "stage": "soundscape",
+    "status": "pending"
+  },
+  {
+    "id": "EP08_composition",
+    "episode": 8,
+    "stage": "composition",
+    "status": "pending"
+  },
+  {
+    "id": "EP08_quality_review",
+    "episode": 8,
+    "stage": "quality_review",
+    "status": "pending"
+  },
+  {
+    "id": "EP09_script",
+    "episode": 9,
+    "stage": "script",
+    "status": "pending"
+  },
+  {
+    "id": "EP09_storyboard",
+    "episode": 9,
+    "stage": "storyboard",
+    "status": "pending"
+  },
+  {
+    "id": "EP09_asset_selection",
+    "episode": 9,
+    "stage": "asset_selection",
+    "status": "pending"
+  },
+  {
+    "id": "EP09_missing_drawings",
+    "episode": 9,
+    "stage": "missing_drawings",
+    "status": "pending"
+  },
+  {
+    "id": "EP09_layout",
+    "episode": 9,
+    "stage": "layout",
+    "status": "pending"
+  },
+  {
+    "id": "EP09_animation",
+    "episode": 9,
+    "stage": "animation",
+    "status": "pending"
+  },
+  {
+    "id": "EP09_dialogue",
+    "episode": 9,
+    "stage": "dialogue",
+    "status": "pending"
+  },
+  {
+    "id": "EP09_soundscape",
+    "episode": 9,
+    "stage": "soundscape",
+    "status": "pending"
+  },
+  {
+    "id": "EP09_composition",
+    "episode": 9,
+    "stage": "composition",
+    "status": "pending"
+  },
+  {
+    "id": "EP09_quality_review",
+    "episode": 9,
+    "stage": "quality_review",
+    "status": "pending"
+  },
+  {
+    "id": "EP10_script",
+    "episode": 10,
+    "stage": "script",
+    "status": "pending"
+  },
+  {
+    "id": "EP10_storyboard",
+    "episode": 10,
+    "stage": "storyboard",
+    "status": "pending"
+  },
+  {
+    "id": "EP10_asset_selection",
+    "episode": 10,
+    "stage": "asset_selection",
+    "status": "pending"
+  },
+  {
+    "id": "EP10_missing_drawings",
+    "episode": 10,
+    "stage": "missing_drawings",
+    "status": "pending"
+  },
+  {
+    "id": "EP10_layout",
+    "episode": 10,
+    "stage": "layout",
+    "status": "pending"
+  },
+  {
+    "id": "EP10_animation",
+    "episode": 10,
+    "stage": "animation",
+    "status": "pending"
+  },
+  {
+    "id": "EP10_dialogue",
+    "episode": 10,
+    "stage": "dialogue",
+    "status": "pending"
+  },
+  {
+    "id": "EP10_soundscape",
+    "episode": 10,
+    "stage": "soundscape",
+    "status": "pending"
+  },
+  {
+    "id": "EP10_composition",
+    "episode": 10,
+    "stage": "composition",
+    "status": "pending"
+  },
+  {
+    "id": "EP10_quality_review",
+    "episode": 10,
+    "stage": "quality_review",
+    "status": "pending"
+  },
+  {
+    "id": "EP11_script",
+    "episode": 11,
+    "stage": "script",
+    "status": "pending"
+  },
+  {
+    "id": "EP11_storyboard",
+    "episode": 11,
+    "stage": "storyboard",
+    "status": "pending"
+  },
+  {
+    "id": "EP11_asset_selection",
+    "episode": 11,
+    "stage": "asset_selection",
+    "status": "pending"
+  },
+  {
+    "id": "EP11_missing_drawings",
+    "episode": 11,
+    "stage": "missing_drawings",
+    "status": "pending"
+  },
+  {
+    "id": "EP11_layout",
+    "episode": 11,
+    "stage": "layout",
+    "status": "pending"
+  },
+  {
+    "id": "EP11_animation",
+    "episode": 11,
+    "stage": "animation",
+    "status": "pending"
+  },
+  {
+    "id": "EP11_dialogue",
+    "episode": 11,
+    "stage": "dialogue",
+    "status": "pending"
+  },
+  {
+    "id": "EP11_soundscape",
+    "episode": 11,
+    "stage": "soundscape",
+    "status": "pending"
+  },
+  {
+    "id": "EP11_composition",
+    "episode": 11,
+    "stage": "composition",
+    "status": "pending"
+  },
+  {
+    "id": "EP11_quality_review",
+    "episode": 11,
+    "stage": "quality_review",
+    "status": "pending"
+  },
+  {
+    "id": "EP12_script",
+    "episode": 12,
+    "stage": "script",
+    "status": "pending"
+  },
+  {
+    "id": "EP12_storyboard",
+    "episode": 12,
+    "stage": "storyboard",
+    "status": "pending"
+  },
+  {
+    "id": "EP12_asset_selection",
+    "episode": 12,
+    "stage": "asset_selection",
+    "status": "pending"
+  },
+  {
+    "id": "EP12_missing_drawings",
+    "episode": 12,
+    "stage": "missing_drawings",
+    "status": "pending"
+  },
+  {
+    "id": "EP12_layout",
+    "episode": 12,
+    "stage": "layout",
+    "status": "pending"
+  },
+  {
+    "id": "EP12_animation",
+    "episode": 12,
+    "stage": "animation",
+    "status": "pending"
+  },
+  {
+    "id": "EP12_dialogue",
+    "episode": 12,
+    "stage": "dialogue",
+    "status": "pending"
+  },
+  {
+    "id": "EP12_soundscape",
+    "episode": 12,
+    "stage": "soundscape",
+    "status": "pending"
+  },
+  {
+    "id": "EP12_composition",
+    "episode": 12,
+    "stage": "composition",
+    "status": "pending"
+  },
+  {
+    "id": "EP12_quality_review",
+    "episode": 12,
+    "stage": "quality_review",
+    "status": "pending"
+  },
+  {
+    "id": "EP13_script",
+    "episode": 13,
+    "stage": "script",
+    "status": "pending"
+  },
+  {
+    "id": "EP13_storyboard",
+    "episode": 13,
+    "stage": "storyboard",
+    "status": "pending"
+  },
+  {
+    "id": "EP13_asset_selection",
+    "episode": 13,
+    "stage": "asset_selection",
+    "status": "pending"
+  },
+  {
+    "id": "EP13_missing_drawings",
+    "episode": 13,
+    "stage": "missing_drawings",
+    "status": "pending"
+  },
+  {
+    "id": "EP13_layout",
+    "episode": 13,
+    "stage": "layout",
+    "status": "pending"
+  },
+  {
+    "id": "EP13_animation",
+    "episode": 13,
+    "stage": "animation",
+    "status": "pending"
+  },
+  {
+    "id": "EP13_dialogue",
+    "episode": 13,
+    "stage": "dialogue",
+    "status": "pending"
+  },
+  {
+    "id": "EP13_soundscape",
+    "episode": 13,
+    "stage": "soundscape",
+    "status": "pending"
+  },
+  {
+    "id": "EP13_composition",
+    "episode": 13,
+    "stage": "composition",
+    "status": "pending"
+  },
+  {
+    "id": "EP13_quality_review",
+    "episode": 13,
+    "stage": "quality_review",
+    "status": "pending"
+  },
+  {
+    "id": "EP14_script",
+    "episode": 14,
+    "stage": "script",
+    "status": "pending"
+  },
+  {
+    "id": "EP14_storyboard",
+    "episode": 14,
+    "stage": "storyboard",
+    "status": "pending"
+  },
+  {
+    "id": "EP14_asset_selection",
+    "episode": 14,
+    "stage": "asset_selection",
+    "status": "pending"
+  },
+  {
+    "id": "EP14_missing_drawings",
+    "episode": 14,
+    "stage": "missing_drawings",
+    "status": "pending"
+  },
+  {
+    "id": "EP14_layout",
+    "episode": 14,
+    "stage": "layout",
+    "status": "pending"
+  },
+  {
+    "id": "EP14_animation",
+    "episode": 14,
+    "stage": "animation",
+    "status": "pending"
+  },
+  {
+    "id": "EP14_dialogue",
+    "episode": 14,
+    "stage": "dialogue",
+    "status": "pending"
+  },
+  {
+    "id": "EP14_soundscape",
+    "episode": 14,
+    "stage": "soundscape",
+    "status": "pending"
+  },
+  {
+    "id": "EP14_composition",
+    "episode": 14,
+    "stage": "composition",
+    "status": "pending"
+  },
+  {
+    "id": "EP14_quality_review",
+    "episode": 14,
+    "stage": "quality_review",
+    "status": "pending"
+  },
+  {
+    "id": "EP15_script",
+    "episode": 15,
+    "stage": "script",
+    "status": "pending"
+  },
+  {
+    "id": "EP15_storyboard",
+    "episode": 15,
+    "stage": "storyboard",
+    "status": "pending"
+  },
+  {
+    "id": "EP15_asset_selection",
+    "episode": 15,
+    "stage": "asset_selection",
+    "status": "pending"
+  },
+  {
+    "id": "EP15_missing_drawings",
+    "episode": 15,
+    "stage": "missing_drawings",
+    "status": "pending"
+  },
+  {
+    "id": "EP15_layout",
+    "episode": 15,
+    "stage": "layout",
+    "status": "pending"
+  },
+  {
+    "id": "EP15_animation",
+    "episode": 15,
+    "stage": "animation",
+    "status": "pending"
+  },
+  {
+    "id": "EP15_dialogue",
+    "episode": 15,
+    "stage": "dialogue",
+    "status": "pending"
+  },
+  {
+    "id": "EP15_soundscape",
+    "episode": 15,
+    "stage": "soundscape",
+    "status": "pending"
+  },
+  {
+    "id": "EP15_composition",
+    "episode": 15,
+    "stage": "composition",
+    "status": "pending"
+  },
+  {
+    "id": "EP15_quality_review",
+    "episode": 15,
+    "stage": "quality_review",
+    "status": "pending"
+  }
+]

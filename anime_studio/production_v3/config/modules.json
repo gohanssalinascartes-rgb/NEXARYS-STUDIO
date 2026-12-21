@@ -1,0 +1,17 @@
+﻿{
+    "image_generation":  "external_original_art_required",
+    "camera":  "static_zoom_and_pan",
+    "effects":  "layer_composition_available",
+    "soundscape":  "existing_engine_pending_connection",
+    "recovery":  "atomic_json_and_persistent_queue",
+    "lighting":  "pending_integration",
+    "animation_transitions":  "pending_integration",
+    "automatic_lipsync":  "pending_rhubarb_integration",
+    "multilingual":  "pending_integration",
+    "video":  "disabled",
+    "opentoonz":  "csv_xsheet_export",
+    "voice_cloning":  "preserve_authorized_references",
+    "qwen":  "local_scene_planner",
+    "frame_interpolation":  "pending_integration",
+    "composition":  "rgba_layer_compositor"
+}
